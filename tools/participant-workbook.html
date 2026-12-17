@@ -1,0 +1,1335 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenga Wealth / Wealth Pathways — Printable 6-Module Participant Workbook &amp; Divine Studio Pilot Sheet</title>
+<style>
+  :root {
+    --forest: #0B261F;
+    --forest-dk: #061611;
+    --forest-md: #143E32;
+    --gold: #C89A3B;
+    --gold-lt: #EBCA7E;
+    --gold-bg: #FAF3E1;
+    --ivory: #FBF9F4;
+    --tint: #F1EDE3;
+    --ink: #141E1A;
+    --muted: #566760;
+    --line: #D7D1C2;
+    --green: #157347;
+    --green-bg: #E8F5EE;
+    --red: #B03227;
+    --red-bg: #FCEBE9;
+    --amber: #9E6200;
+    --amber-bg: #FFF4DF;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #1B2421;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  /* Sticky non-print toolbar */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--forest-dk);
+    border-bottom: 3px solid var(--gold);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #fff;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  }
+  .tb-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .tb-badge {
+    background: var(--gold);
+    color: var(--forest-dk);
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+  .tb-title {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+  }
+  .tb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .btn {
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.15s ease;
+  }
+  .btn:hover { background: rgba(255,255,255,0.16); }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--forest-dk);
+    border-color: var(--gold);
+    font-weight: 800;
+  }
+  .btn-gold:hover { background: var(--gold-lt); }
+  .btn-green {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+  }
+  .btn-green:hover { filter: brightness(1.1); }
+
+  /* Quick sheet jump nav */
+  .jump-bar {
+    background: #102B23;
+    padding: 8px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    border-bottom: 1px solid rgba(200,154,59,0.28);
+  }
+  .jump-pill {
+    color: #D5E2DC;
+    text-decoration: none;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .jump-pill:hover { background: var(--gold); color: var(--forest-dk); }
+
+  /* A4 Sheet Layout */
+  .sheets-wrap {
+    max-width: 900px;
+    margin: 24px auto 48px;
+    padding: 0 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .sheet {
+    background: #FFFFFF;
+    border-radius: 6px;
+    box-shadow: 0 12px 34px rgba(0,0,0,0.35);
+    overflow: hidden;
+    border-top: 6px solid var(--gold);
+    position: relative;
+  }
+
+  .sheet-head {
+    background: var(--forest);
+    color: #fff;
+    padding: 16px 24px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .sheet-head.example-head {
+    background: #2C2415;
+    border-bottom: 3px solid var(--gold);
+  }
+  .sh-kicker {
+    font-family: Consolas, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--gold-lt);
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .sh-title {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.2;
+    color: #fff;
+  }
+  .sh-sub {
+    font-size: 12px;
+    color: #CFE0D9;
+    margin-top: 4px;
+  }
+  .sh-meta {
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .sh-pill {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--forest-dk);
+    font-family: Consolas, monospace;
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+  }
+  .sh-inst {
+    font-size: 11px;
+    color: #DDE8E3;
+    max-width: 230px;
+  }
+
+  .sheet-body {
+    padding: 16px 24px 18px;
+  }
+
+  /* Participant ID row */
+  .id-strip {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 0.8fr 0.8fr;
+    gap: 10px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 9px 12px;
+    margin-bottom: 12px;
+  }
+  .id-field label {
+    display: block;
+    font-size: 9.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .id-field input {
+    width: 100%;
+    border: none;
+    border-bottom: 1.5px solid #B9B2A1;
+    background: transparent;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+    padding: 2px 2px;
+    outline: none;
+  }
+  .id-field input:focus { border-bottom-color: var(--forest); }
+
+  /* Section blocks */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 11px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 11px;
+  }
+  .box {
+    border: 1.25px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    background: #fff;
+  }
+  .box.tint { background: var(--ivory); }
+  .box.gold-box { background: var(--gold-bg); border-color: var(--gold); }
+  .box-h {
+    font-family: Consolas, monospace;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: var(--forest);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .box-h span.num {
+    background: var(--forest);
+    color: var(--gold-lt);
+    font-size: 9.5px;
+    padding: 1px 6px;
+    border-radius: 3px;
+  }
+
+  .field {
+    margin-bottom: 7px;
+  }
+  .field:last-child { margin-bottom: 0; }
+  .field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 2px;
+  }
+  .field .hint {
+    font-size: 10px;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .field input[type="text"],
+  .field input[type="number"],
+  .field textarea,
+  .field select {
+    width: 100%;
+    border: 1px solid #C8C1B2;
+    border-radius: 4px;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--ink);
+    background: #FFFDF9;
+  }
+  .field textarea {
+    resize: vertical;
+    min-height: 44px;
+    line-height: 1.35;
+  }
+  .field input:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--forest);
+    background: #fff;
+  }
+
+  /* Auto-calc banner */
+  .calc-strip {
+    margin-top: 7px;
+    padding: 7px 10px;
+    border-radius: 5px;
+    background: var(--tint);
+    border-left: 4px solid var(--forest);
+    font-size: 11.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .calc-strip strong { font-family: Consolas, monospace; font-size: 12.5px; color: var(--forest); }
+  .calc-strip.ok { background: var(--green-bg); border-left-color: var(--green); }
+  .calc-strip.ok strong { color: var(--green); }
+  .calc-strip.warn { background: var(--red-bg); border-left-color: var(--red); }
+  .calc-strip.warn strong { color: var(--red); }
+
+  /* Verdict row */
+  .verdict-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 8px 0;
+  }
+  .verdict-opt {
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: #fff;
+    transition: 0.15s;
+  }
+  .verdict-opt input { margin-top: 3px; transform: scale(1.15); }
+  .verdict-opt strong { display: block; font-size: 12px; }
+  .verdict-opt small { display: block; font-size: 10px; color: var(--muted); }
+  .verdict-opt.v-go { border-color: #9DD0B5; background: #F5FBF8; }
+  .verdict-opt.v-go strong { color: var(--green); }
+  .verdict-opt.v-inv { border-color: #E8C780; background: #FFFBF0; }
+  .verdict-opt.v-inv strong { color: var(--amber); }
+  .verdict-opt.v-def { border-color: #E2A9A4; background: #FEF6F5; }
+  .verdict-opt.v-def strong { color: var(--red); }
+
+  /* Tables for structured sheets */
+  table.ws-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+    margin-bottom: 10px;
+  }
+  table.ws-table th {
+    background: var(--forest);
+    color: #fff;
+    text-align: left;
+    padding: 6px 9px;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  table.ws-table td {
+    border: 1px solid var(--line);
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+  table.ws-table tr:nth-child(even) td { background: #FCFAF5; }
+  table.ws-table td input, table.ws-table td textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 11.5px;
+    color: var(--ink);
+    outline: none;
+    resize: none;
+  }
+
+  .stamp-banner {
+    background: var(--amber-bg);
+    border: 1.5px dashed var(--amber);
+    color: #6B4200;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .sheet-foot {
+    background: var(--ivory);
+    border-top: 1px solid var(--line);
+    padding: 8px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9.8px;
+    color: var(--muted);
+    gap: 12px;
+  }
+
+  .check-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 14px;
+    font-size: 11.5px;
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .check-item input { margin-top: 2px; }
+
+  /* Print Rules — Exact A4 Pages */
+  @page {
+    size: A4 portrait;
+    margin: 7mm;
+  }
+  @media print {
+    body { background: #fff !important; font-size: 11.5px; line-height: 1.32; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .toolbar, .jump-bar { display: none !important; }
+    .sheets-wrap { max-width: none; margin: 0; padding: 0; gap: 0; }
+    .sheet {
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      page-break-after: always;
+      break-after: page;
+      margin: 0;
+    }
+    .sheet-head { padding: 11px 18px 10px; }
+    .sh-title { font-size: 18px; }
+    .sheet-body { padding: 10px 18px 11px; }
+    .id-strip { padding: 6px 10px; margin-bottom: 8px; }
+    .grid-2, .grid-3 { gap: 8px; margin-bottom: 7px; }
+    .box { padding: 7px 10px; }
+    .box-h { margin-bottom: 5px; padding-bottom: 3px; }
+    .field { margin-bottom: 5px; }
+    .field input[type="text"], .field input[type="number"], .field textarea, .field select { padding: 3.5px 6px; font-size: 11px; }
+    .field textarea { min-height: 32px; }
+    .calc-strip { margin-top: 5px; padding: 5px 8px; font-size: 10.5px; }
+    .verdict-row { margin: 5px 0; gap: 7px; }
+    .verdict-opt { padding: 5px 8px; }
+    table.ws-table { font-size: 10.5px; margin-bottom: 7px; }
+    table.ws-table th, table.ws-table td { padding: 4px 6px; }
+    .stamp-banner { padding: 5px 9px; font-size: 10.5px; margin-bottom: 7px; }
+    .sheet-foot { padding: 6px 18px; font-size: 9px; }
+    .sheet:last-child { page-break-after: auto; break-after: auto; }
+    body.print-pilot-only .sheet:not(#sheet-pilot) { display: none !important; }
+    body.print-pilot-only #sheet-pilot { page-break-after: auto; break-after: auto; }
+    body.print-pilot-pack .sheet:not(#sheet-pilot):not(#sheet-example) { display: none !important; }
+    body.print-pilot-pack #sheet-example { page-break-after: auto; break-after: auto; }
+    .field input, .field textarea { border-color: #B5AE9E; background: #fff !important; }
+  }
+
+  @media (max-width: 720px) {
+    .grid-2, .grid-3, .id-strip, .verdict-row, .check-list { grid-template-columns: 1fr; }
+    .sheet-head { flex-direction: column; }
+    .sh-meta { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="tb-brand">
+    <span class="tb-badge">PRINT-READY A4 PACK</span>
+    <span class="tb-title">6-Module Participant Workbook &amp; Divine Studio Pilot Decision Sheet</span>
+  </div>
+  <div class="tb-actions">
+    <a class="btn" href="../index.html">&#8592; Command Center</a>
+    <button class="btn btn-gold" onclick="printMode('pilot-only')">&#128424; Print Pilot 1-Pager Only</button>
+    <button class="btn btn-green" onclick="printMode('pilot-pack')">&#128196; Print Pilot + Worked Example (2p)</button>
+    <button class="btn" onclick="printMode('all')">&#128218; Print Full 8-Page Workbook</button>
+    <button class="btn" onclick="clearSaved()">Reset Blanks</button>
+  </div>
+</div>
+
+<div class="jump-bar">
+  <a class="jump-pill" href="#sheet-pilot">Page 1: Divine Studio Pilot 1-Pager ★</a>
+  <a class="jump-pill" href="#sheet-example">Page 2: Illustrative Worked Example</a>
+  <a class="jump-pill" href="#sheet-mod-a">Page 3: Module A (Financial Life)</a>
+  <a class="jump-pill" href="#sheet-mod-b">Page 4: Module B (Agri Economics)</a>
+  <a class="jump-pill" href="#sheet-mod-d">Page 5: Module D (Career &amp; Income)</a>
+  <a class="jump-pill" href="#sheet-mod-e">Page 6: Module E (Business Reality)</a>
+  <a class="jump-pill" href="#sheet-mod-f">Page 7: Module F (Future &amp; Legacy)</a>
+  <a class="jump-pill" href="#sheet-followup">Page 8: 7-Day Action &amp; Feedback Card</a>
+</div>
+
+<div class="sheets-wrap">
+
+  <!-- =========================================================
+       PAGE 1: STANDALONE DIVINE STUDIO FIRST PAID PILOT 1-PAGER
+       Exact 11 fields from 4 Nov 2026 Founders' Working Paper p.4
+       ========================================================= -->
+  <section class="sheet" id="sheet-pilot">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">SHAMBA CEO MASTERCLASS (MODULE 1) &middot; KILIMO BIASHARA AFRICA &times; JENGA WEALTH</div>
+        <h1 class="sh-title">1-Page Agricultural Investment Decision Sheet</h1>
+        <div class="sh-sub">Topic: <em>Before You Invest in Farming: Check the Market, Water and Cash Requirements</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">SHAMBA CEO · MODULE 1</div>
+        <div class="sh-inst">Faculty: <strong>Commercial Agronomy, Banking Finance &amp; HR Governance Team</strong></div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="id-strip">
+        <div class="id-field"><label>Participant Name (Optional for Anonymous Review)</label><input type="text" data-save="p_name" placeholder="Full name or initials"></div>
+        <div class="id-field"><label>Proposed Crop / Enterprise</label><input type="text" data-save="p_crop" placeholder="e.g., 1-Acre Drip Onions / Papaya"></div>
+        <div class="id-field"><label>Region / District</label><input type="text" data-save="p_loc" placeholder="e.g., Bagamoyo / Morogoro"></div>
+        <div class="id-field"><label>Workshop Date</label><input type="text" data-save="p_date" placeholder="DD / MM / 2026"></div>
+      </div>
+
+      <!-- Block 1 & 2: Funds & Costs (Fields 1-6) -->
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>A. Objective &amp; Household Ring-Fence</span><span class="num">FIELDS 1–3</span></div>
+          <div class="field">
+            <label>1. Investment Objective <span class="hint">(Why this project? Extra income, pre-retirement asset, phased test?)</span></label>
+            <input type="text" data-save="p_obj" placeholder="State your clear 12–24 month financial goal">
+          </div>
+          <div class="field">
+            <label>2. Total Available Funds Today (TZS) <span class="hint">(Cash you genuinely hold, not hoped-for loans)</span></label>
+            <input type="number" id="p_avail" data-save="p_avail" placeholder="e.g., 18000000" oninput="recalcPilot()">
+          </div>
+          <div class="field">
+            <label>3. Household Commitments &amp; Emergency Reserve (TZS) <span class="hint">(6-mo living floor, school fees, debt)</span></label>
+            <input type="number" id="p_commit" data-save="p_commit" placeholder="e.g., 8000000" oninput="recalcPilot()">
+          </div>
+          <div class="calc-strip" id="cap-strip">
+            <span>True Affordable Project Cap (#2 &minus; #3):</span>
+            <strong id="p_cap_out">TZS _________</strong>
+          </div>
+        </div>
+
+        <div class="box tint">
+          <div class="box-h"><span>B. Project Startup &amp; Cash-Burn Timing</span><span class="num">FIELDS 4–6</span></div>
+          <div class="field">
+            <label>4. Startup Costs / Capex (TZS) <span class="hint">(Land prep, water/borehole, drip, seedlings, nursery, tools)</span></label>
+            <input type="number" id="p_capex" data-save="p_capex" placeholder="e.g., 6500000" oninput="recalcPilot()">
+          </div>
+          <div class="field">
+            <label>5. Monthly Operating Costs / Opex (TZS / month) <span class="hint">(Labour, inputs, fuel/power, supervision)</span></label>
+            <input type="number" id="p_opex" data-save="p_opex" placeholder="e.g., 950000" oninput="recalcPilot()">
+          </div>
+          <div class="field">
+            <label>6. First Expected Sales Month <span class="hint">(Months from Day 1 until real cash hits your account)</span></label>
+            <input type="number" id="p_months" data-save="p_months" placeholder="e.g., 5" oninput="recalcPilot()">
+          </div>
+          <div class="calc-strip" id="burn-strip">
+            <span>Min. Cash to First Sale (#4 + #5 &times; #6):</span>
+            <strong id="p_burn_out">TZS _________</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Block 3: Field Proof (Fields 7-8) -->
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-h"><span>C. Verified Buyer Evidence</span><span class="num">FIELD 7</span></div>
+          <div class="field">
+            <label>7. Buyer &amp; Market Evidence <span class="hint">(Named traders/markets visited, grade specs, off-peak vs. glut prices, transport cost)</span></label>
+            <textarea data-save="p_buyer" rows="3" placeholder="Who confirmed they buy this crop/grade? What is the lowest seasonal farm-gate price you verified across 3+ traders?"></textarea>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-h"><span>D. Verified Water &amp; Site Evidence</span><span class="num">FIELD 8</span></div>
+          <div class="field">
+            <label>8. Water &amp; Site Evidence <span class="hint">(Measured dry-season flow L/hr, tank/storage capacity, soil/water lab pH &amp; EC, daily operator)</span></label>
+            <textarea data-save="p_water" rows="3" placeholder="Was water yield physically measured in dry season? Who lives on-site daily to supervise irrigation and inputs?"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Block 4: Assumptions & Missing Info (Fields 9-10) -->
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-h"><span>E. Key Planning Assumptions</span><span class="num">FIELD 9</span></div>
+          <div class="field">
+            <label>9. Assumptions You Are Relying On <span class="hint">(Yield/acre, selling price, post-harvest loss %, manager reliability)</span></label>
+            <textarea data-save="p_assump" rows="3" placeholder="List the 2–3 numbers that, if wrong by 25%, would break this project."></textarea>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-h"><span>F. Missing Information (Do Not Spend Until Verified)</span><span class="num">FIELD 10</span></div>
+          <div class="field">
+            <label>10. Exact Proof Gaps to Close First <span class="hint">(Water test, soil lab, 3-trader price check, written contractor quote)</span></label>
+            <textarea data-save="p_missing" rows="3" placeholder="1. &#10;2. &#10;3. "></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Block 5: Final Decision (Field 11) -->
+      <div class="box gold-box">
+        <div class="box-h"><span>G. My Honest Decision Today &amp; Next 7-Day Action</span><span class="num">FIELD 11</span></div>
+        <div class="verdict-row">
+          <label class="verdict-opt v-go">
+            <input type="radio" name="p_verdict" value="PROCEED" data-save-radio="p_verdict">
+            <div><strong>PROCEED (Pilot Scope)</strong><small>Capex + opex fits affordable cap AND buyer, water &amp; daily operator are verified.</small></div>
+          </label>
+          <label class="verdict-opt v-inv">
+            <input type="radio" name="p_verdict" value="INVESTIGATE" data-save-radio="p_verdict">
+            <div><strong>INVESTIGATE FIRST</strong><small>Strong concept, but 1–3 field facts (#7–#10) must be verified before spending capital.</small></div>
+          </label>
+          <label class="verdict-opt v-def">
+            <input type="radio" name="p_verdict" value="DEFER" data-save-radio="p_verdict">
+            <div><strong>DEFER (Protect Cash)</strong><small>Cash gap too high or household reserve unprotected. Strengthen reserve or downsize scope.</small></div>
+          </label>
+        </div>
+        <div class="grid-2" style="margin-bottom:0; margin-top:6px;">
+          <div class="field" style="margin:0;">
+            <label>My Single Most Important Action in the Next 7 Days:</label>
+            <input type="text" data-save="p_action7" placeholder="e.g., Measure borehole dry-season flow + visit 3 Kariakoo/Ilala onion traders">
+          </div>
+          <div class="field" style="margin:0;">
+            <label>Participant Signature &amp; Target Verification Date:</label>
+            <input type="text" data-save="p_sign" placeholder="Signature / Target Date">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Jenga Wealth / Wealth Pathways</strong> (Working Title) &middot; Educational tool only &mdash; not regulated investment advice or a yield guarantee.</span>
+      <span>Note: Illustrative workshop example is kept strictly separate on Page 2. Any KBA follow-on service is separately disclosed &amp; quoted.</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 2: STRICTLY SEPARATED ILLUSTRATIVE WORKED EXAMPLE
+       Per 4 Nov Working Paper p.4: "Separate the sample calculation from each participant's own figures."
+       ========================================================= -->
+  <section class="sheet" id="sheet-example">
+    <div class="sheet-head example-head">
+      <div>
+        <div class="sh-kicker">REFERENCE HANDOUT &middot; STRICTLY SEPARATE FROM PARTICIPANT FIGURES</div>
+        <h1 class="sh-title">Illustrative Joint Worked Example (Minutes 45–60)</h1>
+        <div class="sh-sub">How Banking Finance &amp; Commercial Agronomy Faculty Stress-Test a Real Salaried Investor Scenario</div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">SAMPLE ONLY</div>
+        <div class="sh-inst">Do NOT copy these figures as a quotation or forecast.</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="stamp-banner">
+        ILLUSTRATIVE PLANNING EXAMPLE ONLY &mdash; NOT ACTUAL SITE QUOTES OR GUARANTEED RETURNS. ALWAYS REPLACE WITH YOUR OWN VERIFIED QUOTATIONS &amp; MEASUREMENTS.
+      </div>
+
+      <p style="font-size:12px; margin:0 0 10px; color:var(--ink);">
+        <strong>Scenario Profile ("Mama Neema", Dar es Salaam Senior Professional):</strong> Holds <strong>TZS 20,000,000</strong> cash savings. A broker tells her she can farm <strong>4 acres of commercial onions</strong> in Bagamoyo starting next month and "double her money in 4 months." Let us run her plan through the exact 11 fields on Page 1.
+      </p>
+
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:24%;">Decision Field</th>
+            <th style="width:38%;">Initial Emotional Plan (4 Acres All-In)</th>
+            <th style="width:38%;">Stress-Tested Phased Redesign (1 Acre Pilot)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Objective</strong></td>
+            <td>Build extra income fast without quitting job.</td>
+            <td>Build repeatable dry-season crop income &amp; test operations safely.</td>
+          </tr>
+          <tr>
+            <td><strong>2. Available Funds</strong></td>
+            <td>TZS 20,000,000 total cash in bank.</td>
+            <td>TZS 20,000,000 total cash in bank.</td>
+          </tr>
+          <tr>
+            <td><strong>3. Household Reserve</strong></td>
+            <td><em>Ignored!</em> Planned to put TZS 19M straight into farm.</td>
+            <td><strong>TZS 9,000,000 ring-fenced</strong> (6-mo bills + school fees + medical).<br><strong>True Affordable Cap = TZS 11,000,000.</strong></td>
+          </tr>
+          <tr>
+            <td><strong>4. Startup Capex</strong></td>
+            <td>TZS 14,500,000 (lease, clearing, pump, 4-acre pipes, seeds).</td>
+            <td>TZS 5,200,000 (1-acre lease, soil/water test, 1-acre drip kit, tank stand, nursery).</td>
+          </tr>
+          <tr>
+            <td><strong>5. Monthly Opex</strong></td>
+            <td>TZS 2,400,000 / month (4-acre labour, chemicals, fuel, supervision).</td>
+            <td>TZS 850,000 / month (1-acre dedicated attendant, inputs, fuel, weekly audit).</td>
+          </tr>
+          <tr>
+            <td><strong>6. First Sales Month</strong></td>
+            <td>Month 5 (nursery + transplant + curing + transport).</td>
+            <td>Month 5 (timed for verified off-peak dry-season price window).</td>
+          </tr>
+          <tr>
+            <td><strong>Cash Needed to Sale</strong></td>
+            <td><span style="color:var(--red); font-weight:700;">TZS 26,500,000</span> (14.5M + 2.4M &times; 5). <strong>DEFICIT: &minus;TZS 6.5M!</strong> Farm dies at Month 3 before harvest.</td>
+            <td><span style="color:var(--green); font-weight:700;">TZS 9,450,000</span> (5.2M + 0.85M &times; 5). Leaves <strong>TZS 1.55M</strong> contingency inside her TZS 11M cap!</td>
+          </tr>
+          <tr>
+            <td><strong>7. Buyer Evidence</strong></td>
+            <td>Only one broker's verbal promise on WhatsApp.</td>
+            <td>Visited 3 wholesale traders at Mabibo/Ilala; confirmed preferred red bulb size, curing spec &amp; 3-year low/high sack prices.</td>
+          </tr>
+          <tr>
+            <td><strong>8. Water Evidence</strong></td>
+            <td>"Seasonal river nearby" (unmeasured).</td>
+            <td>Measured existing borehole pump yield (L/hr) in dry month + confirmed lab EC/salinity &amp; 5,000 L buffer tank.</td>
+          </tr>
+          <tr>
+            <td><strong>9–10. Assumptions &amp; Gaps</strong></td>
+            <td>Assumed peak-season prices and zero pest/post-harvest loss. No daily supervisor named.</td>
+            <td>Stress-tested at <strong>&minus;25% price drop</strong> &amp; 15% loss. Still missing: written attendant contract &amp; lab report.</td>
+          </tr>
+          <tr>
+            <td><strong>11. Verdict</strong></td>
+            <td><strong style="color:var(--red);">DEFER / STOP 4-ACRE PLAN</strong> &mdash; Protects TZS 20M from catastrophic Month-3 cash-out.</td>
+            <td><strong style="color:var(--amber);">INVESTIGATE 14 DAYS &rarr; PROCEED ON 1 ACRE</strong> only after soil/water lab &amp; operator contract are signed.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-3" style="margin-bottom:0;">
+        <div class="box tint">
+          <div class="box-h"><span>Household Finance &amp; Credit Lesson</span></div>
+          <div style="font-size:11px;">Available bank balance is <strong>NOT</strong> investable capital. Ring-fence 6 months of household bills FIRST, then budget full pre-revenue burn plus contingency.</div>
+        </div>
+        <div class="box tint">
+          <div class="box-h"><span>Commercial Agronomy &amp; Systems Lesson</span></div>
+          <div style="font-size:11px;">Scaling acreage before proving dry-season water, soil chemistry, off-peak market timing, and daily supervision multiplies losses instead of profits.</div>
+        </div>
+        <div class="box gold-box">
+          <div class="box-h"><span>Core Pilot Rule</span></div>
+          <div style="font-size:11px;">A disciplined workshop decision to <strong>DEFER</strong> or shrink from 4 acres to 1 acre can save an investor <strong>TZS 10M–20M+</strong> in avoidable mistakes.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Illustrative Example Only</strong> &middot; Matches Slides 29–31 of the Unified 66-Slide Master Deck &amp; Page 4 of Founders' Working Paper.</span>
+      <span>Page 2 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 3: MODULE A WORKSHEET — YOUR FINANCIAL LIFE
+       ========================================================= -->
+  <section class="sheet" id="sheet-mod-a">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">MODULE A &middot; YOUR FINANCIAL LIFE (SLIDES 03–12)</div>
+        <h1 class="sh-title">Personal Wealth &amp; Capital Ring-Fence Sheet</h1>
+        <div class="sh-sub">Core Question: <em>Are You Building Wealth &mdash; Or Just Financing Your Lifestyle?</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">MODULE A TOOL</div>
+        <div class="sh-inst">Faculty Track: <strong>Personal Finance &amp; Credit</strong><br>Executive Wealth Architecture</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>1. Monthly Cash Reality</span><span class="num">STEP 1</span></div>
+          <div class="field"><label>Net Monthly Take-Home Income (TZS)</label><input type="number" id="a_inc" data-save="a_inc" placeholder="Salary + verified side cash" oninput="recalcModA()"></div>
+          <div class="field"><label>Essential Monthly Household Bills (TZS) <span class="hint">(Housing, food, utilities, transport, school)</span></label><input type="number" id="a_ess" data-save="a_ess" placeholder="Non-negotiable monthly survival cost" oninput="recalcModA()"></div>
+          <div class="field"><label>Lifestyle &amp; Status Leakage / Month (TZS) <span class="hint">(Unplanned outings, prestige upgrades, impulse)</span></label><input type="number" id="a_leak" data-save="a_leak" placeholder="Be brutally honest" oninput="recalcModA()"></div>
+          <div class="calc-strip" id="a-surplus-strip">
+            <span>Real Monthly Surplus (#Inc &minus; #Ess &minus; #Leak):</span>
+            <strong id="a_surp_out">TZS _________</strong>
+          </div>
+        </div>
+
+        <div class="box tint">
+          <div class="box-h"><span>2. Emergency Floor &amp; Debt Check</span><span class="num">STEP 2</span></div>
+          <div class="field"><label>6-Month Untouchable Emergency Reserve Target <span class="hint">(Essential Bills &times; 6)</span></label><input type="text" id="a_emg_target" readonly placeholder="Auto-calculated from Essential Bills"></div>
+          <div class="field"><label>Current Liquid Cash Held Today (TZS)</label><input type="number" id="a_cash" data-save="a_cash" placeholder="Bank / mobile / liquid fund" oninput="recalcModA()"></div>
+          <div class="field"><label>Active Consumer Debts &amp; Upcoming 12-Mo Obligations (TZS)</label><input type="number" id="a_debt" data-save="a_debt" placeholder="Loans, tuition, family commitments" oninput="recalcModA()"></div>
+          <div class="calc-strip" id="a-cap-strip">
+            <span>True Ring-Fenced Investable Capital:</span>
+            <strong id="a_cap_out">TZS _________</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-bottom:11px;">
+        <div class="box-h"><span>3. Assign Every Shilling a Job (The 4-Bucket Allocation)</span><span class="num">STEP 3</span></div>
+        <table class="ws-table" style="margin-bottom:0;">
+          <thead>
+            <tr><th style="width:24%;">Money Bucket</th><th style="width:36%;">Rule / Purpose</th><th style="width:20%;">Current % / TZS</th><th style="width:20%;">Target % / TZS</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Bucket 1 &middot; PROTECT</strong></td><td>6-month emergency liquidity reserve (untouched by business risks)</td><td><input type="text" data-save="a_b1c" placeholder="TZS / %"></td><td><input type="text" data-save="a_b1t" placeholder="TZS / %"></td></tr>
+            <tr><td><strong>Bucket 2 &middot; LIVE</strong></td><td>Essential household bills + disciplined lifestyle cap</td><td><input type="text" data-save="a_b2c" placeholder="TZS / %"></td><td><input type="text" data-save="a_b2t" placeholder="TZS / %"></td></tr>
+            <tr><td><strong>Bucket 3 &middot; BUILD</strong></td><td>Ring-fenced capital for verified productive assets &amp; skills</td><td><input type="text" data-save="a_b3c" placeholder="TZS / %"></td><td><input type="text" data-save="a_b3t" placeholder="TZS / %"></td></tr>
+            <tr><td><strong>Bucket 4 &middot; OBLIGATIONS</strong></td><td>Scheduled school fees, debt retirement &amp; planned giving</td><td><input type="text" data-save="a_b4c" placeholder="TZS / %"></td><td><input type="text" data-save="a_b4t" placeholder="TZS / %"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>4. My 30-Day Financial Discipline Lock</span><span class="num">STEP 4</span></div>
+        <div class="grid-2" style="margin-bottom:0;">
+          <div class="field"><label>One Lifestyle Leak I Will Cut Immediately (Monthly Saving):</label><input type="text" data-save="a_cut" placeholder="Expense item + TZS saved per month"></div>
+          <div class="field"><label>My True Maximum Capital Allowed for Any New Project (12–24 Mo):</label><input type="text" data-save="a_verdict" placeholder="TZS ________________ (Strictly ring-fenced)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Module A Take-Home Tool</strong> &middot; Matches Slide 11 of Unified 66-Slide Master Deck.</span>
+      <span>Page 3 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 4: MODULE B WORKSHEET — HIDDEN ECONOMICS OF AGRICULTURE
+       ========================================================= -->
+  <section class="sheet" id="sheet-mod-b">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">MODULE B &middot; THE HIDDEN ECONOMICS OF AGRICULTURE (SLIDES 13–22)</div>
+        <h1 class="sh-title">5-Gate Agricultural Enterprise Viability Sheet</h1>
+        <div class="sh-sub">Core Question: <em>Why Working Hard on a Farm Still Fails to Make You Prosperous</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">MODULE B TOOL</div>
+        <div class="sh-inst">Faculty Track: <strong>Commercial Agronomy</strong><br>Farm Economics &amp; Irrigation</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="id-strip" style="grid-template-columns:1.2fr 1fr 1fr 1fr;">
+        <div class="id-field"><label>Target Crop &amp; Variety</label><input type="text" data-save="b_crop" placeholder="e.g., Red Bombay Onion / Hybrid Tomato"></div>
+        <div class="id-field"><label>Planned Acreage</label><input type="text" data-save="b_acres" placeholder="e.g., 1.0 Acre"></div>
+        <div class="id-field"><label>Target Planting Month</label><input type="text" data-save="b_plant" placeholder="Month"></div>
+        <div class="id-field"><label>Target Harvest Window</label><input type="text" data-save="b_harv" placeholder="Off-peak target month"></div>
+      </div>
+
+      <table class="ws-table">
+        <thead>
+          <tr><th style="width:22%;">Commercial Gate</th><th style="width:44%;">What Must Be Physically Verified (No Guessing)</th><th style="width:22%;">My Current Evidence</th><th style="width:12%;">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>GATE 1<br>Buyer &amp; Window</strong></td>
+            <td>Named wholesale/off-take buyers, grade specs, off-peak scarcity window, and verified 3-year low farm-gate price.</td>
+            <td><textarea data-save="b_g1" rows="2" placeholder="Names, prices, grade..."></textarea></td>
+            <td><select data-save="b_s1"><option>UNKNOWN</option><option>PASS</option><option>GAP</option></select></td>
+          </tr>
+          <tr>
+            <td><strong>GATE 2<br>Water &amp; Soil Lab</strong></td>
+            <td>Measured dry-season flow (L/hr), buffer storage capacity, irrigation method fit, and accredited soil &amp; water lab pH/EC.</td>
+            <td><textarea data-save="b_g2" rows="2" placeholder="L/hr, tank L, pH/EC..."></textarea></td>
+            <td><select data-save="b_s2"><option>UNKNOWN</option><option>PASS</option><option>GAP</option></select></td>
+          </tr>
+          <tr>
+            <td><strong>GATE 3<br>True Unit Cost</strong></td>
+            <td>Full setup Capex + full-cycle Opex + transport/packaging + <strong>15% post-harvest loss buffer</strong> divided by conservative net yield.</td>
+            <td><textarea data-save="b_g3" rows="2" placeholder="TZS/kg cost vs price..."></textarea></td>
+            <td><select data-save="b_s3"><option>UNKNOWN</option><option>PASS</option><option>GAP</option></select></td>
+          </tr>
+          <tr>
+            <td><strong>GATE 4<br>Daily Execution</strong></td>
+            <td>Verified on-site supervisor, certified seeds/seedlings, weekly photo/KPI log, and separated procurement &amp; payment controls.</td>
+            <td><textarea data-save="b_g4" rows="2" placeholder="Who is on-site daily?"></textarea></td>
+            <td><select data-save="b_s4"><option>UNKNOWN</option><option>PASS</option><option>GAP</option></select></td>
+          </tr>
+          <tr>
+            <td><strong>GATE 5<br>&minus;25% Price Shock</strong></td>
+            <td>If market price drops 25% OR yield drops 20% at harvest, does the farm still cover operating cash without draining family savings?</td>
+            <td><textarea data-save="b_g5" rows="2" placeholder="Worst-case margin TZS..."></textarea></td>
+            <td><select data-save="b_s5"><option>UNKNOWN</option><option>PASS</option><option>FAIL</option></select></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>Gate Verdict (Circle Every Red/Unknown Gate Before Spending)</span><span class="num">DECISION</span></div>
+        <div class="verdict-row" style="margin-bottom:6px;">
+          <label class="verdict-opt v-go"><input type="radio" name="b_verdict" value="VIABLE" data-save-radio="b_verdict"><div><strong>VIABLE</strong><small>All 5 gates verified &amp; survives &minus;25% price test.</small></div></label>
+          <label class="verdict-opt v-inv"><input type="radio" name="b_verdict" value="REDESIGN" data-save-radio="b_verdict"><div><strong>REDESIGN</strong><small>Change crop, planting window, or acreage before investing.</small></div></label>
+          <label class="verdict-opt v-def"><input type="radio" name="b_verdict" value="SKIP" data-save-radio="b_verdict"><div><strong>SKIP CROP / SITE</strong><small>Unit economics or water risk fails basic commercial test.</small></div></label>
+        </div>
+        <div class="field" style="margin:0;"><label>Top 2 Unknowns I Will Verify Physically Before Buying Inputs:</label><input type="text" data-save="b_next" placeholder="1) ...   2) ..."></div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Module B Take-Home Tool</strong> &middot; Matches Slide 21 of Unified 66-Slide Master Deck.</span>
+      <span>Page 4 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 5: MODULE D WORKSHEET — CAREER & INCOME CONVERSATION
+       ========================================================= -->
+  <section class="sheet" id="sheet-mod-d">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">MODULE D &middot; THE CAREER &amp; INCOME CONVERSATION (SLIDES 33–42)</div>
+        <h1 class="sh-title">Personal Career &amp; Skill Monetization Canvas</h1>
+        <div class="sh-sub">Core Question: <em>Is Your Job Preparing You for the Future &mdash; Or Just Paying Today's Bills?</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">MODULE D TOOL</div>
+        <div class="sh-inst">Faculty Track: <strong>Career &amp; HR Strategy</strong><br>Executive Coaching &amp; Staffing</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>1. My Core Marketable Superpowers</span><span class="num">VALUE AUDIT</span></div>
+          <div class="field"><label>Top 3 Expensive Problems Colleagues or Clients Already Trust Me to Solve:</label>
+            <textarea data-save="d_sup" rows="4" placeholder="1. &#10;2. &#10;3. "></textarea>
+          </div>
+          <div class="field"><label>Who Would Gladly Pay for That Outcome Outside My Current Job Title?</label>
+            <input type="text" data-save="d_who" placeholder="Specific businesses, SMEs, NGOs, or professionals">
+          </div>
+        </div>
+        <div class="box tint">
+          <div class="box-h"><span>2. Skill &amp; AI/Digital Upgrade Gaps</span><span class="num">THIS QUARTER</span></div>
+          <div class="field"><label>1 High-Value Commercial Skill I Must Master (e.g., sales, finance, operations):</label>
+            <input type="text" data-save="d_skill" placeholder="Specific skill + learning plan">
+          </div>
+          <div class="field"><label>1 AI / Digital Productivity Tool I Will Apply Weekly at Work:</label>
+            <input type="text" data-save="d_ai" placeholder="Specific workflow I will speed up by 5x">
+          </div>
+          <div class="field"><label>Weekly Protected Learning Hours Committed:</label>
+            <input type="text" data-save="d_hrs" placeholder="e.g., 4 hours/week (Sat 7–11 AM)">
+          </div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-bottom:11px;">
+        <div class="box-h"><span>3. My 3-Horizon Transition Plan (Compliant Parallel Value)</span><span class="num">ROADMAP</span></div>
+        <table class="ws-table" style="margin-bottom:0;">
+          <thead><tr><th style="width:20%;">Horizon</th><th style="width:45%;">Concrete Focus (Zero Conflict With Current Employer)</th><th style="width:35%;">Measurable Proof / Output</th></tr></thead>
+          <tbody>
+            <tr><td><strong>NOW (Days 1–90)</strong></td><td><input type="text" data-save="d_h1" placeholder="Upgrade 1 skill + document 2 case results"></td><td><input type="text" data-save="d_h1p" placeholder="Observable proof by Day 90"></td></tr>
+            <tr><td><strong>YEAR 1–2</strong></td><td><input type="text" data-save="d_h2" placeholder="Test compliant advisory, training, or phased asset pilot"></td><td><input type="text" data-save="d_h2p" placeholder="First verified non-salary revenue"></td></tr>
+            <tr><td><strong>YEAR 3–5</strong></td><td><input type="text" data-save="d_h3" placeholder="Build portable reputation + systemized asset base"></td><td><input type="text" data-save="d_h3p" placeholder="Target % of living floor covered"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>4. My Non-Negotiable 90-Day Career Milestone</span><span class="num">COMMITMENT</span></div>
+        <div class="field" style="margin:0;"><label>By Day 90, I Will Hold This Concrete Proof of Upgraded Earning Power:</label>
+          <input type="text" data-save="d_m90" placeholder="Write one verifiable deliverable, certificate, pilot client, or completed system">
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Module D Take-Home Tool</strong> &middot; Matches Slide 41 of Unified 66-Slide Master Deck.</span>
+      <span>Page 5 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 6: MODULE E WORKSHEET — BUSINESS REALITY SERIES
+       ========================================================= -->
+  <section class="sheet" id="sheet-mod-e">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">MODULE E &middot; THE BUSINESS REALITY SERIES (SLIDES 43–52)</div>
+        <h1 class="sh-title">1-Page Business Model &amp; Owner-Independence Audit</h1>
+        <div class="sh-sub">Core Question: <em>Why Some Businesses Scale &mdash; While Most Stay Trapped in Self-Employment</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">MODULE E TOOL</div>
+        <div class="sh-inst">Faculty Track: <strong>Multidisciplinary Team</strong><br>Unit Economics &amp; Operations</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>1. True Unit Margin Stress-Test</span><span class="num">UNIT MATH</span></div>
+          <div class="field"><label>Core Product or Service Unit Tested:</label><input type="text" data-save="e_unit" placeholder="e.g., 1 crate tomatoes / 1 consulting audit / 1 retail unit"></div>
+          <div class="field"><label>Selling Price per Unit (TZS)</label><input type="number" id="e_price" data-save="e_price" placeholder="e.g., 50000" oninput="recalcModE()"></div>
+          <div class="field"><label>Direct Cost + Delivery + Shrinkage/Losses per Unit (TZS)</label><input type="number" id="e_cost" data-save="e_cost" placeholder="e.g., 32000" oninput="recalcModE()"></div>
+          <div class="calc-strip" id="e-margin-strip">
+            <span>Real Unit Contribution &amp; Margin %:</span>
+            <strong id="e_marg_out">TZS _________ (___%)</strong>
+          </div>
+        </div>
+
+        <div class="box tint">
+          <div class="box-h"><span>2. Repeat Customer &amp; Trust Audit</span><span class="num">RETENTION</span></div>
+          <div class="field"><label>What % of Customers Came Back Without Discounts?</label><input type="text" data-save="e_rep" placeholder="e.g., 40% (or 'Not tracked yet')"></div>
+          <div class="field"><label>Top 2 Reasons Customers Complain or Stop Buying:</label><textarea data-save="e_drop" rows="2" placeholder="Inconsistent quality, late delivery, poor follow-up..."></textarea></div>
+          <div class="field"><label>One Quality Gate I Will Enforce on Every Order:</label><input type="text" data-save="e_gate" placeholder="Specific checklist before handing to customer"></div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-bottom:11px;">
+        <div class="box-h"><span>3. Cash Control &amp; Governance Reality Check</span><span class="num">CONTROLS</span></div>
+        <div class="check-list">
+          <label class="check-item"><input type="checkbox" data-save-chk="e_c1"><span>Separate business bank/mobile money account (zero mixing with personal bills)</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="e_c2"><span>Owner pays themselves a fixed, recorded monthly draw/salary</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="e_c3"><span>Every expense above spending cap requires receipt + second approval</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="e_c4"><span>Weekly cash-in vs. cash-out reconciliation done every Friday</span></label>
+        </div>
+      </div>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>4. The 30-Day Owner-Independence Test</span><span class="num">SYSTEMIZE</span></div>
+        <div class="grid-2" style="margin-bottom:0;">
+          <div class="field"><label>Top 2 Daily Tasks That Currently Collapse If I Travel for 14 Days:</label><textarea data-save="e_tasks" rows="2" placeholder="1. &#10;2. "></textarea></div>
+          <div class="field"><label>Which 1 Written SOP + Staff Scorecard Will I Finish Within 14 Days?</label><textarea data-save="e_sop" rows="2" placeholder="SOP Title + Named Team Member + Review Date"></textarea></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Module E Take-Home Tool</strong> &middot; Matches Slide 51 of Unified 66-Slide Master Deck.</span>
+      <span>Page 6 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 7: MODULE F WORKSHEET — FUTURE & WEALTH SERIES
+       ========================================================= -->
+  <section class="sheet" id="sheet-mod-f">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">MODULE F &middot; THE FUTURE &amp; WEALTH SERIES (SLIDES 53–62)</div>
+        <h1 class="sh-title">5-Year Retirement &amp; Generational Legacy Map</h1>
+        <div class="sh-sub">Core Question: <em>What Are You Leaving Behind &mdash; Possessions, Or Generational Capacity?</em></div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">MODULE F TOOL</div>
+        <div class="sh-inst">Faculty Track: <strong>Pre-Retirement &amp; Legacy</strong><br>Governance &amp; Succession Systems</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>1. Verified Retirement Baseline</span><span class="num">FACTS FIRST</span></div>
+          <div class="field"><label>Years Remaining to Formal Retirement / Transition:</label><input type="text" data-save="f_yrs" placeholder="e.g., 4 years (Target year: 2030)"></div>
+          <div class="field"><label>Official PSSSF / NSSF Benefit Statement Verified? <span class="hint">(Never rely on informal estimates)</span></label><input type="text" data-save="f_psssf" placeholder="Yes (Date verified) / Action: Request official statement"></div>
+          <div class="field"><label>Essential Post-Retirement Monthly Living Floor (TZS / month):</label><input type="text" data-save="f_floor" placeholder="Housing, food, health insurance, family basics"></div>
+        </div>
+
+        <div class="box tint">
+          <div class="box-h"><span>2. Protected Liquidity &amp; Healthcare Shield</span><span class="num">RING-FENCE</span></div>
+          <div class="field"><label>Ring-Fenced Emergency &amp; Healthcare Reserve Target (TZS):</label><input type="text" data-save="f_health" placeholder="Held strictly liquid; never risked in new ventures"></div>
+          <div class="field"><label>Productive Assets vs. Cash-Draining Possessions Audit:</label><textarea data-save="f_assets" rows="2" placeholder="Which existing assets generate cash vs. drain maintenance?"></textarea></div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-bottom:11px;">
+        <div class="box-h"><span>3. Phased 3–5 Year Productive Asset &amp; Income Architecture</span><span class="num">TRANSITION</span></div>
+        <table class="ws-table" style="margin-bottom:0;">
+          <thead><tr><th style="width:22%;">Transition Phase</th><th style="width:46%;">Productive Enterprise / Orchard / Income Pillar</th><th style="width:32%;">Downside Protection Rule</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Years 1–2 (Pilot)</strong></td><td><input type="text" data-save="f_p1" placeholder="Small tested unit while salary still covers bills"></td><td><input type="text" data-save="f_r1" placeholder="Max % of cash exposed + verification gate"></td></tr>
+            <tr><td><strong>Years 3–4 (Stabilize)</strong></td><td><input type="text" data-save="f_p2" placeholder="Scale only proven unit; establish daily manager &amp; SOPs"></td><td><input type="text" data-save="f_r2" placeholder="Documented 12-mo cash ledger"></td></tr>
+            <tr><td><strong>Year 5+ (Dignity)</strong></td><td><input type="text" data-save="f_p3" placeholder="Operating income covers living floor alongside pension"></td><td><input type="text" data-save="f_r3" placeholder="Zero lump-sum gamble on day 1 of retirement"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>4. Family Stewardship &amp; Governance Checklist</span><span class="num">LEGACY</span></div>
+        <div class="check-list" style="margin-bottom:7px;">
+          <label class="check-item"><input type="checkbox" data-save-chk="f_c1"><span>All land titles, bank accounts &amp; asset documents indexed in one safe file</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="f_c2"><span>Spouse / trusted next-of-kin briefed on key assets &amp; obligations</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="f_c3"><span>Written Will / Estate plan drafted or reviewed with a qualified advocate</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="f_c4"><span>Next generation mentored in financial discipline &amp; operations (not just handed assets)</span></label>
+        </div>
+        <div class="field" style="margin:0;"><label>Next Governance Action I Will Complete Within 30 Days:</label><input type="text" data-save="f_next" placeholder="e.g., Request official PSSSF statement + organize land title folder"></div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>Module F Take-Home Tool</strong> &middot; Educational planning only. For regulated securities or legal drafting, consult CMSA-licensed advisors &amp; advocates.</span>
+      <span>Page 7 of 8</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PAGE 8: 7-DAY PARTICIPANT ACTION, FEEDBACK & CONSENT CARD
+       Directly implements Page 5 "Seven-day follow-up" & recording consent
+       ========================================================= -->
+  <section class="sheet" id="sheet-followup">
+    <div class="sheet-head">
+      <div>
+        <div class="sh-kicker">DIVINE STUDIO PILOT &middot; DAY-0 FEEDBACK &amp; 7-DAY FOLLOW-UP RECORD</div>
+        <h1 class="sh-title">Participant Feedback, Recording Consent &amp; 7-Day Check-In</h1>
+        <div class="sh-sub">Helps Us Improve Every Session &amp; Measure Real Learning Actions Honestly</div>
+      </div>
+      <div class="sh-meta">
+        <div class="sh-pill">SUBMIT AT EXIT</div>
+        <div class="sh-inst">Results logged strictly as participant self-reports.</div>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="grid-2">
+        <div class="box tint">
+          <div class="box-h"><span>1. Workshop Exit Feedback (Collect at Min 115)</span><span class="num">DAY 0</span></div>
+          <div class="field"><label>Did you finish your 1-Page Decision Sheet today?</label>
+            <select data-save="fb_done"><option value="">Select...</option><option>Yes — fully completed</option><option>Partially — still missing 1–2 field figures</option><option>No — needed more time</option></select>
+          </div>
+          <div class="field"><label>What was the single most valuable lesson or calculation today?</label><textarea data-save="fb_best" rows="2"></textarea></div>
+          <div class="field"><label>What was unclear or should be improved before the next cohort?</label><textarea data-save="fb_imp" rows="2"></textarea></div>
+          <div class="field"><label>Would you recommend this paid workshop to a colleague? (1 = No, 5 = Definitely)</label><input type="text" data-save="fb_nps" placeholder="Score 1 to 5 + short reason"></div>
+        </div>
+
+        <div class="box tint">
+          <div class="box-h"><span>2. Optional Scoped Next Step (Zero Obligation)</span><span class="num">FOLLOW-ON</span></div>
+          <p style="font-size:11px; color:var(--muted); margin:0 0 8px;">Tick ONLY if you want us to send information on a separately scoped follow-on option (any KBA technical/agronomic service is disclosed and quoted separately from this workshop ticket):</p>
+          <div class="check-list" style="grid-template-columns:1fr; gap:7px;">
+            <label class="check-item"><input type="checkbox" data-save-chk="fb_o1"><span>Recorded Learning Pack (Edited lessons + digital calculators)</span></label>
+            <label class="check-item"><input type="checkbox" data-save-chk="fb_o2"><span>Scoped Paid Farm Readiness Assessment (On-site water/market/cash verification)</span></label>
+            <label class="check-item"><input type="checkbox" data-save-chk="fb_o3"><span>Next Live Module Workshop (Modules A, B, D, E, or F)</span></label>
+            <label class="check-item"><input type="checkbox" data-save-chk="fb_o4"><span>Corporate / Institutional Pre-Retirement Workshop for my organization</span></label>
+          </div>
+          <div class="field" style="margin-top:8px;"><label>Preferred WhatsApp / Email for 7-Day Check-In:</label><input type="text" data-save="fb_contact" placeholder="+255 ... / email@domain.com"></div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-bottom:11px;">
+        <div class="box-h"><span>3. Recording &amp; Privacy Permission (Divine Studio Media Governance)</span><span class="num">CONSENT</span></div>
+        <div class="check-list" style="grid-template-columns:1fr;">
+          <label class="check-item"><input type="checkbox" data-save-chk="fb_c1"><span>I understand selected teaching clips from this session are recorded by Divine Studio for educational publication after editorial &amp; privacy review.</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="fb_c2"><span><strong>Audience Camera Choice:</strong> [ &nbsp; ] I consent to appear in wide audience/Q&amp;A shots &nbsp;&nbsp;|&nbsp;&nbsp; [ &nbsp; ] Please keep me in the off-camera seating zone (no identifiable video/audio).</span></label>
+          <label class="check-item"><input type="checkbox" data-save-chk="fb_c3"><span>I understand my personal financial figures remain strictly private and will only be discussed if I voluntarily submit an anonymous example.</span></label>
+        </div>
+      </div>
+
+      <div class="box gold-box">
+        <div class="box-h"><span>4. Facilitator 7-Day Follow-Up Log (Completed on Day 7 via WhatsApp / Call)</span><span class="num">DAY 7 LOG</span></div>
+        <table class="ws-table" style="margin-bottom:0;">
+          <thead><tr><th style="width:28%;">7-Day Check-In Question</th><th style="width:72%;">Participant Reported Answer (Logged as Self-Report Only)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. Action Completed?</strong></td><td><input type="text" data-save="d7_act" placeholder="Which concrete step from the worksheet did the participant complete?"></td></tr>
+            <tr><td><strong>2. Missing Info Left?</strong></td><td><input type="text" data-save="d7_miss" placeholder="Which buyer, water, cost, or finance proof is still open?"></td></tr>
+            <tr><td><strong>3. Next Service Inquiry?</strong></td><td><input type="text" data-save="d7_inq" placeholder="None / Recorded Pack / Scoped Readiness Assessment / Next Workshop"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span><strong>7-Day Follow-Up &amp; Privacy Standard</strong> &middot; Matches Page 5 of Founders' Working Paper (4 Nov 2026).</span>
+      <span>Page 8 of 8</span>
+    </div>
+  </section>
+
+</div>
+
+<script>
+const STORAGE_KEY = 'jw_workbook_v1';
+
+function fmtTZS(n) {
+  if (!isFinite(n)) return 'TZS _________';
+  const sign = n < 0 ? '-' : '';
+  return sign + 'TZS ' + Math.round(Math.abs(n)).toLocaleString('en-US');
+}
+
+function numVal(id) {
+  const el = document.getElementById(id);
+  if (!el || el.value === '') return null;
+  const v = Number(el.value);
+  return isFinite(v) ? v : null;
+}
+
+function recalcPilot() {
+  const avail = numVal('p_avail');
+  const commit = numVal('p_commit');
+  const capex = numVal('p_capex');
+  const opex = numVal('p_opex');
+  const months = numVal('p_months');
+
+  const capStrip = document.getElementById('cap-strip');
+  const burnStrip = document.getElementById('burn-strip');
+  const capOut = document.getElementById('p_cap_out');
+  const burnOut = document.getElementById('p_burn_out');
+
+  let cap = null;
+  if (avail !== null && commit !== null) {
+    cap = avail - commit;
+    capOut.textContent = fmtTZS(cap);
+    capStrip.className = 'calc-strip ' + (cap > 0 ? 'ok' : 'warn');
+  } else {
+    capOut.textContent = 'TZS _________';
+    capStrip.className = 'calc-strip';
+  }
+
+  if (capex !== null && opex !== null && months !== null) {
+    const burn = capex + (opex * months);
+    if (cap !== null) {
+      const gap = cap - burn;
+      burnOut.textContent = fmtTZS(burn) + (gap >= 0 ? ' (FITS CAP: +' + Math.round(gap).toLocaleString('en-US') + ')' : ' (SHORTFALL: -' + Math.round(Math.abs(gap)).toLocaleString('en-US') + ')');
+      burnStrip.className = 'calc-strip ' + (gap >= 0 ? 'ok' : 'warn');
+    } else {
+      burnOut.textContent = fmtTZS(burn);
+      burnStrip.className = 'calc-strip';
+    }
+  } else {
+    burnOut.textContent = 'TZS _________';
+    burnStrip.className = 'calc-strip';
+  }
+}
+
+function recalcModA() {
+  const inc = numVal('a_inc');
+  const ess = numVal('a_ess');
+  const leak = numVal('a_leak') || 0;
+  const cash = numVal('a_cash');
+  const debt = numVal('a_debt') || 0;
+
+  const emgTarget = ess !== null ? ess * 6 : null;
+  document.getElementById('a_emg_target').value = emgTarget !== null ? fmtTZS(emgTarget) : '';
+
+  const surpStrip = document.getElementById('a-surplus-strip');
+  const surpOut = document.getElementById('a_surp_out');
+  if (inc !== null && ess !== null) {
+    const surp = inc - ess - leak;
+    surpOut.textContent = fmtTZS(surp);
+    surpStrip.className = 'calc-strip ' + (surp >= 0 ? 'ok' : 'warn');
+  } else {
+    surpOut.textContent = 'TZS _________';
+    surpStrip.className = 'calc-strip';
+  }
+
+  const capStrip = document.getElementById('a-cap-strip');
+  const capOut = document.getElementById('a_cap_out');
+  if (cash !== null && emgTarget !== null) {
+    const invCap = Math.max(0, cash - emgTarget - debt);
+    capOut.textContent = fmtTZS(invCap);
+    capStrip.className = 'calc-strip ' + (invCap > 0 ? 'ok' : 'warn');
+  } else {
+    capOut.textContent = 'TZS _________';
+    capStrip.className = 'calc-strip';
+  }
+}
+
+function recalcModE() {
+  const price = numVal('e_price');
+  const cost = numVal('e_cost');
+  const strip = document.getElementById('e-margin-strip');
+  const out = document.getElementById('e_marg_out');
+  if (price !== null && cost !== null && price > 0) {
+    const contrib = price - cost;
+    const pct = Math.round((contrib / price) * 100);
+    out.textContent = fmtTZS(contrib) + ' (' + pct + '%)';
+    strip.className = 'calc-strip ' + (pct >= 25 ? 'ok' : 'warn');
+  } else {
+    out.textContent = 'TZS _________ (___%)';
+    strip.className = 'calc-strip';
+  }
+}
+
+function saveState() {
+  const data = {};
+  document.querySelectorAll('[data-save]').forEach(el => { data[el.dataset.save] = el.value; });
+  document.querySelectorAll('[data-save-chk]').forEach(el => { data['chk_' + el.dataset.saveChk] = el.checked; });
+  document.querySelectorAll('[data-save-radio]:checked').forEach(el => { data['rad_' + el.dataset.saveRadio] = el.value; });
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (e) {}
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const data = JSON.parse(raw);
+    document.querySelectorAll('[data-save]').forEach(el => { if (data[el.dataset.save] !== undefined) el.value = data[el.dataset.save]; });
+    document.querySelectorAll('[data-save-chk]').forEach(el => { if (data['chk_' + el.dataset.saveChk] !== undefined) el.checked = !!data['chk_' + el.dataset.saveChk]; });
+    document.querySelectorAll('[data-save-radio]').forEach(el => { if (data['rad_' + el.dataset.saveRadio] === el.value) el.checked = true; });
+  } catch (e) {}
+  recalcPilot();
+  recalcModA();
+  recalcModE();
+}
+
+function clearSaved() {
+  if (!confirm('Clear all typed figures so the sheets are clean blanks ready to print?')) return;
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+  document.querySelectorAll('[data-save]').forEach(el => { el.value = ''; });
+  document.querySelectorAll('[data-save-chk], [data-save-radio]').forEach(el => { el.checked = false; });
+  recalcPilot(); recalcModA(); recalcModE();
+}
+
+function printMode(mode) {
+  document.body.classList.remove('print-pilot-only', 'print-pilot-pack');
+  if (mode === 'pilot-only') document.body.classList.add('print-pilot-only');
+  if (mode === 'pilot-pack') document.body.classList.add('print-pilot-pack');
+  window.print();
+}
+
+document.addEventListener('input', saveState);
+document.addEventListener('change', saveState);
+window.addEventListener('DOMContentLoaded', loadState);
+</script>
+</body>
+</html>
+

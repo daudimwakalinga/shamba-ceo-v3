@@ -1,0 +1,516 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenga Wealth — Co-Founders' Meeting Minutes &amp; Strategic Execution Plan (12 Dec 2026)</title>
+<style>
+  :root {
+    --forest: #0B261F;
+    --forest-dk: #061611;
+    --forest-md: #143E32;
+    --gold: #C89A3B;
+    --gold-lt: #EBCA7E;
+    --gold-bg: #FAF3E1;
+    --ivory: #FBF9F4;
+    --tint: #F3EFE6;
+    --ink: #17221E;
+    --muted: #52635D;
+    --line: #D8D2C5;
+    --green: #157347;
+    --green-bg: #E9F6EF;
+    --red: #A82E24;
+    --red-bg: #FDECEB;
+    --amber: #8E5600;
+    --amber-bg: #FFF5E0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #1C2522;
+    color: var(--ink);
+    line-height: 1.5;
+    font-size: 13.5px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 90;
+    background: var(--forest-dk);
+    border-bottom: 3px solid var(--gold);
+    padding: 11px 22px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    color: #fff;
+  }
+  .topbar .left { display: flex; align-items: center; gap: 10px; }
+  .pill { background: var(--gold); color: var(--forest-dk); font-weight: 800; font-size: 10.5px; padding: 3px 9px; border-radius: 999px; letter-spacing: 0.07em; text-transform: uppercase; }
+  .topbar strong { font-family: Georgia, serif; font-size: 15px; }
+  .tb-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.08); color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .btn:hover { background: rgba(255,255,255,0.18); }
+  .btn-gold { background: var(--gold); color: var(--forest-dk); border-color: var(--gold); font-weight: 800; }
+
+  .doc {
+    max-width: 900px;
+    margin: 24px auto 52px;
+    background: #fff;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.4);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .cover {
+    background: linear-gradient(135deg, var(--forest-dk) 0%, var(--forest) 65%, var(--forest-md) 100%);
+    color: #fff;
+    padding: 34px 40px 28px;
+    border-bottom: 5px solid var(--gold);
+  }
+  .cover .kicker {
+    font-family: Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--gold-lt);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .cover h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0 0 8px;
+    line-height: 1.2;
+  }
+  .cover .sub {
+    color: #D2E2DC;
+    font-size: 14px;
+    margin: 0 0 18px;
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(200,154,59,0.35);
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+  .meta-grid span { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold-lt); margin-bottom: 2px; }
+  .meta-grid strong { color: #fff; font-weight: 600; }
+
+  .content { padding: 28px 40px 36px; }
+  h2 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: var(--forest);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 5px;
+    margin: 24px 0 12px;
+    page-break-after: avoid;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 {
+    font-size: 14.5px;
+    color: var(--forest-md);
+    margin: 15px 0 6px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 10px; }
+  ul, ol { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+
+  .callout {
+    background: var(--gold-bg);
+    border-left: 4px solid var(--gold);
+    padding: 12px 15px;
+    border-radius: 0 6px 6px 0;
+    margin: 12px 0 16px;
+    page-break-inside: avoid;
+  }
+  .callout.green { background: var(--green-bg); border-left-color: var(--green); }
+  .callout.red { background: var(--red-bg); border-left-color: var(--red); }
+  .callout strong.ctitle { display: block; color: var(--forest); margin-bottom: 4px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 12px 0 16px;
+    page-break-inside: avoid;
+  }
+  .kpi {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--forest);
+    border-radius: 5px;
+    padding: 10px 12px;
+  }
+  .kpi .k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+  .kpi .v { font-family: Georgia, serif; font-size: 19px; font-weight: 700; color: var(--forest); margin: 3px 0; }
+  .kpi .s { font-size: 11px; color: var(--muted); }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 16px;
+    font-size: 12.2px;
+  }
+  th {
+    background: var(--forest);
+    color: #fff;
+    text-align: left;
+    padding: 7px 9px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  td {
+    border: 1px solid var(--line);
+    padding: 7px 9px;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #FCFAF5; }
+  tr { page-break-inside: avoid; }
+
+  .tag {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10.5px;
+    font-weight: 700;
+    font-family: Consolas, monospace;
+  }
+  .tag-daudi { background: #E3F1EA; color: #0E5A36; }
+  .tag-luka { background: #E9EEF8; color: #1E4488; }
+  .tag-joint { background: var(--gold-bg); color: #7C5100; }
+  .tag-done { background: #D9F2E5; color: #0B5D36; }
+  .tag-risk { background: var(--red-bg); color: var(--red); }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 10px 0 16px;
+  }
+  .card {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 12px 14px;
+    page-break-inside: avoid;
+  }
+  .card h4 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    color: var(--forest);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+
+  .sign-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 20px;
+    page-break-inside: avoid;
+  }
+  .sign-col {
+    border: 1px solid var(--line);
+    background: var(--ivory);
+    border-radius: 6px;
+    padding: 14px 16px;
+  }
+  .sign-line {
+    border-bottom: 1.5px solid #8A8476;
+    height: 28px;
+    margin: 10px 0 6px;
+  }
+  .doc-foot {
+    background: var(--ivory);
+    border-top: 1px solid var(--line);
+    padding: 12px 40px;
+    font-size: 11px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @page { size: A4 portrait; margin: 10mm; }
+  @media print {
+    body { background: #fff !important; font-size: 11.2px; line-height: 1.44; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .topbar { display: none !important; }
+    .doc { max-width: none; margin: 0; box-shadow: none; border-radius: 0; }
+    .cover { padding: 18px 24px 14px; }
+    .content { padding: 14px 24px 12px; }
+    h2 { margin: 18px 0 9px; }
+    .sign-box { margin-top: 12px; }
+    .doc-foot { padding: 7px 24px; }
+    .page-break { page-break-before: always; break-before: page; }
+  }
+  @media (max-width: 720px) {
+    .meta-grid, .kpi-row, .card-grid, .sign-box { grid-template-columns: 1fr; }
+    .cover, .content { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="left">
+    <span class="pill">DELIVERABLE 01</span>
+    <strong>Co-Founders' Minutes &amp; Strategic Plan (12 Dec 2026)</strong>
+  </div>
+  <div class="tb-btns">
+    <a class="btn" href="../index.html">&#8592; Submission Pack Hub</a>
+    <a class="btn" href="../execution-hub.html">Command Center</a>
+    <button class="btn btn-gold" onclick="window.print()">&#128424; Print / Save as PDF</button>
+  </div>
+</div>
+
+<article class="doc">
+  <header class="cover">
+    <div class="kicker">JENGA WEALTH &times; KILIMO BIASHARA AFRICA &middot; VERIFIED FOUNDERS' RECORD (V2.0)</div>
+    <h1>Co-Founders' Strategic Working Session: Official Minutes &amp; Execution Plan Ahead</h1>
+    <p class="sub">Full speaker-verified synthesis of the 120-minute founders' meeting, 15 binding resolutions, corrected task ownership, and Senior Director's forward risk &amp; launch plan for January 2027.</p>
+    <div class="meta-grid">
+      <div><span>Session Date</span><strong>Saturday, 12 Dec 2026</strong></div>
+      <div><span>Co-Founders Present</span><strong>Daudi Mwakalinga &amp; Lukamaja Masunga</strong></div>
+      <div><span>Verified Audio Duration</span><strong>120 min 36 sec (Full Review)</strong></div>
+      <div><span>Document Status</span><strong>Ready for Co-Founder Endorsement</strong></div>
+    </div>
+  </header>
+
+  <div class="content">
+
+    <h2>1. Executive Summary</h2>
+    <p>On Saturday, 12 December 2026, Co-Founders <strong>Daudi Clemence Mwakalinga</strong> (Kilimo Biashara Africa &mdash; Commercial Agronomy, Systems, AI/Digital &amp; Growth) and <strong>Lukamaja Masunga</strong> (Finance, Banking Credit, HR/Staffing, Edutainment &amp; Shamba Fortune) held a comprehensive two-hour strategic working session to lock the commercial launch model for <strong>Jenga Wealth</strong>.</p>
+    <p>The session produced a decisive pivot from an uncertain, free/student-tilted December event dependent on an unresponsive venue host to a <strong>self-funding, professionally positioned, paid launch event in January 2027</strong> targeting <strong>busy salaried professionals</strong> in Dar es Salaam under the co-branded banner <strong>&ldquo;Kilimo Biashara in partnership with Jenga Wealth&rdquo;</strong>.</p>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="k">Launch Window</div><div class="v">Jan 2027</div><div class="s">Exact date locked after venue quote</div></div>
+      <div class="kpi"><div class="k">Module One Cap</div><div class="v">100 Seats</div><div class="s">Double urgency: seats + rising fee</div></div>
+      <div class="kpi"><div class="k">Ticket Pricing</div><div class="v">50k / 70k</div><div class="s">TSh 50k Wks 1–2 &rarr; TSh 70k Wk 3</div></div>
+      <div class="kpi"><div class="k">Target Gross</div><div class="v">TSh 5.0M</div><div class="s">100% self-funds venue, media &amp; music</div></div>
+    </div>
+
+    <div class="callout green">
+      <strong class="ctitle">Core Commercial Thesis Agreed by Both Founders</strong>
+      Salaried professionals (heads of department, managers, bankers, engineers, doctors, civil servants) have <strong>predictable monthly cash flow</strong>, <strong>strong access to salary-backed bank credit</strong>, and an active desire to build an agricultural side venture&mdash;yet lack technical know-how, time, and farm management systems. Jenga Wealth will teach <strong>&ldquo;the What and the Why&rdquo;</strong> in high-energy executive sessions and monetize <strong>&ldquo;the How&rdquo;</strong> (manuals, verified inputs delivered to offices, farm readiness visits, and monthly farm management retainers).
+    </div>
+
+    <h2>2. Fifteen Binding Co-Founders' Resolutions</h2>
+    <table>
+      <thead>
+        <tr><th style="width:5%;">#</th><th style="width:28%;">Resolution</th><th style="width:67%;">Agreed Scope &amp; Operational Rule</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>R1</strong></td><td><strong>Move Event to January 2027</strong></td><td>Do not pursue or disturb Mr. Nyanda during December 2026. Lock the January 2027 date at the next in-person review session once sample ads are approved.</td></tr>
+        <tr><td><strong>R2</strong></td><td><strong>Freeze All Invitations</strong></td><td>Zero attendee outreach until venue, date, and commercial terms are confirmed in writing&mdash;protecting brand credibility from early apologies or postponements.</td></tr>
+        <tr><td><strong>R3</strong></td><td><strong>Reframe Venue Host as Paid Commercial Vendor</strong></td><td>Mr. Nyanda is a <strong>transitional bridge</strong>, not a long-term venture partner. Engage his hall, sound/recording gear, and musicians (keyboard, guitar, vocalist) strictly on a fixed commercial fee on Jenga Wealth's schedule&mdash;or book an alternative commercial venue.</td></tr>
+        <tr><td><strong>R4</strong></td><td><strong>Primary Niche: Busy Salaried Professionals</strong></td><td>Core market = salaried professionals (working class, managers, executives); secondary = business owners. University students are strictly reserved for future CSR and optional seat-fill contingency.</td></tr>
+        <tr><td><strong>R5</strong></td><td><strong>Paid Event From Day One</strong></td><td>Reject a free launch event. Leverage KBA's proven paid demand (clients already pay TSh 47k–100k for digital guides and TSh 687k for a field visit) so paying attendees fund venue, production, and refreshments upfront.</td></tr>
+        <tr><td><strong>R6</strong></td><td><strong>3-Week Double-Urgency Pricing</strong></td><td><strong>Weeks 1–2 Early Bird: TSh 50,000</strong>; <strong>Week 3 Final Week: TSh 70,000</strong>. Pricing must match the executive standing of both trainers and target audience (reject TSh 20k–30k cheap positioning).</td></tr>
+        <tr><td><strong>R7</strong></td><td><strong>100-Seat Cap Branded &ldquo;Module One&rdquo;</strong></td><td>Cap Cohort 1 at <strong>100 seats</strong> (&ldquo;Module One&rdquo;) to establish both seat scarcity and structured progression toward Module Two. Target gross = TSh 5,000,000.</td></tr>
+        <tr><td><strong>R8</strong></td><td><strong>Individual Tickets Only</strong></td><td>No couples' discount ticket. Agricultural side ventures among professionals are predominantly initiated individually.</td></tr>
+        <tr><td><strong>R9</strong></td><td><strong>Co-Branded Launch Funnel</strong></td><td>Market publicly as <strong>&ldquo;Kilimo Biashara in partnership with Jenga Wealth&rdquo;</strong> to borrow KBA's established market trust, while routing registration through the <strong>Jenga Wealth website &amp; form</strong> and delivering in-room as the <strong>Jenga Wealth Movement</strong>.</td></tr>
+        <tr><td><strong>R10</strong></td><td><strong>Indoor Fundamentals First; Farm Visits Phase 2</strong></td><td>Launch with an executive indoor workshop covering fundamentals and remote farm systems. Defer harvest-day field visits until Shamba Fortune greenhouses are replanted (or select partner farms are scheduled).</td></tr>
+        <tr><td><strong>R11</strong></td><td><strong>Demand-Led Curriculum &amp; &ldquo;Crop A&rdquo; Example</strong></td><td>Embed a short questionnaire in the registration form (&ldquo;What do you want to learn?&rdquo;). Module One addresses the root failure points of part-time professional farmers using <strong>one worked crop (&ldquo;Crop A&rdquo;)</strong>. Post-class lesson ratings directly determine Module Two (targeting ~50% returning participants + 50% new).</td></tr>
+        <tr><td><strong>R12</strong></td><td><strong>&ldquo;4 + 4 + 2&rdquo; High-Energy Slide Rule</strong></td><td>Do NOT present all 66 slides of the master deck in one sitting. Use <strong>10 high-impact slides</strong>: <strong>4 no-miss slides from Daudi</strong> + <strong>4 no-miss slides from Lukamaja</strong> + <strong>2 agreed joint connecting slides</strong> so handovers feel like one unified investment team.</td></tr>
+        <tr><td><strong>R13</strong></td><td><strong>Edu-Entertainment Pacing &amp; Energy Lock</strong></td><td>~45 minutes focused teaching &rarr; ~10 minutes live acoustic musical transition &rarr; ~45 minutes Session 2 + Q&amp;A. Close while audience energy is still high (<em>&ldquo;a good dancer knows when to leave&rdquo;</em>; <em>&ldquo;muonjo wa mchuzi&rdquo;</em>).</td></tr>
+        <tr><td><strong>R14</strong></td><td><strong>Bilingual Executive Communication Standard</strong></td><td>Advertise and teach in polished Swahili strategically blended with sharp English professional terms (e.g., <em>dilemma, side hustle, busy professional farmer, ROI, governance</em>) to signal peer-level credibility and filter for the target executive tier.</td></tr>
+        <tr><td><strong>R15</strong></td><td><strong>Two-Stage Creative &amp; Launch Approval Gate</strong></td><td>Daudi shares campaign plan, research brief, landing page, and sample ads online (Dec 16–17) during his Mbeya travel &rarr; Lukamaja reviews and comments online &rarr; full in-person review locks final ads, joint slides, commercial venue, and January date before launch.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Detailed Discussion Record (Verified Against Full 120-Min Audio)</h2>
+
+    <h3>3.1 Venue Host Assessment &amp; Shift to Commercial Terms (00:00–09:45; 90:47–92:35)</h3>
+    <ul>
+      <li><strong>Chronology Reported by Lukamaja:</strong> Mr. Nyanda (whom Lukamaja knows closely from the same church choir circle) moved the initially proposed 13 December date to give room to a choir engagement, proposed 19/20 December, then informed Lukamaja that 20 December evening was taken by a church choir live video recording requiring his presence. Following illness and missed follow-ups/unanswered WhatsApp messages, Lukamaja noted Nyanda effectively <em>&ldquo;managed us out&rdquo;</em> without offering an alternative date.</li>
+      <li><strong>Shared Character Assessment:</strong> Both founders agreed Nyanda is well-intentioned but struggles to say &ldquo;no&rdquo; and operates in a last-minute style. Both concurred that borrowing a venue creates dependency and exposes Jenga Wealth to reputational harm if invitations were already out.</li>
+      <li><strong>Strategic Pivot:</strong> Stop treating Nyanda as an equity/core partner. In January 2027, engage him strictly as a <strong>paid commercial vendor</strong> (fixed commercial rate for hall + equipment + keyboard/guitar/vocalist on Jenga Wealth's confirmed date/time), and move to a larger or independent commercial venue as soon as classes outgrow the space.</li>
+    </ul>
+
+    <h3>3.2 Master Deck Review, &ldquo;4 + 4 + 2&rdquo; Architecture &amp; Edu-Entertainment (09:46–20:00)</h3>
+    <ul>
+      <li><strong>Master Deck Feedback:</strong> Lukamaja commended Daudi's compiled 6-module master presentation (visuals, statistical graphics, and structure), noting it qualifies well but would take 2–3 hours if delivered in full. Daudi clarified the 66-slide deck is the <em>master library</em>; for a single event they pull 1–2 focused modules.</li>
+      <li><strong>Corrected Review Ownership:</strong> Daudi asked <strong>Lukamaja</strong> to review the finance sections where Lukamaja leads (removing anything non-applicable and adding his banking/HR depth) and pick his <strong>4 no-miss slides</strong>, while <strong>Daudi</strong> selects his <strong>4 no-miss agribusiness/execution slides</strong>. Together they will lock <strong>2 joint bridge slides</strong> so Daudi's close seamlessly hands the baton to Lukamaja (and vice versa), presenting active practical farming and financial/passive wealth strategy as one integrated investment journey.</li>
+      <li><strong>Energy &amp; Format Discipline:</strong> Lukamaja emphasized leaving participants hungry for more (the cook tasting <em>mchuzi</em> lightly rather than eating the whole meal in the kitchen), and Daudi reinforced that <em>&ldquo;a good dancer knows when to leave.&rdquo;</em> Daudi proposed 45-minute teaching blocks broken by a 10-minute musical break; Lukamaja confirmed he will coordinate the acoustic edutainment rehearsal once commercial studio access is booked in January.</li>
+    </ul>
+
+    <h3>3.3 Audience Clarification &amp; Why Salaried Professionals Are the Core Niche (20:00–33:48; 76:15–82:35; 92:36–98:55)</h3>
+    <ul>
+      <li><strong>Rejecting the Student Fellowship Model:</strong> Lukamaja confirmed the campus-student angle came mainly from Nyanda's fellowship mindset. Both founders agreed Jenga Wealth is a <strong>commercial enterprise</strong>; students lack capital to buy inputs, seedlings, or advisory retainers and belong strictly in future CSR or Plan B seat-fill contingency.</li>
+      <li><strong>Why Salaried Professionals Win (Lukamaja's Banking Insight):</strong>
+        <ol>
+          <li><em>Predictable &amp; Rising Disposable Income:</em> Monthly salaries arrive consistently and grow with increments/promotions; unlike traders whose cash flow fluctuates, salaried professionals spend readily knowing next month's salary is assured.</li>
+          <li><em>Ready Access to Bank Credit:</em> Commercial banks aggressively pursue salary-backed loans because repayments are deducted at source with minimal default risk while generating processing fees, insurance, and account revenue across hundreds of borrowers (vs. concentrated risk in a few large business loans).</li>
+          <li><em>Active Search for Productive Side Ventures:</em> Established Kariakoo traders rarely abandon proven trading lines for farming; salaried executives actively look for where to deploy savings/loans into productive assets.</li>
+          <li><em>Executive Match &amp; Competitive Moat:</em> Heads of department, managers, and senior staff reject generic farm workshops where there is a cultural/professional mismatch, while pure finance coaches lack practical commercial agronomy. Both Daudi and Lukamaja speak fluent corporate finance, strategy, and real hands-on farming.</li>
+        </ol>
+      </li>
+      <li><strong>Three Sub-Segments to Serve:</strong> (a) Owners of underperforming farms (illustrated by Daudi's live case of a senior government official with 3,000 coconut trees on 30+ acres unable to diagnose pest/fungus/fertilizer gaps despite a TSh 1,000/nut market and TSh 6M single-application fertilizer requirement); (b) Newcomers with capital seeking a credible entry plan; and (c) Disappointed part-time farmers previously burned by unsupervised caretakers.</li>
+    </ul>
+
+    <h3>3.4 Paid Launch Economics, Pricing Psychology &amp; Co-Branding (33:49–45:10; 59:46–69:55)</h3>
+    <ul>
+      <li><strong>Proof of Paid Demand (Daudi's Field Evidence):</strong> KBA clients already pay TSh 47,000–100,000 for digital soft-copy farming books, a YouTube viewer in Kilolo/Iringa paid <strong>TSh 687,000</strong> (TSh 100k books + TSh 500k field visit &amp; arrangements, leading to a ~TSh 3M tree-planting follow-on), and an earlier WhatsApp-only training raised ~TSh 5M (funding guest trainers at TSh 200k–500k each).</li>
+      <li><strong>Double-Urgency Offer Structure:</strong> TSh 50,000 early bird (Weeks 1–2) &rarr; TSh 70,000 final week (Week 3), capped at 100 participants (&ldquo;Module One&rdquo;). Pricing below TSh 50k creates status inconsistency with executive trainers. Plan B: if paid turnout falls below room fill after the 3-week push, fill empty seats discreetly with invited students while paid revenue covers direct costs.</li>
+      <li><strong>Brand Trust Bridge:</strong> Because Jenga Wealth has zero follower history yet, ads run as <strong>&ldquo;Kilimo Biashara in partnership with Jenga Wealth&rdquo;</strong>, directing leads to the Jenga Wealth website/registration form and onboarding them inside the room into the Jenga Wealth Movement.</li>
+    </ul>
+
+    <h3>3.5 Indoor Curriculum, Shamba Fortune Readiness &amp; Multi-Stream Ecosystem (45:11–59:45; 105:00–114:25)</h3>
+    <ul>
+      <li><strong>Indoor First, Demo Farms Phase 2:</strong> Lukamaja confirmed the Shamba Fortune greenhouses (Kikoo / Mwalusembe, Mkuranga) currently hold cowpeas (<em>kunde</em>) during a pest-break cycle and should NOT host paid visits until replanted and actively fruiting/harvesting (coloured peppers, tomatoes, plus outdoor Malkia/Red Royal papaya, 1-acre watermelon, and sweet corn). In the interim, indoor Module One opens direct access to advisory and partner-farm visits (Kigamboni papaya, coconut farm, Mvomero 50+ acre mango/citrus orchards at ~TSh 500k host logistics fee).</li>
+      <li><strong>Lukamaja's Distinct Teaching Pillars:</strong> (1) Agricultural bankability &amp; accessing low-cost credit; (2) Farm staffing, hiring the right manager, HR governance, and team motivation.</li>
+      <li><strong>&ldquo;Have Your Farm Managed by Jenga Wealth&rdquo; &amp; Institutional Scale:</strong> Both founders aligned on building a scalable institutional model independent of their personal physical presence&mdash;recruiting diploma-level agronomists, training them in-house (Lukamaja leading customer service &amp; relationship management), stationing managers regionally (e.g., Bagamoyo, Morogoro) with regular reporting and periodic &ldquo;branch-manager style&rdquo; refreshers, supported by <strong>&ldquo;Seeds Delivered to Your Office&rdquo;</strong> (bodaboda executive delivery), agro-dealer commissions, a Jenga Wealth Agro-Duka &amp; Seedling Hub, and eventual banking/agribusiness corporate partnerships.</li>
+    </ul>
+
+    <h3>3.6 AI Integration &amp; Transparent Digital Sales Assistant (69:57–76:20; 98:56–102:35)</h3>
+    <ul>
+      <li><strong>Live Proof During Meeting:</strong> At 10:15 during the meeting, Daudi's KBA AI assistant closed a TSh 29,000 banana book sale automatically. Daudi demonstrated his AI video production workflow and discussed combining authentic human footage with AI-assisted content (including potentially cloning Lukamaja's voice with consent for Jenga Wealth educational reach).</li>
+      <li><strong>High-Trust AI Transparency Rule:</strong> When a prospect realized they were chatting with an AI assistant and questioned it, the bot replied honestly: <em>&ldquo;Unaongea na msaidizi wa kidijitali wa Kilimo Biashara... ukihitaji mtu wa timu yetu naweza kukuunganisha naye.&rdquo;</em> Lukamaja praised this strongly, noting executive buyers respect organized digital-first companies that disclose automation honestly and escalate complex queries to humans.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <h2>4. Corrected Master Action Matrix &amp; Delivery Status</h2>
+    <p><em>Note: Ownership below is strictly verified against the unabridged 120-minute audio (correcting earlier draft swaps on deck review, finance slides, and edutainment coordination).</em></p>
+
+    <table>
+      <thead>
+        <tr><th style="width:5%;">#</th><th style="width:41%;">Action Item / Deliverable</th><th style="width:14%;">Owner</th><th style="width:16%;">Target Date</th><th style="width:24%;">Current Status (16 Dec)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>A1</strong></td><td><strong>Verified Co-Founders' Minutes &amp; Strategic Plan (12 Dec 2026)</strong> for Lukamaja endorsement</td><td><span class="tag tag-daudi">Daudi</span></td><td>16 Dec 2026</td><td><span class="tag tag-done">COMPLETE &mdash; Pack Doc 01</span></td></tr>
+        <tr><td><strong>A2</strong></td><td><strong>Module One Campaign Plan &amp; Marketing Strategy</strong> (co-brand, 3-wk 50k/70k funnel, budget, KPIs)</td><td><span class="tag tag-daudi">Daudi</span></td><td>16 Dec 2026</td><td><span class="tag tag-done">COMPLETE &mdash; Pack Doc 02</span></td></tr>
+        <tr><td><strong>A3</strong></td><td><strong>Sample Audio, Video &amp; Executive Text Ads Pack</strong> (incl. &ldquo;3 Mistakes Busy Professionals Make&rdquo; &amp; &ldquo;Boss, Tuma Pesa&rdquo; V7)</td><td><span class="tag tag-daudi">Daudi</span></td><td>16 Dec 2026</td><td><span class="tag tag-done">COMPLETE &mdash; Pack Doc 02 + MP4s</span></td></tr>
+        <tr><td><strong>A4</strong></td><td><strong>Market Research &amp; Data Brief</strong> (Tanzania salaried professionals, BoT personal loans, side-hustle farming)</td><td><span class="tag tag-joint">Daudi + Luka</span></td><td>16–17 Dec 2026</td><td><span class="tag tag-done">DAUDI PART COMPLETE &mdash; Doc 03</span></td></tr>
+        <tr><td><strong>A5</strong></td><td><strong>Jenga Wealth Landing Page &amp; Registration Form</strong> with &ldquo;What Would You Like to Learn?&rdquo; survey</td><td><span class="tag tag-daudi">Daudi</span></td><td>17 Dec 2026</td><td><span class="tag tag-done">LIVE &mdash; pilot-register.html</span></td></tr>
+        <tr><td><strong>A6</strong></td><td><strong>Daudi's 4 No-Miss Slides + Streamlined &ldquo;4+4+2&rdquo; Module One PPTX</strong> (with placeholders for Luka's review)</td><td><span class="tag tag-daudi">Daudi</span></td><td>17 Dec 2026</td><td><span class="tag tag-done">COMPLETE &mdash; 10-Slide PPTX</span></td></tr>
+        <tr><td><strong>A7</strong></td><td><strong>Review Finance Sections of Master Deck &amp; Lock 4 No-Miss Finance/HR Slides</strong></td><td><span class="tag tag-luka">Lukamaja</span></td><td>17–19 Dec 2026</td><td>Pending Luka online review</td></tr>
+        <tr><td><strong>A8</strong></td><td><strong>Review Sample Ads &amp; Campaign Plan Online</strong> (provide edits, approvals &amp; professional filter check)</td><td><span class="tag tag-luka">Lukamaja</span></td><td>Upon receipt</td><td>Pending Luka online review</td></tr>
+        <tr><td><strong>A9</strong></td><td><strong>Begin Controlled Online Ad A/B Test</strong> (demand &amp; CPL validation post-approval)</td><td><span class="tag tag-daudi">Daudi</span></td><td>Post-A8 greenlight</td><td>Test matrix ready in Doc 02</td></tr>
+        <tr><td><strong>A10</strong></td><td><strong>In-Person Post-Mbeya Alignment Session</strong>: approve final ads, lock 2 joint slides, pick Jan date</td><td><span class="tag tag-joint">Daudi + Luka</span></td><td>Late Dec 2026</td><td>Agenda pre-built (Sec 6.8)</td></tr>
+        <tr><td><strong>A11</strong></td><td><strong>Obtain Written Commercial Venue &amp; Music Quotes</strong> (Nyanda commercial rate + 3 Dar backups; do NOT disturb in Dec)</td><td><span class="tag tag-joint">Joint (Confirm Lead)</span></td><td>2–5 Jan 2027</td><td>RFQ template ready (Doc 05)</td></tr>
+        <tr><td><strong>A12</strong></td><td><strong>Prepare Lukamaja's Module One Delivery</strong> (Agricultural bankability/credit + farm staffing/HR + acoustic break)</td><td><span class="tag tag-luka">Lukamaja</span></td><td>Mid Jan 2027</td><td>Integrated in 10-Slide Deck</td></tr>
+        <tr><td><strong>A13</strong></td><td><strong>Shamba Fortune Replanting &amp; Harvest-Day Visit Plan</strong> (greenhouse peppers/tomatoes + papaya/watermelon/sweet corn)</td><td><span class="tag tag-joint">Daudi + Luka</span></td><td>Q1 2027 (Post-M1)</td><td>Phased blueprint ready (Doc 05)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Phased Ecosystem Idea Bank (Monetization Roadmap)</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h4>Phase 1 &middot; Immediate Launch (Jan–Feb 2027)</h4>
+        <ul>
+          <li><strong>Module One Paid Masterclass:</strong> 100 seats @ TSh 50k/70k (TSh 5M target gross).</li>
+          <li><strong>Pre-Class Survey &amp; Post-Class Rating:</strong> Proprietary Tanzania market data locking Module Two (~50% repeat target).</li>
+          <li><strong>AI + Human WhatsApp Funnel:</strong> Transparent 24/7 digital lead qualification + human closing for high-ticket inquiries.</li>
+          <li><strong>Digital Manuals &amp; Workbooks:</strong> Instant upsell of crop guides + 1-Page Decision Sheet.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Phase 2 &middot; Direct Monetization (&ldquo;The How&rdquo;, Q1–Q2 2027)</h4>
+        <ul>
+          <li><strong>Paid Farm Readiness Visits:</strong> Diagnostic field audits &amp; revival plans (TSh 500k–750k+ per site).</li>
+          <li><strong>&ldquo;Seeds Delivered to Your Office&rdquo;:</strong> Executive bodaboda delivery of certified seeds/seedlings to Dar workplaces (agro-dealer commission &rarr; own margin).</li>
+          <li><strong>Harvest-Day Field Classes:</strong> Shamba Fortune (replanted greenhouses + papaya/watermelon/sweet corn) &amp; partner farms (Kigamboni papaya, Mvomero 50+ acre mango/citrus).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Phase 3 &middot; Recurring &amp; Institutional (H2 2027)</h4>
+        <ul>
+          <li><strong>&ldquo;Have Your Farm Managed by Jenga Wealth&rdquo;:</strong> Milestone-based monthly farm management &amp; revival retainers.</li>
+          <li><strong>In-House Agronomist Academy:</strong> Diploma agronomists coached by Lukamaja in client relationship management, stationed regionally (Bagamoyo, Morogoro) with branch-style monthly refreshers.</li>
+          <li><strong>Jenga Wealth Agro-Duka &amp; Seedling Hub:</strong> Client-exclusive member discounts for managed farms.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Phase 4 &middot; National Brand &amp; Partnerships (2028+)</h4>
+        <ul>
+          <li><strong>Commercial Bank &amp; Agribusiness Partnerships:</strong> Co-sponsored executive clinics and de-risked agri-loan pipelines (including post-merger NBC/Absa, NMB, CRDB).</li>
+          <li><strong>National Media &amp; Regional Branches:</strong> Radio/TV executive authority, regional hub managers, and international agribusiness conferences&mdash;running independent of founders' daily travel.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>6. Senior Strategic Director's &ldquo;Plan Ahead&rdquo; Advisory (8 Critical Pre-Launch Decisions)</h2>
+    <p>Beyond recording what was said on 12 December, the following <strong>eight operational and commercial vulnerabilities</strong> surfaced during the conversation and must be decided proactively before collecting public ticket money in January 2027:</p>
+
+    <div class="callout red">
+      <strong class="ctitle">1. Ticket Floor, Refund Policy &amp; &ldquo;Student Infill&rdquo; Optics Protection</strong>
+      <strong>Risk:</strong> Targeting 100 paid seats in a first 3-week campaign is ambitious. If paid turnout reaches 35–45 executives and 50 students are invited for free without careful room staging, paying senior managers may perceive a &ldquo;student crowd mismatch&rdquo;&mdash;the exact opposite of the executive positioning Lukamaja stressed at 95:10.<br>
+      <strong>Plan Ahead Solution:</strong> (a) Set a clear <strong>Commercial Break-Even Floor</strong> (e.g., 30–35 paid seats = TSh 1.5M–1.75M covering a mid-sized executive room + video/audio + music) verified 7 days before the event; (b) Publish explicit minimum-enrollment &amp; refund/reschedule terms on the registration page; (c) If free seats are used to round out camera visuals, invite <strong>young salaried professionals / junior corporate staff or curated graduate fellows in smart-casual attire</strong> rather than visibly casual campus crowds, and reserve the front 3 VIP rows strictly for paid attendees.
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>2. Commercial Venue Independence (Zero Hostage Risk)</h4>
+        <p>Do not rely solely on Mr. Nyanda even on commercial terms. On <strong>2 January 2027</strong>, request written fixed-price quotes from <strong>both Nyanda AND 3 executive Dar venues</strong> (Mikocheni, Kinondoni/Victoria, Mwenge/Posta — 60–120 pax, AC, projector, secure parking for executive cars). Whichever venue signs a clear booking order with cancellation protection wins.</p>
+      </div>
+      <div class="card">
+        <h4>3. Zero-Friction Payment &amp; Automated Seat Confirmation</h4>
+        <p>Busy professionals will drop off if payment requires 6 back-and-forth texts. Lock a single dedicated <strong>Lipa Namba / M-Pesa / Selcom Till</strong> dedicated to Jenga Wealth events (kept strictly separate from personal accounts), paired with instant WhatsApp confirmation + digital seat pass + automated T-7d / T-48h / T-3h calendar reminders.</p>
+      </div>
+      <div class="card">
+        <h4>4. 1-Page KBA &times; Jenga Wealth &times; Shamba Fortune Addendum</h4>
+        <p>Before taking a single TSh 50,000 ticket, both founders should sign a simple 1-page Pilot Commercial Agreement specifying: (a) KBA's marketing/ad-spend reimbursement vs. shared profit pool, (b) ownership of the customer database, slides, recordings, and any AI voice clone, (c) explicit transparent disclosure whenever KBA or Shamba Fortune provides paid follow-on supplies or visits.</p>
+      </div>
+      <div class="card">
+        <h4>5. Resolve Open Issue #8: Upcountry &amp; Diaspora Online Pass</h4>
+        <p>Lukamaja noted busy professionals can also attend online. Keep Dar es Salaam in-person tickets at <strong>TSh 50k/70k</strong>, and optionally test an <strong>Upcountry / Diaspora Live + Replay Pass (TSh 35,000)</strong> ONLY for participants outside Dar es Salaam&mdash;capturing KBA's national/diaspora YouTube audience without cannibalizing physical room attendance.</p>
+      </div>
+      <div class="card">
+        <h4>6. Claims, Banking &amp; Regulatory Guardrails</h4>
+        <p>Never advertise guaranteed yields, guaranteed bank loan approvals, or unverified claims (specifically exclude unverified &ldquo;18-month gratuity depletion&rdquo;, &ldquo;5.5-year wait&rdquo;, or &ldquo;X% of telephone farms fail&rdquo;). Frame Lukamaja's credit insights strictly as <em>financial literacy &amp; bankability readiness education</em>.</p>
+      </div>
+      <div class="card">
+        <h4>7. Engineer the Room to Convert &ldquo;The How&rdquo; On Day 1</h4>
+        <p>Module One's TSh 50k ticket is the entry door, not the profit ceiling. Build the final 15 minutes around 3 high-trust conversion paths: (a) <strong>1-Page Decision Sheet + Lesson Rating Card</strong> (captures exact demand for Module Two), (b) <strong>Scoped Farm Readiness Audit</strong> (TSh 500k–750k, 5 slots/month), and (c) <strong>Early-Bird Priority List for Module Two</strong> collected before anyone exits.</p>
+      </div>
+    </div>
+
+    <h3>6.8 Day-by-Day Launch Sequence (16 December 2026 &rarr; 30 January 2027)</h3>
+    <table>
+      <thead>
+        <tr><th style="width:18%;">Window</th><th style="width:48%;">Milestone &amp; Key Actions</th><th style="width:16%;">Lead</th><th style="width:18%;">Gate / Output</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>16–17 Dec 2026</strong></td><td>Daudi shares Complete Submission Pack online (Minutes v2, Campaign Plan, Research Brief, Landing Page, 10-Slide Draft, Sample Ads) ahead of / during Mbeya trip.</td><td><span class="tag tag-daudi">Daudi</span></td><td>All 5 deliverables live &amp; sent</td></tr>
+        <tr><td><strong>18–21 Dec 2026</strong></td><td>Lukamaja endorses Minutes, reviews sample ads &amp; finance slides, selects his 4 no-miss slides, and returns comments online.</td><td><span class="tag tag-luka">Lukamaja</span></td><td>Written online feedback</td></tr>
+        <tr><td><strong>22–28 Dec 2026</strong></td><td>Daudi incorporates Lukamaja's edits; runs small controlled online message test (TSh 100k–150k) to measure click &amp; WhatsApp &ldquo;JENGA&rdquo; CPL (waitlist mode only &mdash; zero tickets sold before venue lock).</td><td><span class="tag tag-daudi">Daudi</span></td><td>Verified winning ad angle + waitlist</td></tr>
+        <tr><td><strong>29 Dec – 3 Jan</strong></td><td>Post-Mbeya <strong>In-Person Founders' Lock Session</strong>: approve final ads, lock 2 joint slides, sign 1-page commercial addendum, confirm exact January date (recommended: <strong>Sat 30 Jan 2027</strong> for full 3-week sales runway).</td><td><span class="tag tag-joint">Both Founders</span></td><td>Signed Launch Lock</td></tr>
+        <tr><td><strong>2–5 Jan 2027</strong></td><td>Obtain written commercial quotes from Nyanda + 3 Dar backup venues; sign booking order with clear timing &amp; refund clauses; confirm musicians (keyboard, guitar, vocalist).</td><td><span class="tag tag-joint">Both Founders</span></td><td>Confirmed Venue &amp; Date</td></tr>
+        <tr><td><strong>6–20 Jan 2027</strong></td><td><strong>Early-Bird Push (Weeks 1–2 @ TSh 50,000):</strong> Launch video series (<em>Boss, Tuma Pesa</em> + <em>Makosa 3</em> + KBA YouTube/WhatsApp/LinkedIn) driving to Jenga Wealth registration form &amp; Lipa Namba.</td><td><span class="tag tag-daudi">Daudi (Ads)</span> + <span class="tag tag-luka">Luka (Network)</span></td><td>Target 65–75 paid seats</td></tr>
+        <tr><td><strong>21–28 Jan 2027</strong></td><td><strong>Final-Week Push (Week 3 @ TSh 70,000):</strong> Close remaining seats; execute Day-7 venue/break-even gate check; tally pre-class questionnaire to lock &ldquo;Crop A&rdquo;; run 90-min full technical + acoustic rehearsal.</td><td><span class="tag tag-joint">Both Founders</span></td><td>100 seats / Rehearsal complete</td></tr>
+        <tr><td><strong>Sat 30 Jan 2027</strong></td><td><strong>DELIVER MODULE ONE (Dar es Salaam):</strong> 4+4+2 slides, 45/10/45 edu-entertainment pacing, 1-Page Decision Sheet, Exit Rating Card, Module Two pre-signups, clean multi-cam capture.</td><td><span class="tag tag-joint">Both Founders</span></td><td>Delivered + Clips + M2 Demand</td></tr>
+        <tr><td><strong>1–7 Feb 2027</strong></td><td>Financial reconciliation, 7-day participant follow-up, publish edited highlight clips, book Farm Readiness Audits, and initiate Shamba Fortune greenhouse replanting schedule.</td><td><span class="tag tag-joint">Both Founders</span></td><td>Cash reconciled + M2 locked</td></tr>
+      </tbody>
+    </table>
+
+    <h2>7. Co-Founders' Endorsement</h2>
+    <p>Please review these minutes and reply via WhatsApp with <strong>&ldquo;Endorsed&rdquo;</strong> (or note any corrections/additions) so we lock our baseline for the January 2027 Module One launch.</p>
+    <div class="sign-box">
+      <div class="sign-col">
+        <strong>Daudi Clemence Mwakalinga</strong><br>
+        <span style="font-size:11.5px; color:var(--muted);">Co-Founder &middot; Kilimo Biashara Africa (Agronomy, Tech &amp; Growth)</span>
+        <div class="sign-line"></div>
+        <span style="font-size:11px; color:var(--muted);">Signature &amp; Date: 16 December 2026</span>
+      </div>
+      <div class="sign-col">
+        <strong>Lukamaja Masunga</strong><br>
+        <span style="font-size:11.5px; color:var(--muted);">Co-Founder &middot; Finance, Banking Credit, HR &amp; Shamba Fortune</span>
+        <div class="sign-line"></div>
+        <span style="font-size:11px; color:var(--muted);">Endorsement &amp; Date: _______________________</span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="doc-foot">
+    <span><strong>Jenga Wealth &times; Kilimo Biashara Africa</strong> &middot; Co-Founders' Confidential Working Record (v2.0)</span>
+    <span>Prepared 16 December 2026 &middot; Verified Against Full 120-Minute Recording</span>
+  </footer>
+</article>
+
+</body>
+</html>
+

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Shamba CEO Masterclass (V3 Executive Edition) — Review Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest-dk:#04120E; --forest:#0A221B; --forest-md:#13392E;
+    --gold:#CCA045; --gold-lt:#F0D28A; --gold-bg:#FBF5E6;
+    --ivory:#FAF8F3; --ink:#131D19; --muted:#50625B; --line:#E2DACB;
+    --green:#167649; --green-bg:#E9F7EF;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Plus Jakarta Sans', 'Segoe UI', -apple-system, sans-serif;
+    --mono:'JetBrains Mono', Consolas, monospace;
+  }
+  * { box-sizing:border-box; }
+  html, body { scroll-behavior:smooth; overflow-x:hidden; max-width:100%; }
+  body { margin:0; font-family:var(--sans); background:var(--ivory); color:var(--ink); line-height:1.58; }
+  .wrap { width:min(1120px, 92%); margin:0 auto; }
+  .lp-feature > *, .d-card, .v-card, .wrap { min-width:0; max-width:100%; }
+
+  .hero {
+    background:radial-gradient(circle at 85% 15%, rgba(204,160,69,0.2), transparent 46%),
+               linear-gradient(135deg, var(--forest-dk) 0%, var(--forest) 65%, var(--forest-md) 100%);
+    color:#fff; padding:36px 0 32px; border-bottom:5px solid var(--gold);
+  }
+  .eyebrow {
+    display:inline-block; font-family:var(--mono); font-size:10.5px; font-weight:700;
+    letter-spacing:0.1em; text-transform:uppercase; color:var(--gold-lt);
+    background:rgba(204,160,69,0.16); border:1px solid rgba(240,210,138,0.45);
+    padding:5px 12px; border-radius:999px; margin-bottom:12px;
+  }
+  .hero h1 { font-family:var(--serif); font-size:clamp(2rem, 5vw, 3.25rem); margin:0 0 10px; line-height:1.08; }
+  .hero p { color:rgba(238,246,242,0.88); max-width:780px; margin:0 0 22px; font-size:15px; }
+  .nav-btns { display:flex; flex-wrap:wrap; gap:10px; }
+  .btn {
+    display:inline-flex; align-items:center; justify-content:center; gap:7px;
+    padding:10px 18px; border-radius:999px; font-size:13.2px; font-weight:700;
+    text-decoration:none; cursor:pointer; border:1.5px solid transparent; transition:all 0.2s ease;
+    max-width:100%; white-space:normal; text-align:center;
+  }
+  .btn-gold { background:linear-gradient(135deg, var(--gold-lt), var(--gold)); color:var(--forest-dk); }
+  .btn-glass { background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.28); }
+  .btn-forest { background:var(--forest); color:#fff; }
+  .btn-outline { background:#fff; color:var(--forest); border-color:var(--forest); }
+
+  main { padding:32px 0 72px; }
+  .sec-head { margin:38px 0 16px; border-bottom:2px solid var(--gold); padding-bottom:8px; }
+  .sec-head:first-child { margin-top:0; }
+  .sec-head span { display:block; font-family:var(--mono); font-size:10.8px; font-weight:700; color:#966A15; letter-spacing:0.1em; text-transform:uppercase; }
+  .sec-head h2 { font-family:var(--serif); font-size:29px; color:var(--forest); margin:2px 0 0; line-height:1.15; }
+
+  .diff-banner {
+    background:#fff; border:1.5px solid var(--gold); border-left:6px solid var(--gold);
+    border-radius:14px; padding:18px 22px; margin-bottom:28px; font-size:14px;
+    box-shadow:0 8px 24px rgba(4,18,14,0.06);
+  }
+  .diff-banner strong { color:var(--forest); }
+
+  .lp-feature {
+    background:#fff; border:2px solid var(--gold); border-radius:20px; overflow:hidden;
+    display:grid; grid-template-columns:1.05fr 1fr; box-shadow:0 16px 38px rgba(4,18,14,0.09);
+  }
+  .lp-feature img { width:100%; height:100%; min-height:260px; object-fit:cover; display:block; }
+  .lp-body { padding:26px 28px; display:flex; flex-direction:column; justify-content:center; gap:12px; }
+  .lp-body h3 { font-family:var(--serif); font-size:28px; color:var(--forest); margin:0; line-height:1.12; }
+  .lp-body p { margin:0; color:var(--muted); font-size:14px; }
+
+  .video-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  .v-card {
+    background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden;
+    box-shadow:0 12px 30px rgba(4,18,14,0.08); display:flex; flex-direction:column;
+  }
+  .v-card video { width:100%; aspect-ratio:9 / 16; background:#04120E; display:block; object-fit:cover; }
+  .v-meta { padding:16px 18px 18px; flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:10px; }
+  .v-tag { font-family:var(--mono); font-size:10px; font-weight:700; color:var(--green); background:var(--green-bg); padding:3px 9px; border-radius:999px; display:inline-block; margin-bottom:6px; }
+  .v-meta h4 { font-family:var(--serif); font-size:22px; color:var(--forest); margin:0 0 5px; line-height:1.15; }
+  .v-meta p { font-size:13px; color:var(--muted); margin:0; }
+
+  .doc-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  .d-card {
+    background:#fff; border:1px solid var(--line); border-top:4px solid var(--forest);
+    border-radius:16px; padding:20px 22px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+    box-shadow:0 8px 22px rgba(4,18,14,0.05);
+  }
+  .d-card.gold { border-top-color:var(--gold); }
+  .d-tag { font-family:var(--mono); font-size:10.5px; font-weight:700; padding:3px 9px; border-radius:6px; display:inline-block; margin-bottom:8px; background:var(--gold-bg); color:#7C5100; }
+  .d-card h3 { font-family:var(--serif); font-size:22px; color:var(--forest); margin:0 0 6px; line-height:1.15; }
+  .d-card p { font-size:13.4px; color:var(--muted); margin:0; }
+  .d-actions { display:flex; flex-wrap:wrap; gap:8px; }
+  .d-actions .btn { padding:8px 14px; font-size:12.5px; }
+
+  .fb-bar {
+    margin-top:42px; background:linear-gradient(135deg, var(--forest-dk), var(--forest));
+    color:#fff; border-radius:20px; padding:28px; border:2px solid var(--gold);
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px;
+  }
+  .fb-bar h3 { font-family:var(--serif); font-size:28px; color:var(--gold-lt); margin:0 0 4px; }
+  .fb-bar p { margin:0; color:rgba(255,255,255,0.85); font-size:14px; max-width:620px; }
+
+  @media (max-width:960px) { .video-grid { grid-template-columns:1fr; } .lp-feature { grid-template-columns:1fr; } }
+  @media (max-width:640px) { .doc-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">VERSION 3 EXECUTIVE EDITION &middot; GOOGLE FLOW ULTRA VEO 3 CINEMA &middot; PSYCHOLOGY-FIRST</div>
+    <h1>Shamba CEO Masterclass &mdash; V3 Documentary &amp; Psychology Suite</h1>
+    <p>Built from the ground up to speak directly to the <strong>mind, soul, dignity, and executive reasoning</strong> of Tanzania's busy working professionals &mdash; featuring unstaged <strong>Google Flow Ultra (Veo 3 / Omni)</strong> speaking-to-camera cinema commercials, our V3 Audience Psychology Master Strategy, and a refined executive landing page.</p>
+    <div class="nav-btns">
+      <a class="btn btn-gold" href="#videos">&#9654; Watch 3 Veo 3 Speaking Films</a>
+      <a class="btn btn-glass" href="./register.html">&#9733; Open V3 Executive Landing Page</a>
+      <a class="btn btn-glass" href="./submission/07_psychology_strategy.html">&#129504; Read Psychology Strategy (Doc 07)</a>
+      <a class="btn btn-glass" href="https://daudimwakalinga.github.io/shamba-ceo-review/">Compare Against Version 2 &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="diff-banner">
+    <strong>Why Version 3 Is Fundamentally Different From Earlier Drafts:</strong> Zero staged phone-call skits, zero cartoon UI popups, zero off-screen radio announcers lecturing over still pictures, and zero hype. Real Tanzanian working professionals speak straight into the lens in their own natural voices &mdash; expressing genuine quiet vulnerability, authentic harvest laughter (<em>&ldquo;Nimevuna! Haki ya Mungu nimevuna!&rdquo;</em>), and calm executive authority &mdash; paired with real KBA commercial farm proof.
+  </div>
+
+  <!-- SECTION 1: 3 REAL GOOGLE FLOW ULTRA SPEAKING FILMS -->
+  <div class="sec-head" id="videos">
+    <span>01 &middot; GENERATED ON GOOGLE FLOW ULTRA (NATIVE ON-CAMERA SWAHILI SPEECH + REAL KBA PROOF)</span>
+    <h2>3 Unstaged Documentary Commercials (Tap Play With Sound On)</h2>
+  </div>
+
+  <div class="video-grid">
+    <article class="v-card">
+      <video controls playsinline preload="metadata" poster="./lp_media/v3_confession_evening_dar.jpg">
+        <source src="./videos/V3_FILM01_Ukweli_wa_Ijumaa.mp4" type="video/mp4">
+      </video>
+      <div class="v-meta">
+        <div>
+          <span class="v-tag">V3 FILM 01 &middot; GOOGLE FLOW ULTRA</span>
+          <h4>&ldquo;Ofisini Boss, Shambani Stress&rdquo;</h4>
+          <p>Unfiltered banker confession in Dar rain &rarr; calm director clarity &rarr; joyful executive laughing beside loaded papayas (<em>&ldquo;Nimevuna!&rdquo;</em>) &rarr; real KBA harvest &amp; quiet executive invite.</p>
+        </div>
+        <a class="btn btn-outline" style="width:100%;" href="./videos/V3_FILM01_Ukweli_wa_Ijumaa.mp4" download>&#11015; Download MP4</a>
+      </div>
+    </article>
+
+    <article class="v-card">
+      <video controls playsinline preload="metadata" poster="./lp_media/story_melons.jpg">
+        <source src="./videos/V3_FILM02_Nimevuna_Siri_Sio_Uchawi.mp4" type="video/mp4">
+      </video>
+      <div class="v-meta">
+        <div>
+          <span class="v-tag">V3 FILM 02 &middot; GOOGLE FLOW ULTRA</span>
+          <h4>&ldquo;Nimevuna! — Siri Sio Uchawi&rdquo;</h4>
+          <p>Infectious genuine harvest excitement &rarr; candid engineer admitting why copying a friend failed &rarr; market-scarcity &amp; water-first principle &rarr; real KBA nursery &amp; drip proof.</p>
+        </div>
+        <a class="btn btn-outline" style="width:100%;" href="./videos/V3_FILM02_Nimevuna_Siri_Sio_Uchawi.mp4" download>&#11015; Download MP4</a>
+      </div>
+    </article>
+
+    <article class="v-card">
+      <video controls playsinline preload="metadata" poster="./lp_media/v3_peaceful_legacy_greenhouse.jpg">
+        <source src="./videos/V3_FILM03_Amani_Kabla_ya_Kustaafu.mp4" type="video/mp4">
+      </video>
+      <div class="v-meta">
+        <div>
+          <span class="v-tag">V3 FILM 03 &middot; GOOGLE FLOW ULTRA</span>
+          <h4>&ldquo;Amani Kabla ya Kustaafu&rdquo;</h4>
+          <p>Touching the 40&ndash;55 executive's deepest quiet question (5 years to retirement) &rarr; trust vs. system honesty &rarr; serene pride inside a gleaming commercial greenhouse &rarr; real KBA proof.</p>
+        </div>
+        <a class="btn btn-outline" style="width:100%;" href="./videos/V3_FILM03_Amani_Kabla_ya_Kustaafu.mp4" download>&#11015; Download MP4</a>
+      </div>
+    </article>
+  </div>
+
+  <!-- SECTION 2: V3 EXECUTIVE LANDING PAGE -->
+  <div class="sec-head">
+    <span>02 &middot; QUIET LUXURY EDITORIAL POSITIONING</span>
+    <h2>V3 Executive Landing Page (Customer-as-Hero + 3-Step Mobile Money)</h2>
+  </div>
+  <div class="lp-feature">
+    <img src="./lp_media/v3_hero_executive_sunrise.jpg" alt="V3 Shamba CEO Executive Hero">
+    <div class="lp-body">
+      <span class="d-tag" style="align-self:flex-start;">PSYCHOLOGY-FIRST COPY &middot; ZERO NAMED TUTORS</span>
+      <h3>&ldquo;Ofisini Unasimamia Mamilioni. Kwa Nini Shamba Lako Likupe Stress?&rdquo;</h3>
+      <p>Speaks with quiet intellectual respect directly to the 4 private questions senior salaried professionals ask before saying yes, frames TSh 50,000 as the smartest insurance policy before risking another TSh 10M+, and closes via a smooth 3-step Mobile Money wizard.</p>
+      <div class="d-actions">
+        <a class="btn btn-gold" href="./register.html">Open &amp; Test V3 Landing Page &rarr;</a>
+        <a class="btn btn-outline" href="https://daudimwakalinga.github.io/shamba-ceo-review/register.html">Compare V2 Landing Page</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3: NEW PSYCHOLOGY STRATEGY + FULL STRATEGIC PACK -->
+  <div class="sec-head" id="docs">
+    <span>03 &middot; COMPLETE STRATEGY, RESEARCH, 10-SLIDE DECK &amp; OPERATIONS PACK</span>
+    <h2>Read on Phone or Download PDF / PPTX</h2>
+  </div>
+  <div class="doc-grid">
+    <div class="d-card gold">
+      <div>
+        <span class="d-tag">NEW DOC 07 (V3) &middot; AUDIENCE PSYCHOLOGY</span>
+        <h3>Inside the Mind &amp; Soul of Tanzania's Busy Professional</h3>
+        <p>Full psychological &amp; decision-making architecture: unspoken fears, analytical reasoning gates, messaging dictionary (what repels vs. what touches their soul), and 4-stage conversion funnel.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-gold" href="./submission/07_psychology_strategy.html">Read V3 Strategy &rarr;</a>
+        <a class="btn btn-outline" href="./files/07_V3_Audience_Psychology_Strategy.pdf" download>&#11015; PDF</a>
+      </div>
+    </div>
+
+    <div class="d-card gold">
+      <div>
+        <span class="d-tag">DECK &middot; 10 SLIDES ("4 + 4 + 2")</span>
+        <h3>Shamba CEO Masterclass (Module 1) — 10-Slide Deck</h3>
+        <p>Swipe through all 10 clean executive slides straight on your phone without needing PowerPoint, or download the editable <code>.pptx</code> file.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-forest" href="./slides.html">View All 10 Slides &rarr;</a>
+        <a class="btn btn-outline" href="./files/Shamba_CEO_Masterclass_Module1_10_Slides.pptx" download>&#11015; .PPTX</a>
+      </div>
+    </div>
+
+    <div class="d-card">
+      <div>
+        <span class="d-tag">DOC 01 &middot; CO-FOUNDERS' RECORD</span>
+        <h3>Verified Co-Founders' Minutes &amp; 8-Point Plan Ahead</h3>
+        <p>Speaker-verified record of all 15 resolutions from Saturday 12 December 2026 plus 8 proactive launch safeguards.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-forest" href="./submission/01_minutes.html">Read on Phone &rarr;</a>
+        <a class="btn btn-outline" href="./files/01_CoFounders_Minutes_12Dec2026.pdf" download>&#11015; PDF</a>
+      </div>
+    </div>
+
+    <div class="d-card">
+      <div>
+        <span class="d-tag">DOC 02 &middot; GO-TO-MARKET BUDGET</span>
+        <h3>Shamba CEO Campaign Plan &amp; Verified Dar Ad Math</h3>
+        <p>3-week rollout (TSh 50k &rarr; 70k, 100 seats), verified Dar Meta benchmarks (TSh 1.0M ad budget), and break-even P&amp;L.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-forest" href="./submission/02_campaign.html">Read on Phone &rarr;</a>
+        <a class="btn btn-outline" href="./files/02_Shamba_CEO_Campaign_Plan.pdf" download>&#11015; PDF</a>
+      </div>
+    </div>
+
+    <div class="d-card">
+      <div>
+        <span class="d-tag">DOC 03 &middot; 8 PAGES + 5 CHARTS</span>
+        <h3>Expanded Tanzania Market Research Dossier</h3>
+        <p>NBS EES (4.07M formal jobs, 1.37M Dar), BoT 2024&ndash;25 personal &amp; agri-credit, TCRA wallets, 11-player white-space map &amp; LTV ladder.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-forest" href="./submission/03_research.html">Read on Phone &rarr;</a>
+        <a class="btn btn-outline" href="./files/03_Tanzania_Market_Research_Report.pdf" download>&#11015; PDF</a>
+      </div>
+    </div>
+
+    <div class="d-card">
+      <div>
+        <span class="d-tag">DOC 04 &amp; 05 &middot; WORKBOOK &amp; OPS</span>
+        <h3>1-Page Decision Sheet + Venue RFQ &amp; Pilot Addendum</h3>
+        <p>Interactive 11-field Decision Sheet, 6-module workbook, Jan 2027 commercial venue RFQ, Shamba Fortune replanting plan &amp; Pilot Addendum.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-forest" href="./tools/participant-workbook.html">Decision Sheet &rarr;</a>
+        <a class="btn btn-outline" href="./submission/05_operations.html">Ops Kit &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="fb-bar">
+    <div>
+      <h3>Compare V2 &amp; V3 — Let's Lock Our Winner Together</h3>
+      <p>Once you've watched the 3 Google Flow Ultra documentary films and explored the V3 Landing Page &amp; Psychology Strategy, tap below to send your feedback directly on WhatsApp.</p>
+    </div>
+    <a class="btn btn-gold" href="https://wa.me/255763071007?text=Habari%20Daudi%2C%20nimepitia%20Toleo%20la%20V3%20(Shamba%20CEO%20Documentary%20%26%20Psychology%20Suite).%20Maoni%20yangu%3A%20" target="_blank" rel="noopener">Send V3 Feedback on WhatsApp &rarr;</a>
+  </div>
+
+</main>
+</body>
+</html>
