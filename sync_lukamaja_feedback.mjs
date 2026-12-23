@@ -16,9 +16,13 @@ const __dirname = path.dirname(__filename);
 const API_BASE = 'https://kba-whatsapp-ai.onrender.com/api/shamba-ceo-review';
 const INBOX_DIR = path.join(__dirname, '_lukamaja_cloud_inbox');
 const AUDIO_DIR = path.join(INBOX_DIR, 'audio');
+const WA_VIDEOS_DIR = path.join(__dirname, '_lukamaja_whatsapp_assets', 'videos');
+const DL_CLOUD_MIRROR = 'C:\\Users\\NETPOA\\Downloads\\Jenga_Wealth_Submission_Pack_Dec2026\\09_Lukamaja_Feedback_&_Raw_Ad_Assets\\cloud_media';
 const REPORT_PATH = path.join(INBOX_DIR, 'LUKAMAJA_LIVE_FEEDBACK.md');
 
-fs.mkdirSync(AUDIO_DIR, { recursive: true });
+for (const d of [AUDIO_DIR, WA_VIDEOS_DIR, DL_CLOUD_MIRROR]) {
+  fs.mkdirSync(d, { recursive: true });
+}
 
 function parseArgs(argv) {
   const out = {};
@@ -57,13 +61,26 @@ async function syncAll() {
   let downloaded = 0;
   for (const e of entries) {
     if (e.audio_filename && e.audio_url) {
-      const localPath = path.join(AUDIO_DIR, path.basename(e.audio_filename));
+      const safeName = path.basename(e.audio_filename);
+      const localPath = path.join(AUDIO_DIR, safeName);
       if (!fs.existsSync(localPath)) {
         const ar = await fetch(e.audio_url);
         if (ar.ok) {
           const buf = Buffer.from(await ar.arrayBuffer());
           fs.writeFileSync(localPath, buf);
           downloaded++;
+        }
+      }
+      if (fs.existsSync(localPath)) {
+        const mirrorPath = path.join(DL_CLOUD_MIRROR, safeName);
+        if (!fs.existsSync(mirrorPath)) {
+          fs.copyFileSync(localPath, mirrorPath);
+        }
+        if (path.extname(safeName).toLowerCase() === '.mp4') {
+          const waVidPath = path.join(WA_VIDEOS_DIR, safeName);
+          if (!fs.existsSync(waVidPath)) {
+            fs.copyFileSync(localPath, waVidPath);
+          }
         }
       }
       e._local_audio = localPath;
