@@ -176,6 +176,12 @@
 
   function extForMime(mime) {
     const m = String(mime || '').toLowerCase();
+    if (m.includes('video/mp4')) return '.mp4';
+    if (m.includes('quicktime')) return '.mov';
+    if (m.includes('3gpp')) return '.3gp';
+    if (m.includes('image/jpeg')) return '.jpg';
+    if (m.includes('image/png')) return '.png';
+    if (m.includes('image/webp')) return '.webp';
     if (m.includes('mp4') || m.includes('m4a') || m.includes('aac')) return '.m4a';
     if (m.includes('ogg')) return '.ogg';
     if (m.includes('mpeg') || m.includes('mp3')) return '.mp3';
@@ -234,12 +240,20 @@
     const bodyHtml = e.text_body
       ? `<div style="white-space:pre-wrap; margin-top:2px;">${esc(e.text_body)}</div>`
       : '';
-    const audioHtml = e.audio_url
-      ? `<audio controls preload="metadata" src="${esc(e.audio_url)}"></audio>`
+    const mime = String(e.audio_mime || '').toLowerCase();
+    const fname = String(e.audio_filename || '').toLowerCase();
+    const isVideo = mime.startsWith('video/') || /\.(mp4|mov|3gp)$/i.test(fname);
+    const isImage = mime.startsWith('image/') || /\.(jpg|jpeg|png|webp)$/i.test(fname);
+    const mediaHtml = e.audio_url
+      ? (isVideo
+        ? `<video controls playsinline preload="metadata" src="${esc(e.audio_url)}" style="width:100%; max-height:280px; border-radius:8px; margin-top:6px; background:#04120E; display:block;"></video>`
+        : isImage
+          ? `<img src="${esc(e.audio_url)}" alt="Uploaded review image" style="width:100%; max-height:280px; object-fit:cover; border-radius:8px; margin-top:6px; display:block;">`
+          : `<audio controls preload="metadata" src="${esc(e.audio_url)}"></audio>`)
       : '';
     const trHtml = e.transcript
       ? `<div class="sc-rev-tr"><strong>Transcript (AI):</strong> ${esc(e.transcript)}</div>`
-      : (e.audio_url ? `<div class="sc-rev-tr" style="color:#6D7B75;">Sauti imehifadhiwa mtandaoni (unukuzi wa AI unaandaliwa...).</div>` : '');
+      : (e.audio_url && !isVideo && !isImage ? `<div class="sc-rev-tr" style="color:#6D7B75;">Sauti imehifadhiwa mtandaoni (unukuzi wa AI unaandaliwa...).</div>` : '');
     const resHtml = e.resolution_note
       ? `<div style="margin-top:5px; font-size:11.6px; color:#0D4B2E; font-weight:700;">↳ Majibu: ${esc(e.resolution_note)}</div>`
       : '';
@@ -249,7 +263,7 @@
           <span><strong>${esc(e.author || 'Lukamaja')}</strong> · ${formatEatTime(e.created_at)}${e.audio_duration_sec ? ' · ' + formatDur(e.audio_duration_sec) : ''}</span>
           <span style="display:inline-flex; gap:5px; align-items:center;">${badge}<button type="button" class="sc-rev-del" data-del-id="${e.id}" title="Futa maoni">Futa</button></span>
         </div>
-        ${bodyHtml}${audioHtml}${trHtml}${resHtml}
+        ${bodyHtml}${mediaHtml}${trHtml}${resHtml}
       </div>
     `;
   }
@@ -294,7 +308,7 @@
       <div class="sc-rev-controls">
         <button type="button" class="sc-rev-btn sc-rev-btn-save" data-act="save">💾 Hifadhi Maandishi</button>
         <button type="button" class="sc-rev-btn sc-rev-btn-rec" data-act="rec">🎙️ Rekodi Sauti</button>
-        <label class="sc-rev-btn sc-rev-btn-upload">📎 Pakia Sauti<input type="file" accept="audio/*" style="display:none;" data-act="file"></label>
+        <label class="sc-rev-btn sc-rev-btn-upload">📎 Pakia Sauti / Video / Picha<input type="file" accept="audio/*,video/*,image/*" style="display:none;" data-act="file"></label>
         <button type="button" class="sc-rev-btn sc-rev-btn-new" data-act="new">+ Maoni Mapya</button>
       </div>
       <div class="sc-rev-status"></div>
