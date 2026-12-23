@@ -157,6 +157,21 @@
   .fac-pill { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 14px; padding: 16px 18px; }
   .fac-pill strong { display: block; font-size: 14.2px; color: var(--forest-900); margin-bottom: 4px; }
   .fac-pill span { display: block; font-size: 12.8px; color: var(--muted); }
+  .pathway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
+  .path-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px;
+    box-shadow: 0 8px 22px rgba(4,18,14,0.05); min-width: 0; max-width: 100%;
+  }
+  .path-card.active {
+    background: linear-gradient(135deg, var(--forest-950), var(--forest-900)); color: #fff;
+    border: 2px solid var(--gold); box-shadow: 0 16px 34px rgba(4,18,14,0.16);
+  }
+  .path-num { font-family: var(--mono); font-size: 10.6px; font-weight: 700; color: #966A15; letter-spacing: 0.08em; text-transform: uppercase; }
+  .path-card.active .path-num { color: var(--gold-lt); }
+  .path-card h4 { font-family: var(--serif); font-size: 24px; color: var(--forest-900); margin: 6px 0 7px; line-height: 1.15; }
+  .path-card.active h4 { color: #fff; }
+  .path-card p { font-size: 13.6px; margin: 0; color: var(--muted); }
+  .path-card.active p { color: rgba(255,255,255,0.84); }
 
   /* 3-Step Registration & Direct Mobile Money Wizard */
   .wiz-sec { background: linear-gradient(180deg, var(--ivory) 0%, #EDE6D7 100%); padding: 76px 0 88px; }
@@ -206,7 +221,7 @@
   footer strong { color: var(--gold-lt); }
 
   @media (max-width: 960px) {
-    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip { grid-template-columns: 1fr; }
+    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip, .pathway-grid { grid-template-columns: 1fr; }
     .hero-fade { background: linear-gradient(180deg, rgba(4,18,14,0.75) 0%, rgba(4,18,14,0.9) 70%, rgba(4,18,14,0.97) 100%); }
   }
   @media (max-width: 640px) {
@@ -273,7 +288,7 @@
         </div>
         <div class="relief-box">
           <h3>Hatuko Hapa Kukupa Ahadi za Muujiza. Tuko Hapa Kukupa Mfumo.</h3>
-          <p>Kilimo biashara cha wataalamu hakishindi kwa kufuata hype ya mtandaoni wala kwa kuacha ajira. Kinashinda unapoleta <strong>nidhamu ile ile ya maamuzi unayoitumia kazini kwako</strong> — uthibitisho wa soko kabla ya kulima, kipimo cha maji ya kiangazi, ulinzi wa bajeti ya familia, na usimamizi wa meneja kwa mkataba na ripoti ya Ijumaa.</p>
+          <p>Kilimo biashara cha wataalamu hakishindi kwa kufuata hype ya mtandaoni wala kwa kuacha ajira. Kinashinda unapojifunza kutoka kwa <strong>mifano halisi ya wataalamu waliofanikiwa kufanya yote mawili &mdash; kuendelea kung&rsquo;ara kwenye ajira zao huku wakiendesha mashamba ya kibiashara yenye faida</strong> &mdash; na kuleta nidhamu ile ile ya maamuzi unayoitumia kazini: uthibitisho wa soko kabla ya kulima, kipimo cha maji ya kiangazi, ulinzi wa bajeti ya familia, na usimamizi wa meneja kwa mkataba na ripoti ya Ijumaa.</p>
         </div>
       </div>
     </div>
@@ -366,6 +381,25 @@
         <div class="fac-pill"><strong>Benki, Fedha &amp; Mikopo</strong><span>Ulinzi wa mshahara, bajeti ya familia, na vigezo vya mikopo nafuu ya kilimo.</span></div>
         <div class="fac-pill"><strong>Uongozi wa Timu (HR)</strong><span>Kuajiri wasimamizi, mikataba ya kazi, KPI za wiki na maandalizi ya kustaafu.</span></div>
         <div class="fac-pill"><strong>Live Acoustic Break</strong><span>Mapumziko ya dakika 10 za muziki mwanana kwa utulivu wa akili na networking.</span></div>
+      </div>
+
+      <!-- 3-MODULE GROWTH PATHWAY -->
+      <div class="pathway-grid" aria-label="3-Module Growth Pathway">
+        <article class="path-card active">
+          <div class="path-num">HATUA 1 &middot; JANUARI 2027 &middot; DAR ES SALAAM</div>
+          <h4>Module 1: Foundation &amp; Decision System</h4>
+          <p>Soko la uhaba, maji ya kiangazi, bajeti ya msimu, ulinzi wa mshahara, vigezo vya mikopo nafuu ya kilimo, mikataba ya meneja (HR), na <strong>1-Page Decision Sheet</strong> yenye namba zako.</p>
+        </article>
+        <article class="path-card">
+          <div class="path-num">HATUA 2 &middot; ADVANCED FIELD LAB</div>
+          <h4>Module 2: Harvest-Day Field Immersion</h4>
+          <p>Ziara ya vitendo kwenye mashamba ya mfano yenye mazao, ukaguzi halisi wa mifumo ya umwagiliaji wa drip na greenhouse, na mazoezi ya moja kwa moja siku ya mavuno.</p>
+        </article>
+        <article class="path-card">
+          <div class="path-num">HATUA 3 &middot; SCALE &amp; LEGACY</div>
+          <h4>Module 3: Scaling, Bankability &amp; Managed Assets</h4>
+          <p>Kupanua ekari kwa hesabu, kuandaa nyaraka zinazokubalika benki (bankable dossier), na kujenga mfumo wa mali inayosimamiwa kitaalamu hata ukiwa kazini.</p>
+        </article>
       </div>
     </div>
   </div>
