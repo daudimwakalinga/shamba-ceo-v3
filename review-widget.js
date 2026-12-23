@@ -246,7 +246,7 @@
     const isImage = mime.startsWith('image/') || /\.(jpg|jpeg|png|webp)$/i.test(fname);
     const mediaHtml = e.audio_url
       ? (isVideo
-        ? `<video controls playsinline preload="metadata" src="${esc(e.audio_url)}" style="width:100%; max-height:280px; border-radius:8px; margin-top:6px; background:#04120E; display:block;"></video>`
+        ? `<video controls playsinline preload="metadata" src="${esc(e.audio_url)}" style="width:auto; max-width:100%; max-height:360px; height:auto; border-radius:10px; margin:8px 0 4px; background:transparent; display:block; box-shadow:0 6px 18px rgba(4,18,14,0.14);"></video>`
         : isImage
           ? `<img src="${esc(e.audio_url)}" alt="Uploaded review image" style="width:100%; max-height:280px; object-fit:cover; border-radius:8px; margin-top:6px; display:block;">`
           : `<audio controls preload="metadata" src="${esc(e.audio_url)}"></audio>`)
