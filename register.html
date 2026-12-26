@@ -173,6 +173,18 @@
   .path-card p { font-size: 13.6px; margin: 0; color: var(--muted); }
   .path-card.active p { color: rgba(255,255,255,0.84); }
 
+  /* Company Profile 4 Capabilities & 8-Question Tangible Management Matrix (Lukamaja #27, #29) */
+  .cap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 18px; }
+  .cap-card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--forest-900); border-radius: 16px; padding: 20px 22px; box-shadow: 0 8px 24px rgba(4,18,14,0.05); }
+  .cap-card.gold { border-top-color: var(--gold); }
+  .cap-num { font-family: var(--mono); font-size: 10px; font-weight: 700; color: var(--gold); background: var(--forest-900); padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 8px; }
+  .cap-card h4 { font-family: var(--serif); font-size: 22px; color: var(--forest-900); margin: 0 0 6px; line-height: 1.15; }
+  .cap-card p { font-size: 13.6px; color: var(--muted); margin: 0; }
+  .gov-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 18px; }
+  .gov-item { background: var(--ivory); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+  .gov-item strong { display: block; font-size: 13.8px; color: var(--forest-900); margin-bottom: 4px; }
+  .gov-item span { font-size: 13px; color: var(--muted); display: block; line-height: 1.48; }
+
   /* 3-Step Registration & Direct Mobile Money Wizard */
   .wiz-sec { background: linear-gradient(180deg, var(--ivory) 0%, #EDE6D7 100%); padding: 76px 0 88px; }
   .wiz-shell {
@@ -221,7 +233,7 @@
   footer strong { color: var(--gold-lt); }
 
   @media (max-width: 960px) {
-    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip, .pathway-grid { grid-template-columns: 1fr; }
+    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip, .pathway-grid, .cap-grid, .gov-grid { grid-template-columns: 1fr; }
     .hero-fade { background: linear-gradient(180deg, rgba(4,18,14,0.75) 0%, rgba(4,18,14,0.9) 70%, rgba(4,18,14,0.97) 100%); }
   }
   @media (max-width: 640px) {
@@ -251,10 +263,10 @@
   <div class="hero-fade"></div>
   <div class="wrap">
     <div class="hero-copy">
-      <div class="eyebrow">SHAMBA CEO MASTERCLASS &middot; MODULE 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DAR ES SALAAM</div>
-      <h1>Ofisini Unasimamia Mamilioni. <em>Kwa Nini Shamba Lako Likupe Stress?</em></h1>
+      <div class="eyebrow">SHAMBA CEO MASTERCLASS &middot; MODULE 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
+      <h1>Ofisini Unasimamia Mamilioni. <em>Wekeza Kwenye Kilimo Kwa Maamuzi Sahihi na Udhibiti wa Kitaalamu.</em></h1>
       <p class="hero-lead">
-        Wewe si mtu wa kuacha ajira yako. Wewe ni mtaalamu mwenye heshima anayehitaji <strong>mfumo unaoheshimu ratiba yako, unaolinda mshahara wako, na unaogeuza shamba kuwa mali yenye utulivu wa moyo</strong> &mdash; hata ukiwa kazini.
+        Kama mtaalamu mwenye majukumu, huhitaji kubahatisha kwenye kilimo. Tunakusaidia kuwekeza kwenye kilimo cha kibiashara kwa <strong>maamuzi sahihi ya kitaalamu, mifumo imara ya usimamizi, na udhibiti kamili wa uendeshaji</strong> &mdash; hata ukiwa kazini.
       </p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="#register">Hifadhi Nafasi Yako (Dakika 1) &darr;</a>
@@ -275,7 +287,7 @@
   <div class="wrap">
     <span class="kicker">UKWELI UNAOUJUA MOYONI MWAKO</span>
     <h2 class="sec-h">Hukushindwa Kwa Sababu Huna Akili. Mfumo Ndio Uliokuwa Hauendani na Maisha Yako.</h2>
-    <p class="sec-sub">Kila Ijumaa jioni kwenye foleni ya Dar es Salaam, mamia ya wataalamu — mabenka, madaktari, wahandisi, mameneja — wanabeba swali moja kimya kimya.</p>
+    <p class="sec-sub">Kila Ijumaa jioni kwenye foleni ya Dar es Salaam, mamia ya wataalamu — mabenka, madaktari, wahandisi, wanasheria, wakurugenzi na mameneja — wanabeba swali moja kimya kimya.</p>
 
     <div class="confess-grid">
       <div class="confess-img">
@@ -288,11 +300,15 @@
         </div>
         <div class="relief-box">
           <h3>Hatuko Hapa Kukupa Ahadi za Muujiza. Tuko Hapa Kukupa Mfumo.</h3>
-          <p>Kilimo biashara cha wataalamu hakishindi kwa kufuata hype ya mtandaoni wala kwa kuacha ajira. Kinashinda unapojifunza kutoka kwa <strong>mifano halisi ya wataalamu waliofanikiwa kufanya yote mawili &mdash; kuendelea kung&rsquo;ara kwenye ajira zao huku wakiendesha mashamba ya kibiashara yenye faida</strong> &mdash; na kuleta nidhamu ile ile ya maamuzi unayoitumia kazini: uthibitisho wa soko kabla ya kulima, pembejeo stahiki, kipimo cha maji na udongo, ulinzi wa bajeti ya familia, na usimamizi wa wafanyakazi wa shambani.</p>
+          <p>Kilimo biashara cha wataalamu (kama wewe) hakishindi kwa kufuata hype ya mtandaoni wala kwa kubahatisha. Kinashinda unapojifunza kutoka kwa <strong>mifano halisi ya wataalamu waliofanikiwa kufanya yote mawili &mdash; kuendelea kung&rsquo;ara kwenye ajira zao huku wakiendesha mashamba ya kibiashara yenye faida</strong> &mdash; na kuleta nidhamu ile ile ya maamuzi unayoitumia kazini: utafiti wa soko kabla ya kulima, pembejeo stahiki, kipimo cha maji na udongo, ulinzi wa bajeti ya familia, na usimamizi wa wafanyakazi wa shambani.</p>
         </div>
         <div class="relief-box" style="margin-top:14px; border-left:4px solid var(--gold);">
           <h3>Kwa Nini Kilimo ni Tofauti na Biashara Zingine za Mjini?</h3>
           <p>Tofauti na duka au biashara ya mjini unayoweza kuipitia kwa dakika 15 ukitoka ofisini jioni, kilimo cha kibiashara kina upekee mkuu wa aina mbili: kwanza, <strong>kilimo ni sayansi</strong> inayohitaji utaalamu sahihi ili kupata mavuno mazuri; pili, <strong>kilimo kinafanyika mbali na mji</strong> &mdash; ambapo kufika shambani na kukagua kunahitaji saa kadhaa au siku nzima. Ndiyo maana mtaalamu mwenye ajira anahitaji mfumo na usaidizi wenye <strong>utaalamu wa kisayansi pamoja na muda mahsusi wa kulitembelea na kulikagua shamba</strong> ukiwa kazini.</p>
+        </div>
+        <div class="relief-box" style="margin-top:14px; border-left:4px solid var(--forest-900); background: var(--green-bg);">
+          <h3>Hatuko Hapa Kukupa Elimu ya Kilimo Pekee &mdash; Tunakupa Suluhisho Kamili la Uwekezaji Wako.</h3>
+          <p>Tofauti na mafunzo ya kawaida ya darasani yanayokuacha na nadharia peke yake, <strong>sisi tunakusaidia kutatua changamoto halisi ya uwekezaji wako wa kilimo</strong>: kuanzia uchambuzi wa fursa na mipango ya fedha, uanzishaji wa shamba na <strong>drip irrigation</strong>, hadi mifumo ya usimamizi, ukaguzi wa mara kwa mara, na udhibiti wa kiutendaji shambani. <em>Hatuuzi elimu tu &mdash; tunatoa suluhisho la vitendo.</em></p>
         </div>
       </div>
     </div>
@@ -313,7 +329,7 @@
       </article>
       <article class="qa-card">
         <h3 class="qa-q">2. &ldquo;Kwa nini rafiki yangu alivuna vizuri, mimi nikapata hasara?&rdquo;</h3>
-        <p class="qa-a">Kwa sababu <strong>soko lina misimu, na misimu ina namba</strong>. Utajifunza kupanga zao kwa msimu wa uhaba, kuthibitisha wanunuzi watatu halisi kabla ya kupanda, na kukadiria bei ya chini kabisa (stress-test) kabla ya kutoa mtaji.</p>
+        <p class="qa-a">Kwa sababu <strong>kila zao lina mahitaji halisi ya soko kwa wakati husika</strong>. Utajifunza kufanya utafiti wa soko (<em>market research &amp; product positioning</em>) — kujua <strong>ulime zao gani, kiasi gani, wakati gani na ukauze wapi</strong> — badala ya kubahatisha msimu au kufuata marafiki, na kufanya <em>stress-test</em> ya bei ya chini kabla ya kutoa mtaji.</p>
       </article>
       <article class="qa-card">
         <h3 class="qa-q">3. &ldquo;Je, ninaweza kutumia mkopo wa benki bila mshahara wangu kuumia?&rdquo;</h3>
@@ -332,15 +348,15 @@
   <div class="wrap">
     <span class="kicker">USHAHIDI WA VITENDO &middot; MASHAMBA HALISI TANZANIA</span>
     <h2 class="sec-h">Amani ya Moyo Inayotokana na Mfumo Unaoonekana Kwa Macho</h2>
-    <p class="sec-sub">Kila kanuni darasani inatokana na uzalishaji halisi wa kibiashara nchini Tanzania, uzoefu wa kibenki, na usimamizi halisi wa rasilimali watu.</p>
+    <p class="sec-sub">Kila kanuni darasani inatokana na uzalishaji halisi wa kibiashara nchini Tanzania, uzoefu wa kibenki, na usimamizi halisi wa timu na mashamba.</p>
 
     <div class="proof-grid">
       <article class="proof-card">
         <img src="lp_media/kba_real_papaya.jpg" alt="Real commercial papaya production in Tanzania">
         <div class="proof-body">
-          <span>SOKO &amp; UZALISHAJI HALISI</span>
+          <span>UTAFITI WA SOKO &amp; UZALISHAJI</span>
           <h4>Mavuno Yenye Ubora wa Soko</h4>
-          <p>Kutoka kuchagua mbegu na zao linalouzika hadi kupanga msimu wa uhaba usioshindana na mafuriko ya soko.</p>
+          <p>Kutoka kuchagua mbegu bora hadi kupanga uzalishaji unaoendana na mahitaji halisi ya soko (<em>zao gani, kiasi gani, wakati gani na wapi pa kuuza</em>).</p>
         </div>
       </article>
       <article class="proof-card">
@@ -348,7 +364,7 @@
         <div class="proof-body">
           <span>MAJI &amp; BAJETI YA MSIMU</span>
           <h4>Udhibiti wa Gharama Mwezi 1&ndash;5</h4>
-          <p>Hakikisha maji ya kiangazi na gharama zote za uendeshaji (Capex + Opex) vimejipanga kabla ya kuanza.</p>
+          <p>Hakikisha una <strong>uhakika wa maji ya umwagiliaji mwaka mzima</strong> (hata wakati wa ukame bila kutegemea mvua) na bajeti kamili (Capex + Opex) kabla ya kuanza.</p>
         </div>
       </article>
       <article class="proof-card">
@@ -356,7 +372,7 @@
         <div class="proof-body">
           <span>KUSTAAFU KWA HESHIMA</span>
           <h4>Mali Inayolinda Familia Yako</h4>
-          <p>Jenga mfumo unaojiendesha kwa mikataba na uwajibikaji miaka 3&ndash;5 kabla ya kiinua mgongo chako.</p>
+          <p>Jenga uwekezaji unaojiendesha kwa mikataba na uwajibikaji <strong>miaka 5&ndash;10</strong> kabla ya kustaafu kwako.</p>
         </div>
       </article>
     </div>
@@ -369,7 +385,7 @@
       </div>
       <div class="logic-box">
         <div class="logic-row"><span>Programu</span><strong>Shamba CEO Masterclass (Mod. 1)</strong></div>
-        <div class="logic-row"><span>Mahali &amp; Muda</span><strong>Dar es Salaam · Jumamosi, Januari 23, 2027</strong></div>
+        <div class="logic-row"><span>Mahali &amp; Muda</span><strong>Divine Studios, Dar es Salaam · Jumamosi, Januari 23, 2027</strong></div>
         <div class="logic-row"><span>Ukomo wa Darasa</span><strong>Wataalamu 100 Pekee</strong></div>
         <div class="logic-row"><span>Early Bird (Wiki 1&ndash;2)</span><strong>TSh 50,000 (Wiki 3: TSh 70,000)</strong></div>
       </div>
@@ -379,31 +395,77 @@
     <div style="margin-top:46px;">
       <span class="kicker">TIMU YA WATAALAMU WAZOEFU</span>
       <h3 style="font-family:var(--serif); font-size:28px; color:var(--forest-900); margin:0 0 6px;">Chini ya Paa Moja: Fani 4 Zinazokamilishana (Sio Mtu Mmoja)</h3>
-      <p style="color:var(--muted); margin:0; max-width:740px; font-size:14.5px;">Utakutana na jopo la wataalamu wazoefu wakiunganisha vitendo vya shamba, uzoefu wa kibenki, uongozi wa watu, na muziki tulivu wa live acoustic.</p>
+      <p style="color:var(--muted); margin:0; max-width:740px; font-size:14.5px;">Utakutana na jopo la wataalamu wazoefu wakiunganisha vitendo vya shamba, uzoefu wa kibenki, usimamizi wa timu na mashamba, na muziki tulivu wa live acoustic.</p>
       <div class="fac-strip">
-        <div class="fac-pill"><strong>Kilimo Biashara &amp; Mifumo</strong><span>Uzoefu wa moja kwa moja wa mashamba, drip, greenhouses na masoko Tanzania.</span></div>
+        <div class="fac-pill"><strong>Kilimo Biashara &amp; Mifumo</strong><span>Uzoefu wa moja kwa moja wa mashamba, <strong>drip irrigation</strong>, greenhouses na masoko Tanzania.</span></div>
         <div class="fac-pill"><strong>Benki, Fedha &amp; Mikopo</strong><span>Ulinzi wa mshahara, bajeti ya familia, na vigezo vya mikopo nafuu ya kilimo.</span></div>
-        <div class="fac-pill"><strong>Uongozi wa Timu (HR)</strong><span>Kuajiri wasimamizi, mikataba ya kazi, KPI za wiki na maandalizi ya kustaafu.</span></div>
+        <div class="fac-pill"><strong>Usimamizi wa Timu &amp; Shamba</strong><span>Kuajiri wasimamizi, mikataba ya kazi, KPI za wiki na maandalizi ya kustaafu (miaka 5&ndash;10).</span></div>
         <div class="fac-pill"><strong>Live Acoustic Break</strong><span>Mapumziko ya dakika 10 za muziki mwanana kwa utulivu wa akili na networking.</span></div>
       </div>
 
       <!-- 3-MODULE GROWTH PATHWAY -->
       <div class="pathway-grid" aria-label="3-Module Growth Pathway">
         <article class="path-card active">
-          <div class="path-num">HATUA 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DAR ES SALAAM</div>
+          <div class="path-num">HATUA 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
           <h4>Module 1: Foundation &amp; Decision System</h4>
-          <p>Soko la uhaba, maji ya kiangazi, bajeti ya msimu, ulinzi wa mshahara, vigezo vya mikopo nafuu ya kilimo, mikataba ya meneja (HR), na <strong>1-Page Decision Sheet</strong> yenye namba zako.</p>
+          <p>Utafiti wa mahitaji halisi ya soko, uhakika wa maji ya umwagiliaji mwaka mzima (hata wakati wa ukame), bajeti ya msimu, ulinzi wa mshahara, vigezo vya mikopo nafuu ya kilimo, mikataba ya meneja na wafanyakazi wa shambani, na <strong>1-Page Decision Sheet</strong> yenye namba zako.</p>
         </article>
         <article class="path-card">
           <div class="path-num">HATUA 2 &middot; ADVANCED FIELD LAB</div>
           <h4>Module 2: Harvest-Day Field Immersion</h4>
-          <p>Ziara ya vitendo kwenye mashamba ya mfano yenye mazao, ukaguzi halisi wa mifumo ya umwagiliaji wa drip na greenhouse, na mazoezi ya moja kwa moja siku ya mavuno.</p>
+          <p>Ziara ya vitendo kwenye mashamba ya mfano yenye mazao, ukaguzi halisi wa mifumo ya umwagiliaji wa <strong>drip irrigation</strong> na greenhouse, na mazoezi ya moja kwa moja siku ya mavuno.</p>
         </article>
         <article class="path-card">
           <div class="path-num">HATUA 3 &middot; SCALE &amp; LEGACY</div>
           <h4>Module 3: Scaling, Bankability &amp; Management Support</h4>
           <p>Usaidizi wa kitaalamu wa <strong>mipango, usimamizi na ukaguzi wa mara kwa mara shambani</strong> &mdash; ukiziba pengo la utaalamu wa kisayansi na umbali wa mashamba nje ya mji ili kukusaidia kufanya uwekezaji wenye taarifa sahihi na kulisimamia shamba lako kwa ufanisi ukiwa kazini.</p>
         </article>
+      </div>
+    </div>
+
+    <!-- COMPANY PROFILE: 4 CORE CAPABILITIES (LUKAMAJA #27) -->
+    <div style="margin-top:52px;">
+      <span class="kicker">WASIFU WETU &middot; UWEZO KAMILI WA TAASISI</span>
+      <h3 style="font-family:var(--serif); font-size:29px; color:var(--forest-900); margin:0 0 6px;">Huduma 4 Zinazoendesha Suluhisho Letu la Uwekezaji wa Kilimo</h3>
+      <p style="color:var(--muted); margin:0; max-width:780px; font-size:14.5px;">Shamba CEO Masterclass ni mlango wa mwanzo. Kwa wawekezaji wanaohitaji hatua za kiutendaji zaidi, taasisi yetu inatoa huduma nne zinazokamilishana:</p>
+      <div class="cap-grid">
+        <article class="cap-card">
+          <span class="cap-num">HUDUMA 01</span>
+          <h4>Agricultural Investment Advisory &amp; Planning</h4>
+          <p><strong>Ushauri &amp; Mipango ya Uwekezaji:</strong> Tathmini ya fursa, uchambuzi wa uwekezaji (<em>appraisal</em>), bajeti za shamba, uchaguzi wa zao kulingana na mahitaji ya soko, na mpango kamili wa uanzishaji.</p>
+        </article>
+        <article class="cap-card gold">
+          <span class="cap-num">HUDUMA 02</span>
+          <h4>Farm Establishment &amp; Development</h4>
+          <p><strong>Uanzishaji &amp; Ujenzi wa Shamba:</strong> Mpangilio wa shamba (<em>farm layout</em>), mifumo ya uzalishaji, <strong>drip irrigation</strong>, miundombinu ya msingi, na usaidizi wa utekelezaji shambani.</p>
+        </article>
+        <article class="cap-card">
+          <span class="cap-num">HUDUMA 03</span>
+          <h4>Farm Management &amp; Performance Improvement</h4>
+          <p><strong>Usimamizi &amp; Uboreshaji wa Utendaji:</strong> Uangalizi wa kiutendaji, udhibiti wa gharama, uwajibikaji wa wafanyakazi wa shambani, ripoti za mara kwa mara, na ufufuaji wa mashamba yanayolegalega.</p>
+        </article>
+        <article class="cap-card gold">
+          <span class="cap-num">HUDUMA 04</span>
+          <h4>Agricultural Investment Education</h4>
+          <p><strong>Elimu ya Uwekezaji wa Kilimo:</strong> Masterclasses za kitaalamu, mafunzo ya vitendo mashambani (<em>field learning</em>), na kuwajengea uwezo wawekezaji kufanya maamuzi yenye taarifa sahihi.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- TANGIBLE 8-QUESTION POST-MASTERCLASS MANAGEMENT SYSTEM (LUKAMAJA #29) -->
+    <div style="margin-top:48px;">
+      <span class="kicker">UWABIKIKAJI HALISI BAADA YA MASTERCLASS</span>
+      <h3 style="font-family:var(--serif); font-size:28px; color:var(--forest-900); margin:0 0 6px;">Mfumo Wetu Unafanya Kazi Vipi Hasa? (Majibu ya Maswali 8 Muhimu)</h3>
+      <p style="color:var(--muted); margin:0; max-width:780px; font-size:14.2px;">Kila mtaalamu makini huuliza: <em>&ldquo;Baada ya darasa, nani anasimamia utekelezaji kwa vitendo?&rdquo;</em> Haya ndiyo majibu ya wazi:</p>
+      <div class="gov-grid">
+        <div class="gov-item"><strong>1. Nani anakagua shamba?</strong><span>Timu ya ukaguzi wa kiufundi (kilimo + mipango ya uwekezaji) hupima udongo, maji ya umwagiliaji mwaka mzima, barabara, usalama na umbali wa soko, kisha kutoa ripoti rasmi ya <em>Go / Fix / No-Go</em>.</span></div>
+        <div class="gov-item"><strong>2. Nani anaandaa mpango wa uzalishaji na fedha?</strong><span>Wataalamu wetu wa mipango na kilimo biashara huandaa bajeti ya msimu (CapEx/OpEx), <em>BoQ</em>, na mpango wa uzalishaji unaolenga mahitaji halisi ya soko.</span></div>
+        <div class="gov-item"><strong>3. Nani anaajiri au kutathmini meneja wa shamba?</strong><span>Tunakusaidia kuchuja na kutathmini uzoefu wa vitendo wa mameneja, kutoa mkataba wa maandishi na vigezo vya utendaji (<em>KPIs</em>) — huku uamuzi wa mwisho ukiwa wako.</span></div>
+        <div class="gov-item"><strong>4. Nani anakagua ripoti za meneja?</strong><span>Msimamizi wa uendeshaji (<em>Operations Supervisor</em>) hulinganisha ripoti za wiki, picha za hatua za zao na matumizi ya pembejeo dhidi ya mpango ulioidhinishwa.</span></div>
+        <div class="gov-item"><strong>5. Nani anatembelea shamba ana kwa ana?</strong><span>Afisa huru wa kiufundi (asiye msimamizi wa kila siku) hutembelea shamba kukagua hali ya mazao, mfumo wa <strong>drip irrigation</strong>, upuliziaji na idadi ya mavuno.</span></div>
+        <div class="gov-item"><strong>6. Ukaguzi unafanyika mara ngapi?</strong><span>Mapitio ya ripoti za kidijitali hufanyika <strong>kila wiki</strong>; ziara za ukaguzi shambani hufanyika <strong>kila wiki 2</strong> katika vipindi nyeti na <strong>kila mwezi</strong> katika ukuaji wa kawaida (kulingana na mkataba).</span></div>
+        <div class="gov-item"><strong>7. Nani anathibitisha matumizi na manunuzi?</strong><span>Malipo yanatolewa kwa hatua zilizothibitishwa (<em>milestone-gated</em>); pembejeo kuu hununuliwa kwa wasambazaji waliothibitishwa zikiwa na risiti rasmi na hati za usafirishaji (<em>waybills</em>).</span></div>
+        <div class="gov-item"><strong>8. Nini kinafanyika meneja akishindwa kufikia malengo?</strong><span>Utaratibu wa hatua 3: (1) Onyo rasmi la maandishi na mpango wa marekebisho wa siku 14; (2) Ukaguzi huru wa dharura; (3) Ubadilishaji wa meneja kwa utaratibu na makabidhiano ya kumbukumbu ili shamba lisikwame.</span></div>
       </div>
     </div>
   </div>
@@ -443,6 +505,8 @@
                   <option value="">-- Chagua taaluma --</option>
                   <option>Benki / Fedha / Uhasibu</option>
                   <option>Uongozi / Meneja / Corporate</option>
+                  <option>Mkurugenzi / Mtendaji Mkuu</option>
+                  <option>Sheria / Mwanasheria</option>
                   <option>Afya / Daktari / Mfamasia</option>
                   <option>Uhandisi / IT / Mawasiliano</option>
                   <option>Mtumishi wa Umma / Taasisi</option>
@@ -458,7 +522,7 @@
                   <option>Nataka kuanza kwa usahihi — sitaki kurudia makosa ya wengine</option>
                   <option>Nina ardhi au shamba tayari — nataka mfumo wa kulifanya lilipe</option>
                   <option>Ninaendesha shamba kwa simu — nataka kuondoa stress za kila wiki</option>
-                  <option>Najiandaa kustaafu ndani ya miaka 1–5 — nataka mali salama</option>
+                  <option>Najiandaa kustaafu (miaka 5–10 ijayo) — nataka uwekezaji imara</option>
                 </select>
               </div>
             </div>
@@ -473,12 +537,12 @@
           <div class="pane" id="p2">
             <p style="margin:0 0 12px; font-size:14px; color:var(--muted);">Chagua mada zinazogusa mahitaji yako ya sasa (tunatumia kura zako kupanga Module 1 &amp; Advanced Modules 2&ndash;3):</p>
             <div class="chips">
-              <label class="chip"><input type="checkbox" name="tp" value="Msimu wa Uhaba & Wanunuzi"><div><strong>Msimu wa Uhaba &amp; Wanunuzi</strong><small>Jinsi ya kuepuka soko lililofurika</small></div></label>
-              <label class="chip"><input type="checkbox" name="tp" value="Maji, Drip & Bajeti ya Msimu"><div><strong>Maji, Drip &amp; Bajeti ya Msimu</strong><small>Hesabu za miezi 4–5 bila kukwama</small></div></label>
+              <label class="chip"><input type="checkbox" name="tp" value="Utafiti wa Soko & Wanunuzi"><div><strong>Utafiti wa Soko &amp; Wanunuzi</strong><small>Zao gani, kiasi gani, wakati gani &amp; wapi pa kuuza</small></div></label>
+              <label class="chip"><input type="checkbox" name="tp" value="Maji ya Mwaka Mzima, Drip Irrigation & Bajeti"><div><strong>Maji, Drip Irrigation &amp; Bajeti</strong><small>Uhakika wa maji hata wakati wa ukame &amp; bajeti</small></div></label>
               <label class="chip"><input type="checkbox" name="tp" value="Kulinda Mshahara & Ring-Fence"><div><strong>Kulinda Mshahara &amp; Familia</strong><small>Kiasi salama cha kuwekeza shambani</small></div></label>
               <label class="chip"><input type="checkbox" name="tp" value="Mikopo Nafuu ya Kilimo"><div><strong>Mikopo Nafuu ya Kilimo</strong><small>Vigezo vya benki &amp; kuepuka makato mabaya</small></div></label>
-              <label class="chip"><input type="checkbox" name="tp" value="Kuajiri & Mikataba ya Meneja (HR)"><div><strong>Mikataba &amp; Ripoti za Meneja</strong><small>Udhibiti wa shamba ukiwa ofisini</small></div></label>
-              <label class="chip"><input type="checkbox" name="tp" value="Ramani Salama ya Kustaafu"><div><strong>Ramani Salama ya Kustaafu</strong><small>Kulinda kiinua mgongo chako</small></div></label>
+              <label class="chip"><input type="checkbox" name="tp" value="Mikataba & Usimamizi wa Wafanyakazi wa Shambani"><div><strong>Mikataba &amp; Ripoti za Meneja</strong><small>Usimamizi wa wafanyakazi ukiwa ofisini</small></div></label>
+              <label class="chip"><input type="checkbox" name="tp" value="Ramani Salama ya Kustaafu (Miaka 5-10)"><div><strong>Ramani Salama ya Kustaafu</strong><small>Maandalizi ya miaka 5&ndash;10 kabla ya kustaafu</small></div></label>
             </div>
             <div class="field full">
               <label for="v_custom">Kuna zao maalumu au changamoto yako binafsi unayotaka itatuliwe darasani? (Hiari)</label>
@@ -495,7 +559,7 @@
           <div class="pane" id="p3">
             <div style="background:var(--gold-bg); border:1.5px solid var(--gold); border-radius:14px; padding:15px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
               <div><small style="font-weight:700; color:#73500D; display:block;">EARLY BIRD TICKET (WIKI 1–2)</small><strong style="font-size:26px; color:var(--forest-900);">TSh 50,000</strong></div>
-              <div style="text-align:right; font-size:12.5px; color:var(--muted);"><strong style="color:var(--forest-900); display:block;">Dar es Salaam · Januari 2027</strong>Workbook + 1-Page Sheet + Refreshments</div>
+              <div style="text-align:right; font-size:12.5px; color:var(--muted);"><strong style="color:var(--forest-900); display:block;">Divine Studios, Dar es Salaam · Januari 23, 2027</strong>Workbook + 1-Page Sheet + Refreshments</div>
             </div>
             <div class="momo-tabs">
               <button type="button" class="momo-tab active" data-n="mpesa" onclick="setNet('mpesa')">M-Pesa</button>
@@ -533,8 +597,8 @@
 </section>
 
 <footer>
-  <div><strong>SHAMBA CEO MASTERCLASS</strong> &middot; Kilimo Biashara Africa &times; Jenga Wealth &middot; Dar es Salaam</div>
-  <div style="margin-top:5px;">Dawati la Wateja (WhatsApp): <strong>+255 763 071 007</strong> &middot; &ldquo;Shamba Lisiwe Stress. Liwe Biashara.&rdquo;</div>
+  <div><strong>SHAMBA CEO MASTERCLASS</strong> &middot; Kilimo Biashara Africa &times; Jenga Wealth &middot; Divine Studios, Dar es Salaam</div>
+  <div style="margin-top:5px;">Dawati la Wateja (WhatsApp): <strong>+255 763 071 007</strong> &middot; &ldquo;Wekeza Kwa Maamuzi Sahihi. Simamia Kwa Mfumo wa Kitaalamu.&rdquo;</div>
 </footer>
 
 <script>
@@ -590,6 +654,6 @@ document.getElementById('v3Form').addEventListener('submit', function(ev) {
   doneBox.style.display = 'block';
 });
 </script>
-<script src="./review-widget.js?v=25dec_v35" data-page="register" data-page-label="V3.5 Executive Landing Page" data-require-reviewer="1"></script>
+<script src="./review-widget.js?v=26dec_v36" data-page="register" data-page-label="V3.6 Executive Landing Page" data-require-reviewer="1"></script>
 </body>
 </html>
