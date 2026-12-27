@@ -185,6 +185,25 @@
   .gov-item strong { display: block; font-size: 13.8px; color: var(--forest-900); margin-bottom: 4px; }
   .gov-item span { font-size: 13px; color: var(--muted); display: block; line-height: 1.48; }
 
+  /* Executive Value-Anchoring Stack (Daudi 27 Dec V3.7: 650K+ -> 100K Standard -> 50K Early Bird) */
+  .val-card { margin-top: 24px; background: #fff; border: 2px solid var(--gold); border-radius: 20px; overflow: hidden; box-shadow: 0 18px 44px rgba(4,18,14,0.09); }
+  .val-head { background: linear-gradient(135deg, var(--forest-950), var(--forest-900)); color: #fff; padding: 20px 26px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 3px solid var(--gold); }
+  .val-head h4 { font-family: var(--serif); font-size: 25px; margin: 0; color: var(--gold-lt); }
+  .val-head span { font-family: var(--mono); font-size: 11px; color: #D5E8E0; text-transform: uppercase; letter-spacing: 0.08em; }
+  .val-list { padding: 18px 26px; display: grid; gap: 10px; }
+  .val-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 9px; border-bottom: 1px dashed var(--line); font-size: 14px; }
+  .val-row strong { color: var(--forest-900); white-space: nowrap; font-family: var(--mono); font-size: 13.5px; }
+  .val-tiers { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 12px; padding: 18px 26px 24px; background: var(--ivory); border-top: 1px solid var(--line); }
+  .tier { background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; text-align: center; }
+  .tier small { display: block; font-family: var(--mono); font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+  .tier .pr { font-family: var(--serif); font-size: 28px; font-weight: 700; color: var(--ink); line-height: 1.1; }
+  .tier .pr.strike { text-decoration: line-through; color: #7B8580; font-size: 24px; }
+  .tier span { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .tier.best { background: linear-gradient(135deg, var(--forest-950), var(--forest-900)); border: 2px solid var(--gold); color: #fff; }
+  .tier.best small { color: var(--gold-lt); }
+  .tier.best .pr { color: var(--gold-lt); font-size: 32px; }
+  .tier.best span { color: #B6F5D3; font-weight: 600; }
+
   /* 3-Step Registration & Direct Mobile Money Wizard */
   .wiz-sec { background: linear-gradient(180deg, var(--ivory) 0%, #EDE6D7 100%); padding: 76px 0 88px; }
   .wiz-shell {
@@ -233,7 +252,7 @@
   footer strong { color: var(--gold-lt); }
 
   @media (max-width: 960px) {
-    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip, .pathway-grid, .cap-grid, .gov-grid { grid-template-columns: 1fr; }
+    .confess-grid, .qa-grid, .proof-grid, .logic-banner, .fac-strip, .pathway-grid, .cap-grid, .gov-grid, .val-tiers { grid-template-columns: 1fr; }
     .hero-fade { background: linear-gradient(180deg, rgba(4,18,14,0.75) 0%, rgba(4,18,14,0.9) 70%, rgba(4,18,14,0.97) 100%); }
   }
   @media (max-width: 640px) {
@@ -263,8 +282,8 @@
   <div class="hero-fade"></div>
   <div class="wrap">
     <div class="hero-copy">
-      <div class="eyebrow">SHAMBA CEO MASTERCLASS &middot; MODULE 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
-      <h1>Ofisini Unasimamia Mamilioni. <em>Wekeza Kwenye Kilimo Kwa Maamuzi Sahihi na Udhibiti wa Kitaalamu.</em></h1>
+      <div class="eyebrow">SHAMBA CEO MASTERCLASS &middot; MODULE 1 &middot; JUMAMOSI, JANUARI 30, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
+      <h1>Ofisini Unasimamia Mamilioni. <em>Kwa Nini Shamba Lako Likupe Stress?</em></h1>
       <p class="hero-lead">
         Kama mtaalamu mwenye majukumu, huhitaji kubahatisha kwenye kilimo. Tunakusaidia kuwekeza kwenye kilimo cha kibiashara kwa <strong>maamuzi sahihi ya kitaalamu, mifumo imara ya usimamizi, na udhibiti kamili wa uendeshaji</strong> &mdash; hata ukiwa kazini.
       </p>
@@ -273,7 +292,7 @@
         <a class="btn btn-ghost" href="#why-this-room">Kwa Nini Darasa Hili Ni Tofauti</a>
       </div>
       <div class="trust-strip">
-        <div><strong>TSh 50,000</strong><span>Early Bird (Wiki 1&ndash;2)</span></div>
+        <div><strong>TSh 50,000</strong><span>Early Bird &middot; Badala ya 100K (Thamani 650K+)</span></div>
         <div><strong>Nafasi 100 Tu</strong><span>Meza za Kazi za Wataalamu</span></div>
         <div><strong>1-Page Sheet</strong><span>Maamuzi Kwa Namba Zako</span></div>
         <div><strong>Live Acoustic</strong><span>Executive Experience</span></div>
@@ -381,13 +400,45 @@
     <div class="logic-banner">
       <div>
         <h3>Bima Bora Zaidi Kabla Hujawekeza Milioni 10+ Nyingine Shambani</h3>
-        <p>Kama mtaalamu, fikiria kwa hesabu rahisi: kosa moja la maji, zao, au msimamizi shambani linagharimu TSh 10M hadi TSh 30M. Kutenga saa 2 hadi 3 na <strong>TSh 50,000</strong> kuweka mfumo sahihi ndio uamuzi wenye faida kubwa zaidi utakaofanya mwaka 2027.</p>
+        <p>Kama mtaalamu, fikiria kwa hesabu rahisi: kosa moja la maji, zao, au msimamizi shambani linagharimu TSh 10M hadi TSh 30M. Programu ya aina hii kwa watendaji Tanzania ina thamani ya <strong>TSh 650,000+</strong> — lakini kwa awamu ya uzinduzi, ada rasmi ni <strong>TSh 100,000</strong> na ukilipia wiki 1&ndash;2 unaokoa 50% (<strong>TSh 50,000</strong> pekee).</p>
       </div>
       <div class="logic-box">
         <div class="logic-row"><span>Programu</span><strong>Shamba CEO Masterclass (Mod. 1)</strong></div>
-        <div class="logic-row"><span>Mahali &amp; Muda</span><strong>Divine Studios, Dar es Salaam · Jumamosi, Januari 23, 2027</strong></div>
-        <div class="logic-row"><span>Ukomo wa Darasa</span><strong>Wataalamu 100 Pekee</strong></div>
-        <div class="logic-row"><span>Early Bird (Wiki 1&ndash;2)</span><strong>TSh 50,000 (Wiki 3: TSh 70,000)</strong></div>
+        <div class="logic-row"><span>Mahali &amp; Tarehe</span><strong>Divine Studios, Dar · Jumamosi, Jan 30, 2027</strong></div>
+        <div class="logic-row"><span>Thamani Halisi</span><strong>TSh 650,000+</strong></div>
+        <div class="logic-row"><span>Ada Rasmi (Wiki ya 3)</span><strong>TSh 100,000</strong></div>
+        <div class="logic-row"><span>Early Bird (Wiki 1&ndash;2)</span><strong>TSh 50,000 (Okoa 50%)</strong></div>
+      </div>
+    </div>
+
+    <!-- EXECUTIVE VALUE-ANCHORING BREAKDOWN (DAUDI V3.7) -->
+    <div class="val-card" aria-label="Executive Value Breakdown">
+      <div class="val-head">
+        <h4>Thamani Halisi Unayopokea Mezani (Executive Value Stack)</h4>
+        <span>Nafasi 100 Pekee &middot; Jumamosi, Januari 30, 2027</span>
+      </div>
+      <div class="val-list">
+        <div class="val-row"><span>1. Jopo la Kilimo Biashara, Utafiti wa Soko &amp; Drip Irrigation Blueprint</span><strong>TSh 250,000</strong></div>
+        <div class="val-row"><span>2. Kliniki ya Benki, Ulinzi wa Mshahara &amp; Vigezo vya Mikopo Nafuu ya Kilimo</span><strong>TSh 150,000</strong></div>
+        <div class="val-row"><span>3. Mfumo wa Usimamizi wa Shamba, Mikataba ya Meneja &amp; Ripoti za Wiki (Templates)</span><strong>TSh 100,000</strong></div>
+        <div class="val-row"><span>4. 1-Page Personal Farm Decision Sheet + Executive Workbook &amp; Refreshments (Divine Studios)</span><strong>TSh 150,000</strong></div>
+      </div>
+      <div class="val-tiers">
+        <div class="tier">
+          <small>Thamani ya Programu</small>
+          <div class="pr strike">TSh 650,000+</div>
+          <span>Kiwango cha kawaida cha mafunzo ya watendaji Tanzania</span>
+        </div>
+        <div class="tier">
+          <small>Ada Rasmi (Wiki ya 3)</small>
+          <div class="pr">TSh 100,000</div>
+          <span>Imefadhiliwa kwa awamu ya uzinduzi</span>
+        </div>
+        <div class="tier best">
+          <small>Early Bird &middot; Wiki 1&ndash;2 Pekee</small>
+          <div class="pr">TSh 50,000</div>
+          <span>Okoa 50% (Punguzo la TSh 50,000) &middot; Nafasi 100 Tu</span>
+        </div>
       </div>
     </div>
 
@@ -406,7 +457,7 @@
       <!-- 3-MODULE GROWTH PATHWAY -->
       <div class="pathway-grid" aria-label="3-Module Growth Pathway">
         <article class="path-card active">
-          <div class="path-num">HATUA 1 &middot; JUMAMOSI, JANUARI 23, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
+          <div class="path-num">HATUA 1 &middot; JUMAMOSI, JANUARI 30, 2027 &middot; DIVINE STUDIOS, DAR ES SALAAM</div>
           <h4>Module 1: Foundation &amp; Decision System</h4>
           <p>Utafiti wa mahitaji halisi ya soko, uhakika wa maji ya umwagiliaji mwaka mzima (hata wakati wa ukame), bajeti ya msimu, ulinzi wa mshahara, vigezo vya mikopo nafuu ya kilimo, mikataba ya meneja na wafanyakazi wa shambani, na <strong>1-Page Decision Sheet</strong> yenye namba zako.</p>
         </article>
@@ -558,8 +609,8 @@
           <!-- STEP 3 -->
           <div class="pane" id="p3">
             <div style="background:var(--gold-bg); border:1.5px solid var(--gold); border-radius:14px; padding:15px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
-              <div><small style="font-weight:700; color:#73500D; display:block;">EARLY BIRD TICKET (WIKI 1–2)</small><strong style="font-size:26px; color:var(--forest-900);">TSh 50,000</strong></div>
-              <div style="text-align:right; font-size:12.5px; color:var(--muted);"><strong style="color:var(--forest-900); display:block;">Divine Studios, Dar es Salaam · Januari 23, 2027</strong>Workbook + 1-Page Sheet + Refreshments</div>
+              <div><small style="font-weight:700; color:#73500D; display:block;">EARLY BIRD (WIKI 1&ndash;2) &middot; OKOA 50%</small><strong style="font-size:26px; color:var(--forest-900);">TSh 50,000</strong> <span style="text-decoration:line-through; color:#7B8580; font-size:15px; margin-left:6px;">TSh 100,000</span><div style="font-size:11.8px; color:#73500D; margin-top:2px;">Thamani ya Programu: <strong>TSh 650,000+</strong></div></div>
+              <div style="text-align:right; font-size:12.5px; color:var(--muted);"><strong style="color:var(--forest-900); display:block;">Divine Studios, Dar es Salaam · Januari 30, 2027</strong>Workbook + 1-Page Sheet + Refreshments</div>
             </div>
             <div class="momo-tabs">
               <button type="button" class="momo-tab active" data-n="mpesa" onclick="setNet('mpesa')">M-Pesa</button>
@@ -606,13 +657,13 @@ let cur = 1, net = 'mpesa';
 const META = {
   1: { s:'HATUA 1 KATI YA 3 · TAARIFA ZAKO', r:'Zimebaki hatua 2 fupi', p:'33.3%', h:'Anza Usajili Wako', sub:'Taarifa zako zinatusaidia kuandaa mifano inayoendana na sekta na malengo yako.' },
   2: { s:'HATUA 2 KATI YA 3 · VIPAUMBELE VYAKO', r:'Imebaki hatua 1 tu!', p:'66.6%', h:'Ungependa Tutatue Nini Kwanza?', sub:'Chagua mada zinazogusa changamoto zako halisi za sasa.' },
-  3: { s:'HATUA 3 KATI YA 3 · HIFADHI KITI CHAKO', r:'Hatua ya mwisho!', p:'100%', h:'Kamilisha Early Bird (TSh 50,000)', sub:'Chagua mtandao wako wa malipo au jiunge na Priority Waitlist.' }
+  3: { s:'HATUA 3 KATI YA 3 · HIFADHI KITI CHAKO', r:'Hatua ya mwisho!', p:'100%', h:'Funga Early Bird: TSh 50,000 (Badala ya 100K)', sub:'Thamani halisi TSh 650,000+ · Chagua mtandao wako wa malipo au jiunge na Priority Waitlist.' }
 };
 const NETS = {
   mpesa: '<strong>Malipo Kupitia Vodacom M-Pesa:</strong><br><span class="momo-num">0763 071 007</span><br>Piga <strong>*150*00#</strong> &rarr; Tuma Pesa / Lipa Kwa Simu <strong>TSh 50,000</strong>, kisha weka namba ya muamala hapa chini.',
   mixx: '<strong>Malipo Kupitia Mixx by Yas (Tigo Pesa):</strong><br><span class="momo-num">0763 071 007</span><br>Piga <strong>*150*01#</strong> &rarr; Tuma Kwenda Mitandao Mingine (M-Pesa) <strong>TSh 50,000</strong>, kisha weka kumbukumbu ya muamala.',
   airtel: '<strong>Malipo Kupitia Airtel Money:</strong><br><span class="momo-num">0763 071 007</span><br>Piga <strong>*150*60#</strong> &rarr; Tuma Kwenda Mitandao Mingine (M-Pesa) <strong>TSh 50,000</strong>, kisha weka namba ya muamala.',
-  waitlist: '<strong>Priority VIP Waitlist (Bure Kujiunga):</strong><br><span class="momo-num">EARLY BIRD LOCK · TSh 50,000</span><br>Utapata taarifa ya kwanza (saa 48 za kipaumbele) punde ukumbi na tarehe ya Januari vitakapothibitishwa.'
+  waitlist: '<strong>Priority VIP Waitlist (Bure Kujiunga):</strong><br><span class="momo-num">EARLY BIRD LOCK · TSh 50,000 (Badala ya 100K)</span><br>Utapata kipaumbele cha saa 48 kufunga punguzo la Early Bird kwa darasa la <strong>Jumamosi, Januari 30, 2027 · Divine Studios</strong>.'
 };
 document.querySelectorAll('.chip input').forEach(cb => cb.addEventListener('change', () => cb.closest('.chip').classList.toggle('selected', cb.checked)));
 function setNet(n) {
@@ -654,6 +705,6 @@ document.getElementById('v3Form').addEventListener('submit', function(ev) {
   doneBox.style.display = 'block';
 });
 </script>
-<script src="./review-widget.js?v=26dec_v36" data-page="register" data-page-label="V3.6 Executive Landing Page" data-require-reviewer="1"></script>
+<script src="./review-widget.js?v=27dec_v37" data-page="register" data-page-label="V3.7 Executive Landing Page" data-require-reviewer="1"></script>
 </body>
 </html>
