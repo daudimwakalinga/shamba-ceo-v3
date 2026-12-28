@@ -42,12 +42,12 @@
   .nav-in { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
   .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
   .brand-seal {
-    width: 38px; height: 38px; border-radius: 10px;
+    width: 42px; height: 42px; border-radius: 10px;
     background: linear-gradient(135deg, var(--gold-lt), var(--gold));
-    color: var(--forest-950); font-family: var(--serif); font-weight: 700; font-size: 21px;
-    display: grid; place-items: center;
+    color: var(--forest-950); font-family: var(--serif); font-weight: 700; font-size: 15px; letter-spacing: -0.02em;
+    display: grid; place-items: center; flex-shrink: 0;
   }
-  .brand strong { display: block; color: #fff; font-size: 14.5px; letter-spacing: 0.05em; line-height: 1.15; }
+  .brand strong { display: block; color: #fff; font-size: 16px; font-weight: 800; letter-spacing: 0.04em; line-height: 1.15; }
   .brand span { display: block; color: var(--gold-lt); font-family: var(--mono); font-size: 9.8px; letter-spacing: 0.1em; text-transform: uppercase; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -185,7 +185,7 @@
   .gov-item strong { display: block; font-size: 13.8px; color: var(--forest-900); margin-bottom: 4px; }
   .gov-item span { font-size: 13px; color: var(--muted); display: block; line-height: 1.48; }
 
-  /* Executive Value-Anchoring Stack (Daudi 27 Dec V3.7: 650K+ -> 100K Standard -> 50K Early Bird) */
+  /* Executive Value-Anchoring Stack (V3.9: 3-Item Grounded 300K -> 100K Standard -> 50K Early Bird) */
   .val-card { margin-top: 24px; background: #fff; border: 2px solid var(--gold); border-radius: 20px; overflow: hidden; box-shadow: 0 18px 44px rgba(4,18,14,0.09); }
   .val-head { background: linear-gradient(135deg, var(--forest-950), var(--forest-900)); color: #fff; padding: 20px 26px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 3px solid var(--gold); }
   .val-head h4 { font-family: var(--serif); font-size: 25px; margin: 0; color: var(--gold-lt); }
@@ -266,10 +266,10 @@
 <nav class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#">
-      <div class="brand-seal">S</div>
+      <div class="brand-seal">K&times;J</div>
       <div>
-        <strong>SHAMBA CEO MASTERCLASS</strong>
-        <span>Kilimo Biashara Africa &times; Jenga Wealth</span>
+        <strong>KILIMO BIASHARA AFRICA &times; JENGA WEALTH</strong>
+        <span>Kwa Ushirikiano wa Kitaalamu &middot; Dar es Salaam</span>
       </div>
     </a>
     <a class="btn btn-gold" href="#register">Hifadhi Kiti Chako &rarr;</a>
@@ -292,7 +292,7 @@
         <a class="btn btn-ghost" href="#why-this-room">Kwa Nini Darasa Hili Ni Tofauti</a>
       </div>
       <div class="trust-strip">
-        <div><strong>TSh 50,000</strong><span>Early Bird &middot; Badala ya 100K (Thamani 650K+)</span></div>
+        <div><strong>TSh 50,000</strong><span>Early Bird &middot; Badala ya 100K (Thamani 300K)</span></div>
         <div><strong>Nafasi 100 Tu</strong><span>Meza za Kazi za Wataalamu</span></div>
         <div><strong>1-Page Sheet</strong><span>Maamuzi Kwa Namba Zako</span></div>
         <div><strong>Live Acoustic</strong><span>Executive Experience</span></div>
@@ -400,34 +400,33 @@
     <div class="logic-banner">
       <div>
         <h3>Bima Bora Zaidi Kabla Hujawekeza Milioni 10+ Nyingine Shambani</h3>
-        <p>Kama mtaalamu, fikiria kwa hesabu rahisi: kosa moja la maji, zao, au msimamizi shambani linagharimu TSh 10M hadi TSh 30M. Programu ya aina hii kwa watendaji Tanzania ina thamani ya <strong>TSh 650,000+</strong> — lakini kwa awamu ya uzinduzi, ada rasmi ni <strong>TSh 100,000</strong> na ukilipia wiki 1&ndash;2 unaokoa 50% (<strong>TSh 50,000</strong> pekee).</p>
+        <p>Kama mtaalamu, fikiria kwa hesabu rahisi: kosa moja la maji, zao, au msimamizi shambani linagharimu TSh 10M hadi TSh 30M. Programu ya aina hii kwa wataalamu na viongozi wenye ajira Tanzania (mabenka, madaktari, wahandisi, wanasheria, mameneja na wakurugenzi) ina thamani halisi ya <strong>TSh 300,000</strong> &mdash; lakini kwa awamu ya uzinduzi, ada rasmi ni <strong>TSh 100,000</strong> na ukilipia wiki 1&ndash;2 (Early Bird) unaokoa 50% (<strong>TSh 50,000</strong> pekee).</p>
       </div>
       <div class="logic-box">
         <div class="logic-row"><span>Programu</span><strong>Shamba CEO Masterclass (Mod. 1)</strong></div>
         <div class="logic-row"><span>Mahali &amp; Tarehe</span><strong>Divine Studios, Dar · Jumamosi, Jan 30, 2027</strong></div>
-        <div class="logic-row"><span>Thamani Halisi</span><strong>TSh 650,000+</strong></div>
+        <div class="logic-row"><span>Thamani Halisi</span><strong>TSh 300,000</strong></div>
         <div class="logic-row"><span>Ada Rasmi (Wiki ya 3)</span><strong>TSh 100,000</strong></div>
         <div class="logic-row"><span>Early Bird (Wiki 1&ndash;2)</span><strong>TSh 50,000 (Okoa 50%)</strong></div>
       </div>
     </div>
 
-    <!-- EXECUTIVE VALUE-ANCHORING BREAKDOWN (DAUDI V3.7) -->
+    <!-- EXECUTIVE VALUE-ANCHORING BREAKDOWN (V3.9: 3 GROUNDED ITEMS = TSH 300,000) -->
     <div class="val-card" aria-label="Executive Value Breakdown">
       <div class="val-head">
         <h4>Thamani Halisi Unayopokea Mezani (Executive Value Stack)</h4>
         <span>Nafasi 100 Pekee &middot; Jumamosi, Januari 30, 2027</span>
       </div>
       <div class="val-list">
-        <div class="val-row"><span>1. Jopo la Kilimo Biashara, Utafiti wa Soko &amp; Drip Irrigation Blueprint</span><strong>TSh 250,000</strong></div>
-        <div class="val-row"><span>2. Kliniki ya Benki, Ulinzi wa Mshahara &amp; Vigezo vya Mikopo Nafuu ya Kilimo</span><strong>TSh 150,000</strong></div>
-        <div class="val-row"><span>3. Mfumo wa Usimamizi wa Shamba, Mikataba ya Meneja &amp; Ripoti za Wiki (Templates)</span><strong>TSh 100,000</strong></div>
-        <div class="val-row"><span>4. 1-Page Personal Farm Decision Sheet + Executive Workbook &amp; Refreshments (Divine Studios)</span><strong>TSh 150,000</strong></div>
+        <div class="val-row"><span>1. Jopo la Kilimo Biashara, Utafiti wa Soko &amp; Drip Irrigation Blueprint</span><strong>TSh 100,000</strong></div>
+        <div class="val-row"><span>2. Kliniki ya Benki, Ulinzi wa Mshahara, Mikopo Nafuu &amp; Mfumo wa Usimamizi wa Shamba</span><strong>TSh 100,000</strong></div>
+        <div class="val-row"><span>3. 1-Page Personal Farm Decision Sheet, Mikataba/Ripoti Templates, Executive Workbook &amp; Refreshments (Divine Studios)</span><strong>TSh 100,000</strong></div>
       </div>
       <div class="val-tiers">
         <div class="tier">
           <small>Thamani ya Programu</small>
-          <div class="pr strike">TSh 650,000+</div>
-          <span>Kiwango cha kawaida cha mafunzo ya watendaji Tanzania</span>
+          <div class="pr strike">TSh 300,000</div>
+          <span>Thamani halisi ya mafunzo ya wataalamu na wawekezaji Tanzania</span>
         </div>
         <div class="tier">
           <small>Ada Rasmi (Wiki ya 3)</small>
@@ -503,20 +502,20 @@
       </div>
     </div>
 
-    <!-- TANGIBLE 8-QUESTION POST-MASTERCLASS MANAGEMENT SYSTEM (LUKAMAJA #29) -->
+    <!-- TANGIBLE 8-QUESTION POST-MASTERCLASS MANAGEMENT SYSTEM (LUKAMAJA #29, #37, #38, #39) -->
     <div style="margin-top:48px;">
-      <span class="kicker">UWABIKIKAJI HALISI BAADA YA MASTERCLASS</span>
+      <span class="kicker">UWAJIBIKAJI HALISI BAADA YA MASTERCLASS</span>
       <h3 style="font-family:var(--serif); font-size:28px; color:var(--forest-900); margin:0 0 6px;">Mfumo Wetu Unafanya Kazi Vipi Hasa? (Majibu ya Maswali 8 Muhimu)</h3>
-      <p style="color:var(--muted); margin:0; max-width:780px; font-size:14.2px;">Kila mtaalamu makini huuliza: <em>&ldquo;Baada ya darasa, nani anasimamia utekelezaji kwa vitendo?&rdquo;</em> Haya ndiyo majibu ya wazi:</p>
+      <p style="color:var(--muted); margin:0; max-width:820px; font-size:14.2px;">Kila mtaalamu makini huuliza: <em>&ldquo;Baada ya darasa, mfumo unafanya kazi vipi kwa vitendo?&rdquo;</em> Kanuni yetu kuu: <strong>wewe ndiwe Shamba CEO &mdash; maamuzi yote ya mwisho ya fedha, manunuzi na wafanyakazi hubaki mikononi mwako</strong>, huku Kilimo Biashara Africa &times; Jenga Wealth tukisimama upande wako kama washauri wa kitaalamu na wakaguzi huru:</p>
       <div class="gov-grid">
-        <div class="gov-item"><strong>1. Nani anakagua shamba?</strong><span>Timu ya ukaguzi wa kiufundi (kilimo + mipango ya uwekezaji) hupima udongo, maji ya umwagiliaji mwaka mzima, barabara, usalama na umbali wa soko, kisha kutoa ripoti rasmi ya <em>Go / Fix / No-Go</em>.</span></div>
-        <div class="gov-item"><strong>2. Nani anaandaa mpango wa uzalishaji na fedha?</strong><span>Wataalamu wetu wa mipango na kilimo biashara huandaa bajeti ya msimu (CapEx/OpEx), <em>BoQ</em>, na mpango wa uzalishaji unaolenga mahitaji halisi ya soko.</span></div>
-        <div class="gov-item"><strong>3. Nani anaajiri au kutathmini meneja wa shamba?</strong><span>Tunakusaidia kuchuja na kutathmini uzoefu wa vitendo wa mameneja, kutoa mkataba wa maandishi na vigezo vya utendaji (<em>KPIs</em>) — huku uamuzi wa mwisho ukiwa wako.</span></div>
-        <div class="gov-item"><strong>4. Nani anakagua ripoti za meneja?</strong><span>Msimamizi wa uendeshaji (<em>Operations Supervisor</em>) hulinganisha ripoti za wiki, picha za hatua za zao na matumizi ya pembejeo dhidi ya mpango ulioidhinishwa.</span></div>
-        <div class="gov-item"><strong>5. Nani anatembelea shamba ana kwa ana?</strong><span>Afisa huru wa kiufundi (asiye msimamizi wa kila siku) hutembelea shamba kukagua hali ya mazao, mfumo wa <strong>drip irrigation</strong>, upuliziaji na idadi ya mavuno.</span></div>
-        <div class="gov-item"><strong>6. Ukaguzi unafanyika mara ngapi?</strong><span>Mapitio ya ripoti za kidijitali hufanyika <strong>kila wiki</strong>; ziara za ukaguzi shambani hufanyika <strong>kila wiki 2</strong> katika vipindi nyeti na <strong>kila mwezi</strong> katika ukuaji wa kawaida (kulingana na mkataba).</span></div>
-        <div class="gov-item"><strong>7. Nani anathibitisha matumizi na manunuzi?</strong><span>Malipo yanatolewa kwa hatua zilizothibitishwa (<em>milestone-gated</em>); pembejeo kuu hununuliwa kwa wasambazaji waliothibitishwa zikiwa na risiti rasmi na hati za usafirishaji (<em>waybills</em>).</span></div>
-        <div class="gov-item"><strong>8. Nini kinafanyika meneja akishindwa kufikia malengo?</strong><span>Utaratibu wa hatua 3: (1) Onyo rasmi la maandishi na mpango wa marekebisho wa siku 14; (2) Ukaguzi huru wa dharura; (3) Ubadilishaji wa meneja kwa utaratibu na makabidhiano ya kumbukumbu ili shamba lisikwame.</span></div>
+        <div class="gov-item"><strong>1. Nani anakagua shamba?</strong><span>Timu yetu ya ukaguzi wa kiufundi (kilimo + mipango ya uwekezaji) hupima udongo, maji ya umwagiliaji mwaka mzima, barabara, usalama na umbali wa soko, kisha kutoa ripoti rasmi ya <em>Go / Fix / No-Go</em> ili kukuwezesha wewe mwenye shamba kufanya uamuzi sahihi.</span></div>
+        <div class="gov-item"><strong>2. Nani anaandaa mpango wa uzalishaji na fedha?</strong><span>Wataalamu wetu wa mipango na kilimo biashara huandaa bajeti ya msimu (CapEx/OpEx), <em>BoQ</em>, na mpango wa uzalishaji unaolenga mahitaji halisi ya soko, kisha kuuwasilisha kwako uupitie na kuuidhinisha kabla ya utekelezaji.</span></div>
+        <div class="gov-item"><strong>3. Nani anaajiri au kutathmini meneja wa shamba?</strong><span>Tunakusaidia kuchuja na kutathmini uzoefu wa vitendo wa mameneja na kuandaa rasimu ya mkataba wa maandishi na vigezo vya utendaji (<em>KPIs</em>) &mdash; huku uamuzi wa mwisho wa kumwajiri ukiwa wako wewe mwenye shamba.</span></div>
+        <div class="gov-item"><strong>4. Nani anakagua ripoti za meneja?</strong><span><strong>Msimamizi wa Uendeshaji (Operations Supervisor) kutoka timu yetu ya Jenga Wealth &times; Kilimo Biashara Africa</strong> &mdash; ambaye ndiye anayemfuatilia meneja wako wa shambani &mdash; hukagua ripoti za wiki, picha za hatua za zao na matumizi ya pembejeo dhidi ya uhalisia wa kitaalamu. Kwa kuwa sisi ni wataalamu, ni rahisi kubaini haraka iwapo ripoti ya meneja haiendani na uhalisia shambani na kukupa taarifa wazi.</span></div>
+        <div class="gov-item"><strong>5. Nani anatembelea shamba ana kwa ana?</strong><span>Afisa huru wa kiufundi kutoka timu yetu (asiye msimamizi wa kila siku shambani) hutembelea shamba kukagua hali ya mazao, mfumo wa <strong>drip irrigation</strong>, upuliziaji na mavuno, kisha kukutumia ripoti huru ya picha na ushahidi.</span></div>
+        <div class="gov-item"><strong>6. Ukaguzi unafanyika mara ngapi?</strong><span>Mapitio ya ripoti za kidijitali hufanyika <strong>kila wiki</strong>; ziara za ukaguzi shambani hufanyika <strong>kila wiki 2</strong> katika vipindi nyeti na <strong>kila mwezi</strong> katika ukuaji wa kawaida &mdash; kulingana na makubaliano unayochagua.</span></div>
+        <div class="gov-item"><strong>7. Nani anathibitisha matumizi na manunuzi?</strong><span><strong>Uamuzi wa kununua kitu chochote na kwa gharama gani hubaki mikononi mwako wewe mwenye shamba.</strong> Malipo yote hufanywa <strong>moja kwa moja na mwenye shamba kwa duka au msambazaji wa pembejeo aliyethibitishwa</strong> &mdash; <strong>maafisa wa Jenga Wealth &times; Kilimo Biashara Africa hawachukui wala kushika pesa za manunuzi za mteja.</strong> Ukipenda urahisi, tunaratibu <strong>delivery ya pembejeo hadi ofisini kwako</strong> ili ujihakikishie kwanza na kufanya malipo moja kwa moja baada ya kuridhika (mchakato wa uwazi wa 100% usio na mwanya wa utapeli).</span></div>
+        <div class="gov-item"><strong>8. Nini kinafanyika meneja akishindwa kufikia malengo?</strong><span>Timu yetu hukupa ushauri wa kitaalamu na <strong>kukuonyesha kwa ushahidi wazi jinsi meneja wako alivyoshindwa kufikia malengo</strong>, kisha <strong>kupendekeza (recommend)</strong> hatua stahiki &mdash; kama onyo rasmi la maandishi na mpango wa marekebisho wa siku 14, ukaguzi huru wa dharura, au kubadilishwa kwa utaratibu. <strong>Uamuzi wa mwisho wa hatua yoyote ya kuchukua hubaki mikononi mwako wewe mwenye shamba (Shamba CEO).</strong></span></div>
       </div>
     </div>
   </div>
@@ -609,7 +608,7 @@
           <!-- STEP 3 -->
           <div class="pane" id="p3">
             <div style="background:var(--gold-bg); border:1.5px solid var(--gold); border-radius:14px; padding:15px 18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
-              <div><small style="font-weight:700; color:#73500D; display:block;">EARLY BIRD (WIKI 1&ndash;2) &middot; OKOA 50%</small><strong style="font-size:26px; color:var(--forest-900);">TSh 50,000</strong> <span style="text-decoration:line-through; color:#7B8580; font-size:15px; margin-left:6px;">TSh 100,000</span><div style="font-size:11.8px; color:#73500D; margin-top:2px;">Thamani ya Programu: <strong>TSh 650,000+</strong></div></div>
+              <div><small style="font-weight:700; color:#73500D; display:block;">EARLY BIRD (WIKI 1&ndash;2) &middot; OKOA 50%</small><strong style="font-size:26px; color:var(--forest-900);">TSh 50,000</strong> <span style="text-decoration:line-through; color:#7B8580; font-size:15px; margin-left:6px;">TSh 100,000</span><div style="font-size:11.8px; color:#73500D; margin-top:2px;">Thamani ya Programu: <strong>TSh 300,000</strong></div></div>
               <div style="text-align:right; font-size:12.5px; color:var(--muted);"><strong style="color:var(--forest-900); display:block;">Divine Studios, Dar es Salaam · Januari 30, 2027</strong>Workbook + 1-Page Sheet + Refreshments</div>
             </div>
             <div class="momo-tabs">
@@ -657,7 +656,7 @@ let cur = 1, net = 'mpesa';
 const META = {
   1: { s:'HATUA 1 KATI YA 3 · TAARIFA ZAKO', r:'Zimebaki hatua 2 fupi', p:'33.3%', h:'Anza Usajili Wako', sub:'Taarifa zako zinatusaidia kuandaa mifano inayoendana na sekta na malengo yako.' },
   2: { s:'HATUA 2 KATI YA 3 · VIPAUMBELE VYAKO', r:'Imebaki hatua 1 tu!', p:'66.6%', h:'Ungependa Tutatue Nini Kwanza?', sub:'Chagua mada zinazogusa changamoto zako halisi za sasa.' },
-  3: { s:'HATUA 3 KATI YA 3 · HIFADHI KITI CHAKO', r:'Hatua ya mwisho!', p:'100%', h:'Funga Early Bird: TSh 50,000 (Badala ya 100K)', sub:'Thamani halisi TSh 650,000+ · Chagua mtandao wako wa malipo au jiunge na Priority Waitlist.' }
+  3: { s:'HATUA 3 KATI YA 3 · HIFADHI KITI CHAKO', r:'Hatua ya mwisho!', p:'100%', h:'Funga Early Bird: TSh 50,000 (Badala ya 100K)', sub:'Thamani halisi TSh 300,000 · Chagua mtandao wako wa malipo au jiunge na Priority Waitlist.' }
 };
 const NETS = {
   mpesa: '<strong>Malipo Kupitia Vodacom M-Pesa:</strong><br><span class="momo-num">0763 071 007</span><br>Piga <strong>*150*00#</strong> &rarr; Tuma Pesa / Lipa Kwa Simu <strong>TSh 50,000</strong>, kisha weka namba ya muamala hapa chini.',
@@ -705,6 +704,6 @@ document.getElementById('v3Form').addEventListener('submit', function(ev) {
   doneBox.style.display = 'block';
 });
 </script>
-<script src="./review-widget.js?v=27dec_v37" data-page="register" data-page-label="V3.7 Executive Landing Page" data-require-reviewer="1"></script>
+<script src="./review-widget.js?v=28dec_v39" data-page="register" data-page-label="V3.9 Executive Landing Page" data-require-reviewer="1"></script>
 </body>
 </html>
