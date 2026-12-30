@@ -196,6 +196,46 @@
   .v32-banner strong { color:#092B1B; }
   .v32-banner ul { margin:8px 0 0; padding-left:18px; display:grid; gap:4px; }
 
+  /* Consolidated Co-Founders' Meeting Minutes & Dual Endorsement Hub */
+  .minutes-hub {
+    background:#fff; border:2px solid var(--gold); border-radius:20px;
+    padding:24px 26px; margin-bottom:28px; box-shadow:0 14px 34px rgba(4,18,14,0.07);
+  }
+  .mh-top { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
+  .mh-top p { margin:4px 0 0; font-size:13.4px; color:var(--muted); max-width:680px; }
+  .mh-stats { font-family:var(--mono); font-size:11px; font-weight:700; color:var(--forest); background:var(--gold-bg); border:1px solid #E4CD96; padding:6px 12px; border-radius:999px; white-space:nowrap; }
+  .mh-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  .mh-card {
+    background:#FCFBF8; border:1px solid var(--line); border-top:4px solid var(--forest);
+    border-radius:16px; padding:18px 20px; display:flex; flex-direction:column; gap:10px; min-width:0;
+  }
+  .mh-card.both-ok { border-top-color:var(--green); background:#F6FCF8; border-color:#BFE3CE; }
+  .mh-card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; }
+  .mh-meta { font-family:var(--mono); font-size:10.3px; font-weight:700; color:#966A15; text-transform:uppercase; letter-spacing:0.06em; }
+  .mh-pill { font-family:var(--mono); font-size:9.8px; font-weight:700; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+  .mh-pill.pending { background:#F2EFE8; color:#5A5344; border:1px solid #D8D1C2; }
+  .mh-pill.partial { background:#FFF5E0; color:#8A5200; border:1px solid #EBC988; }
+  .mh-pill.done { background:var(--green-bg); color:var(--green); border:1px solid #8FD1AB; }
+  .mh-card h3 { font-family:var(--serif); font-size:22px; color:var(--forest); margin:0; line-height:1.15; }
+  .mh-card p { font-size:13px; color:var(--muted); margin:0; }
+  .mh-endorse-row { display:flex; flex-wrap:wrap; gap:8px; padding-top:8px; border-top:1px dashed var(--line); }
+  .mh-endorse-btn {
+    flex:1 1 160px; display:inline-flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:2px; padding:8px 12px; border-radius:10px; border:1.5px solid var(--forest); background:#fff;
+    color:var(--forest); font-family:var(--sans); font-size:12.2px; font-weight:700; cursor:pointer;
+    transition:all 0.18s ease;
+  }
+  .mh-endorse-btn small { font-family:var(--mono); font-size:9.5px; font-weight:500; opacity:0.8; }
+  .mh-endorse-btn.active { background:var(--green); border-color:var(--green); color:#fff; }
+  .mh-endorse-btn:disabled { opacity:0.6; cursor:wait; }
+  .mh-upload-drawer { margin-top:18px; background:#F7F3E8; border:1.5px solid var(--line); border-radius:14px; overflow:hidden; }
+  .mh-upload-drawer summary { padding:13px 18px; cursor:pointer; font-weight:700; font-size:13.6px; color:var(--forest); list-style:none; display:flex; justify-content:space-between; align-items:center; }
+  .mh-upload-drawer summary::-webkit-details-marker { display:none; }
+  .mh-upload-body { padding:16px 18px; background:#fff; border-top:1px solid var(--line); }
+  .mh-status-msg { font-family:var(--mono); font-size:11.5px; font-weight:700; color:var(--green); margin-left:8px; }
+  .mh-status-msg.err { color:#A62424; }
+  @media (max-width:760px) { .mh-grid { grid-template-columns:1fr; } .minutes-hub { padding:18px 16px; } }
+
   @media (max-width:960px) { .funnel-strip, .enh-grid { grid-template-columns:1fr; } .v2-grid { grid-template-columns:repeat(2, 1fr); } .lp-feature { grid-template-columns:1fr; } }
   @media (max-width:960px) and (min-width:600px) { .video-grid { grid-template-columns:repeat(2, 1fr); } }
   @media (max-width:599px) { .video-grid { grid-template-columns:1fr; } .v-card, .enh-card.vert { max-width:420px; margin:0 auto; width:100%; } }
@@ -206,15 +246,15 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">VERSION 5.0 &middot; FULL 29 DEC ALIGNMENT RELEASE &middot; MINUTES + LIVE DASHBOARD + AD BUDGET SOP</div>
-    <h1>Shamba CEO Masterclass &mdash; Version 5.0 Launch-Ready Suite</h1>
-    <p>Every resolution from the full <strong>73:48 co-founders&rsquo; alignment meeting (29 Dec 2026)</strong> and Portal Entry <strong>#50</strong> is now live: wardrobe-safe <strong>light-blue blouse + deep navy blazer</strong> across all 3 films, organizer-introduced third-party Close A (<strong><em>&ldquo;wamekuandalia&rdquo;</em></strong>), dignified humanized <code>register.html</code> wired to a live SQLite backend, <strong>Co-Founders&rsquo; Dashboard</strong>, <strong>Doc 10 Minutes PDF</strong>, and <strong>Doc 11 Ad Budget &amp; Paid WhatsApp Group SOP</strong>.</p>
+    <div class="eyebrow">VERSION 5.2 &middot; CO-FOUNDERS&rsquo; WORKING SPACE &middot; MINUTES HUB + BRAND DUE DILIGENCE</div>
+    <h1>Shamba CEO Masterclass &mdash; Version 5.2 Working Space &amp; Launch Suite</h1>
+    <p>Every resolution from our co-founders&rsquo; meetings is now consolidated inside one shared workspace with <strong>dual co-founder endorsement</strong>, live PDF upload for future meetings, and the new <strong>Doc 12 Brand Name Due Diligence &amp; 13 Pre-Screened Alternatives</strong> replacing &ldquo;Jenga Wealth&rdquo;.</p>
     <div class="nav-btns">
-      <a class="btn btn-gold" href="#videos">&#9654; Watch 3 V5.0 Films</a>
+      <a class="btn btn-gold" href="#minutes-hub">&#128203; Minutes &amp; Endorsement Hub</a>
+      <a class="btn btn-glass" href="./submission/12_brand_name_due_diligence.html">&#127991; Brand Name Due Diligence (13 Names)</a>
+      <a class="btn btn-glass" href="#videos">&#9654; Watch 3 V5.0 Films</a>
       <a class="btn btn-glass" href="./register.html?review=1">&#9733; Open V5.0 Landing Page</a>
       <a class="btn btn-glass" href="./dashboard.html">&#128202; Live Registration Dashboard</a>
-      <a class="btn btn-glass" href="./submission/10_minutes_29dec2026.html">&#128221; Doc 10: Minutes (29 Dec)</a>
-      <a class="btn btn-glass" href="./submission/11_launch_ad_budget_options.html">&#128176; Doc 11: Ad Budget &amp; SOP</a>
       <a class="btn btn-glass" href="#feedback">&#9997; Cloud Notes</a>
     </div>
   </div>
@@ -236,6 +276,84 @@
   <div class="diff-banner">
     <strong>Why Version 3 Is Fundamentally Different From Earlier Drafts:</strong> Zero staged phone-call skits, zero cartoon UI popups, zero off-screen radio announcers lecturing over still pictures, and zero hype. Real Tanzanian working professionals speak straight into the lens in their own natural voices &mdash; expressing genuine quiet vulnerability, authentic harvest laughter (<em>&ldquo;Nimevuna! Haki ya Mungu nimevuna!&rdquo;</em>), and calm executive authority &mdash; paired with real KBA commercial farm proof.
   </div>
+
+  <!-- CONSOLIDATED CO-FOUNDERS' MEETING MINUTES & DUAL ENDORSEMENT HUB -->
+  <section class="minutes-hub" id="minutes-hub" aria-label="Co-Founders Meeting Minutes and Endorsement Hub">
+    <div class="mh-top">
+      <div>
+        <span style="font-family:var(--mono); font-size:10.5px; font-weight:700; color:#966A15; letter-spacing:0.1em; text-transform:uppercase; display:block;">SHARED WORKING SPACE &middot; LIVE CLOUD MINUTES REPOSITORY</span>
+        <h2 style="font-family:var(--serif); font-size:30px; color:var(--forest); margin:2px 0 0; line-height:1.12;">Consolidated Co-Founders&rsquo; Meeting Minutes &amp; Endorsement Hub</h2>
+        <p>Every meeting record lives right here for live review during our sessions. Both co-founders can read, download PDFs, attach future minutes, and click <strong>Endorse</strong> once approved.</p>
+      </div>
+      <div class="mh-stats" id="mh-stats-pill">Loading live records&hellip;</div>
+    </div>
+
+    <div class="mh-grid" id="mh-list">
+      <article class="mh-card">
+        <div class="mh-card-head">
+          <span class="mh-meta">Meeting #2 &middot; 29 Dec 2026 &middot; 73m 48s</span>
+          <span class="mh-pill pending">Syncing live status&hellip;</span>
+        </div>
+        <h3>Co-Founders&rsquo; Physical Pre-Launch Alignment Meeting #2</h3>
+        <p>10 verified resolutions: Amon partner distribution, staged Meta ads, online live-streaming, wardrobe update (#50), humanized landing page copy, live dashboard &amp; Paid WhatsApp Group SOP.</p>
+        <div class="d-actions">
+          <a class="btn btn-gold" href="./submission/10_minutes_29dec2026.html">Read Minutes &rarr;</a>
+          <a class="btn btn-outline" href="./files/10_CoFounders_Minutes_29Dec2026.pdf" download>&#11015; Official PDF</a>
+        </div>
+      </article>
+      <article class="mh-card">
+        <div class="mh-card-head">
+          <span class="mh-meta">Meeting #1 &middot; 12 Dec 2026 &middot; 3h 18m</span>
+          <span class="mh-pill pending">Syncing live status&hellip;</span>
+        </div>
+        <h3>Co-Founders&rsquo; Strategy &amp; Launch Alignment Meeting #1</h3>
+        <p>15 foundational resolutions covering Shamba CEO Masterclass positioning, target professionals, Dar es Salaam launch format, pricing tiers &amp; 8 launch safeguards.</p>
+        <div class="d-actions">
+          <a class="btn btn-forest" href="./submission/01_minutes.html">Read Minutes &rarr;</a>
+          <a class="btn btn-outline" href="./files/01_CoFounders_Minutes_12Dec2026.pdf" download>&#11015; Official PDF</a>
+        </div>
+      </article>
+    </div>
+
+    <details class="mh-upload-drawer">
+      <summary><span>+ Attach / Upload New Meeting Minutes (PDF, DOCX, or Summary)</span><span style="font-size:11px; color:#966A15;">&#9660;</span></summary>
+      <div class="mh-upload-body">
+        <form id="mh-upload-form">
+          <div class="fb-form-grid">
+            <div class="fb-field">
+              <label for="mh-title">Meeting Title *</label>
+              <input id="mh-title" name="title" type="text" required placeholder="e.g. Co-Founders Brand Lock Meeting #3">
+            </div>
+            <div class="fb-field">
+              <label for="mh-date">Meeting Date *</label>
+              <input id="mh-date" name="meeting_date" type="date" required>
+            </div>
+            <div class="fb-field">
+              <label for="mh-location">Location / Format</label>
+              <input id="mh-location" name="location" type="text" placeholder="e.g. Dar es Salaam / Google Meet">
+            </div>
+            <div class="fb-field">
+              <label for="mh-duration">Duration</label>
+              <input id="mh-duration" name="duration_label" type="text" placeholder="e.g. 60m">
+            </div>
+            <div class="fb-field full">
+              <label for="mh-summary">Key Resolutions / Summary</label>
+              <textarea id="mh-summary" name="summary" rows="2" placeholder="Short summary of decisions, owners, and next deadlines..."></textarea>
+            </div>
+            <div class="fb-field full">
+              <label for="mh-file">Attach Official Minutes File (PDF, DOCX, TXT, MD &mdash; max 20 MB)</label>
+              <input id="mh-file" name="file" type="file" accept=".pdf,.doc,.docx,.txt,.md,.html">
+            </div>
+          </div>
+          <div class="pad-actions">
+            <button type="submit" class="btn btn-gold" id="mh-submit-btn">Upload to Shared Minutes Hub</button>
+            <button type="button" class="btn btn-outline" id="mh-refresh-btn">&#128260; Refresh Hub</button>
+            <span class="mh-status-msg" id="mh-upload-status"></span>
+          </div>
+        </form>
+      </div>
+    </details>
+  </section>
 
   <!-- SECTION 1: 3 REAL GOOGLE FLOW ULTRA SPEAKING FILMS -->
   <div class="sec-head" id="videos">
@@ -442,6 +560,18 @@
   <div class="doc-grid">
     <div class="d-card gold">
       <div>
+        <span class="d-tag">NEW DOC 12 (V5.2) &middot; BRAND DUE DILIGENCE</span>
+        <h3>&ldquo;Jenga Wealth&rdquo; Legal Audit &amp; 13 Pre-Screened Brand Names</h3>
+        <p>Live <code>jengawealth.com</code> conflict &amp; scam-warning audit, BRELA status, evaluation of &ldquo;Field Stewards&rdquo;, and 13 clean <code>.com</code>/<code>.co.tz</code> alternatives with built-in co-founder voting.</p>
+      </div>
+      <div class="d-actions">
+        <a class="btn btn-gold" href="./submission/12_brand_name_due_diligence.html">Open Brand Dossier &rarr;</a>
+      </div>
+      <div data-review-section="doc_12_brand_card" data-review-label="Doc 12: Brand Name Due Diligence & 13 Options"></div>
+    </div>
+
+    <div class="d-card gold">
+      <div>
         <span class="d-tag">NEW DOC 10 (V5.0) &middot; OFFICIAL 73:48 MINUTES</span>
         <h3>Co-Founders&rsquo; Physical Alignment Meeting Minutes (29 Dec 2026)</h3>
         <p>Full record of all 10 verified resolutions (Amon partner distribution, self-funding staged Meta ads, online live-streaming, PR wardrobe update #50, narrative bridge, flexible Modules 2&ndash;3, humanized copy, dashboard &amp; WhatsApp group SOP) + Jan 2&ndash;30 action tracker.</p>
@@ -610,6 +740,153 @@
 </main>
 
 <script>
+// Consolidated Co-Founders' Meeting Minutes & Dual Endorsement Hub
+(function () {
+  const API_BASE = 'https://kba-whatsapp-ai.onrender.com/api/shamba-ceo-minutes';
+  const API_ORIGIN = 'https://kba-whatsapp-ai.onrender.com';
+  const listEl = document.getElementById('mh-list');
+  const statsEl = document.getElementById('mh-stats-pill');
+  const formEl = document.getElementById('mh-upload-form');
+  const statusEl = document.getElementById('mh-upload-status');
+  const refreshBtn = document.getElementById('mh-refresh-btn');
+  const dateInput = document.getElementById('mh-date');
+  if (dateInput && !dateInput.value) {
+    dateInput.value = new Date().toISOString().slice(0, 10);
+  }
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return '';
+    const d = new Date(iso.length === 10 ? iso + 'T12:00:00Z' : iso);
+    if (isNaN(d.getTime())) return iso;
+    return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+
+  function fmtStamp(iso) {
+    if (!iso) return '';
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short' }) + ' ' +
+      d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+  }
+
+  function renderMeetings(meetings) {
+    if (!listEl) return;
+    const bothCount = meetings.filter(m => m.both_endorsed).length;
+    if (statsEl) {
+      statsEl.textContent = meetings.length + ' Meeting' + (meetings.length === 1 ? '' : 's') +
+        ' · ' + bothCount + ' Endorsed by Both';
+    }
+    if (!meetings.length) {
+      listEl.innerHTML = '<p style="color:var(--muted);font-size:13.5px;">No meeting minutes attached yet. Use the upload drawer below.</p>';
+      return;
+    }
+    listEl.innerHTML = meetings.map(m => {
+      const both = Boolean(m.both_endorsed);
+      const count = (m.daudi_endorsed ? 1 : 0) + (m.lukamaja_endorsed ? 1 : 0);
+      const pillCls = both ? 'done' : (count === 1 ? 'partial' : 'pending');
+      const pillTxt = both ? 'ENDORSED BY BOTH PARTIES ✓' : (count === 1 ? '1 of 2 Endorsed' : 'Pending Endorsement');
+      const metaBits = ['Meeting #' + m.meeting_number, fmtDate(m.meeting_date)];
+      if (m.duration_label) metaBits.push(m.duration_label);
+      if (m.location) metaBits.push(m.location);
+      const dlUrl = m.download_url
+        ? (m.download_url.startsWith('/api/') ? API_ORIGIN + m.download_url : m.download_url)
+        : '';
+      const dlBtn = dlUrl
+        ? '<a class="btn btn-outline" href="' + esc(dlUrl) + '" target="_blank" rel="noopener">&#11015; ' + esc(m.uploaded_originalname || 'Official PDF') + '</a>'
+        : '';
+      const htmlBtn = m.html_url
+        ? '<a class="btn btn-gold" href="' + esc(m.html_url) + '">Read Minutes &rarr;</a>'
+        : '';
+      return '<article class="mh-card' + (both ? ' both-ok' : '') + '">' +
+        '<div class="mh-card-head">' +
+          '<span class="mh-meta">' + esc(metaBits.join(' · ')) + '</span>' +
+          '<span class="mh-pill ' + pillCls + '">' + esc(pillTxt) + '</span>' +
+        '</div>' +
+        '<h3>' + esc(m.title) + '</h3>' +
+        (m.summary ? '<p>' + esc(m.summary) + '</p>' : '') +
+        '<div class="d-actions">' + htmlBtn + dlBtn + '</div>' +
+        '<div class="mh-endorse-row">' +
+          '<button type="button" class="mh-endorse-btn' + (m.daudi_endorsed ? ' active' : '') + '" data-mtg-id="' + esc(m.id) + '" data-party="daudi" data-state="' + (m.daudi_endorsed ? '1' : '0') + '">' +
+            '<span>' + (m.daudi_endorsed ? '✓ Endorsed by Daudi' : 'Endorse as Daudi') + '</span>' +
+            '<small>' + (m.daudi_endorsed && m.daudi_endorsed_at ? fmtStamp(m.daudi_endorsed_at) : 'Tap to sign off') + '</small>' +
+          '</button>' +
+          '<button type="button" class="mh-endorse-btn' + (m.lukamaja_endorsed ? ' active' : '') + '" data-mtg-id="' + esc(m.id) + '" data-party="lukamaja" data-state="' + (m.lukamaja_endorsed ? '1' : '0') + '">' +
+            '<span>' + (m.lukamaja_endorsed ? '✓ Endorsed by Lukamaja' : 'Endorse as Lukamaja') + '</span>' +
+            '<small>' + (m.lukamaja_endorsed && m.lukamaja_endorsed_at ? fmtStamp(m.lukamaja_endorsed_at) : 'Tap to sign off') + '</small>' +
+          '</button>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+
+    listEl.querySelectorAll('.mh-endorse-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const id = btn.getAttribute('data-mtg-id');
+        const party = btn.getAttribute('data-party');
+        const currentlyOn = btn.getAttribute('data-state') === '1';
+        btn.disabled = true;
+        try {
+          const r = await fetch(API_BASE + '/' + encodeURIComponent(id) + '/endorse', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ party, endorsed: !currentlyOn }),
+          });
+          const data = await r.json();
+          if (!r.ok || !data.ok) throw new Error(data.error || 'Failed to save endorsement');
+          await loadMeetings();
+        } catch (err) {
+          alert('Could not save endorsement right now: ' + err.message);
+          btn.disabled = false;
+        }
+      });
+    });
+  }
+
+  async function loadMeetings() {
+    try {
+      const r = await fetch(API_BASE + '?t=' + Date.now());
+      const data = await r.json();
+      if (!r.ok || !data.ok) throw new Error(data.error || 'API error');
+      renderMeetings(data.meetings || []);
+    } catch (err) {
+      if (statsEl) statsEl.textContent = 'Offline fallback · Retry in a moment';
+      console.warn('[MINUTES HUB]', err);
+    }
+  }
+
+  if (refreshBtn) refreshBtn.addEventListener('click', loadMeetings);
+
+  if (formEl) {
+    formEl.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = document.getElementById('mh-submit-btn');
+      if (submitBtn) submitBtn.disabled = true;
+      if (statusEl) { statusEl.className = 'mh-status-msg'; statusEl.textContent = 'Uploading…'; }
+      try {
+        const fd = new FormData(formEl);
+        const r = await fetch(API_BASE, { method: 'POST', body: fd });
+        const data = await r.json();
+        if (!r.ok || !data.ok) throw new Error(data.error || 'Upload failed');
+        formEl.reset();
+        if (dateInput) dateInput.value = new Date().toISOString().slice(0, 10);
+        if (statusEl) { statusEl.className = 'mh-status-msg'; statusEl.textContent = '✓ Uploaded to shared hub!'; }
+        await loadMeetings();
+      } catch (err) {
+        if (statusEl) { statusEl.className = 'mh-status-msg err'; statusEl.textContent = 'Error: ' + err.message; }
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+  }
+
+  loadMeetings();
+})();
+
 // Ensure only one video downloads/plays at a time on mobile data
 document.querySelectorAll('video').forEach(v => {
   v.addEventListener('play', () => {
