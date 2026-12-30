@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Co-Founders' Live Registration Dashboard — Shamba CEO Masterclass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest-dk:#04120E; --forest:#0A221B; --forest-md:#13392E;
+    --gold:#CCA045; --gold-lt:#F0D28A; --gold-bg:#FBF5E6;
+    --ivory:#FAF8F3; --ink:#131D19; --muted:#50625B; --line:#E2DACB;
+    --green:#167649; --green-bg:#E9F7EF; --amber:#9A6200; --amber-bg:#FFF6E0;
+    --blue:#15538B; --blue-bg:#EAF3FC; --red:#A82E24; --red-bg:#FDECEA;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    --mono:'JetBrains Mono', Consolas, monospace;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--sans); background:var(--ivory); color:var(--ink); line-height:1.5; }
+  .wrap { width:min(1260px, 94%); margin:0 auto; }
+
+  .top {
+    background:linear-gradient(135deg, var(--forest-dk), var(--forest) 65%, var(--forest-md));
+    color:#fff; padding:26px 0; border-bottom:4px solid var(--gold);
+  }
+  .top-in { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+  .eyebrow { font-family:var(--mono); font-size:10.5px; color:var(--gold-lt); letter-spacing:0.1em; text-transform:uppercase; }
+  .top h1 { font-family:var(--serif); font-size:clamp(1.75rem, 3.5vw, 2.55rem); margin:2px 0 0; line-height:1.1; }
+  .actions { display:flex; flex-wrap:wrap; gap:8px; }
+  .btn {
+    display:inline-flex; align-items:center; gap:6px; padding:9px 15px; border-radius:999px;
+    font-size:12.5px; font-weight:700; text-decoration:none; border:1.5px solid transparent; cursor:pointer;
+  }
+  .btn-gold { background:linear-gradient(135deg, var(--gold-lt), var(--gold)); color:var(--forest-dk); }
+  .btn-glass { background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.3); }
+  .btn-outline { background:#fff; color:var(--forest); border-color:var(--line); }
+  .btn-sm { padding:6px 11px; font-size:11.6px; }
+  .btn-green { background:var(--green); color:#fff; }
+  .btn-wa { background:#1F8E4E; color:#fff; }
+
+  main { padding:26px 0 60px; }
+  .status-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px; font-size:12.5px; color:var(--muted); }
+  .live-dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--green); margin-right:6px; }
+
+  .kpis { display:grid; grid-template-columns:repeat(6, 1fr); gap:12px; margin-bottom:18px; }
+  .kpi { background:#fff; border:1px solid var(--line); border-top:4px solid var(--forest); border-radius:14px; padding:15px 16px; box-shadow:0 6px 18px rgba(4,18,14,0.04); }
+  .kpi.gold { border-top-color:var(--gold); }
+  .kpi.green { border-top-color:var(--green); }
+  .kpi.blue { border-top-color:var(--blue); }
+  .kpi span { font-family:var(--mono); font-size:10px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.06em; display:block; }
+  .kpi strong { font-family:var(--serif); font-size:30px; color:var(--forest); display:block; line-height:1.15; margin-top:4px; }
+  .kpi small { font-size:11.4px; color:var(--muted); }
+
+  .prog-card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px 20px; margin-bottom:18px; }
+  .prog-head { display:flex; justify-content:space-between; font-size:13px; font-weight:700; color:var(--forest); margin-bottom:8px; }
+  .prog-track { height:12px; background:#EDE8DC; border-radius:999px; overflow:hidden; }
+  .prog-fill { height:100%; width:0%; background:linear-gradient(90deg, var(--forest), var(--gold)); transition:width 0.35s ease; }
+
+  .charts { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:20px; }
+  .chart-card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .chart-card h3 { font-family:var(--serif); font-size:21px; color:var(--forest); margin:0 0 12px; }
+  .bar-row { margin-bottom:10px; }
+  .bar-lbl { display:flex; justify-content:space-between; font-size:12.4px; margin-bottom:4px; }
+  .bar-track { height:8px; background:#F0ECE2; border-radius:999px; overflow:hidden; }
+  .bar-fill { height:100%; background:var(--forest); border-radius:999px; }
+  .bar-fill.gold { background:var(--gold); }
+
+  .panel { background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:0 8px 24px rgba(4,18,14,0.05); }
+  .toolbar { padding:14px 18px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center; background:#FCFBF8; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; }
+  .tab { padding:6px 12px; border-radius:999px; font-size:12px; font-weight:700; border:1px solid var(--line); background:#fff; color:var(--muted); cursor:pointer; }
+  .tab.active { background:var(--forest); color:#fff; border-color:var(--forest); }
+  .search { padding:8px 13px; border-radius:999px; border:1.5px solid #D7D0C0; font-size:13px; min-width:230px; font-family:var(--sans); }
+
+  .tbl-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:12.8px; }
+  th { text-align:left; padding:11px 12px; background:#F5F1E6; color:var(--forest); font-family:var(--mono); font-size:10.4px; text-transform:uppercase; letter-spacing:0.05em; border-bottom:1px solid var(--line); white-space:nowrap; }
+  td { padding:12px; border-bottom:1px solid #EFEAE0; vertical-align:top; }
+  tr:hover td { background:#FCFBF7; }
+
+  .badge { display:inline-block; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:700; text-transform:uppercase; font-family:var(--mono); white-space:nowrap; }
+  .b-verified { background:var(--green-bg); color:var(--green); }
+  .b-pending { background:var(--amber-bg); color:var(--amber); }
+  .b-waitlist { background:var(--blue-bg); color:var(--blue); }
+  .b-cancelled { background:var(--red-bg); color:var(--red); }
+  .b-online { background:#EEF2FF; color:#3730A3; }
+
+  .row-actions { display:flex; flex-direction:column; gap:5px; min-width:140px; }
+  .empty { padding:38px 20px; text-align:center; color:var(--muted); font-size:14px; }
+
+  .modal-bg { display:none; position:fixed; inset:0; background:rgba(4,18,14,0.62); z-index:200; align-items:center; justify-content:center; padding:16px; }
+  .modal-bg.open { display:flex; }
+  .modal { background:#fff; border-radius:20px; width:min(560px, 100%); max-height:92vh; overflow-y:auto; padding:24px; border:2px solid var(--gold); }
+  .modal h3 { font-family:var(--serif); font-size:26px; color:var(--forest); margin:0 0 12px; }
+  .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .mf { display:flex; flex-direction:column; gap:4px; margin-bottom:8px; }
+  .mf.full { grid-column:1 / -1; }
+  .mf label { font-size:12px; font-weight:700; color:var(--forest); }
+  .mf input, .mf select, .mf textarea { padding:9px 11px; border-radius:10px; border:1.5px solid #D7D0C0; font-family:var(--sans); font-size:13.2px; }
+
+  @media (max-width:1100px) { .kpis { grid-template-columns:repeat(3, 1fr); } }
+  @media (max-width:720px) { .kpis, .charts, .m-grid { grid-template-columns:1fr 1fr; } }
+  @media (max-width:500px) { .kpis, .charts, .m-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div>
+      <div class="eyebrow">INTERNAL CO-FOUNDERS' OFFICE · KILIMO BIASHARA AFRICA &times; JENGA WEALTH</div>
+      <h1>Shamba CEO Masterclass — Live Registration Dashboard</h1>
+    </div>
+    <div class="actions">
+      <button class="btn btn-gold" onclick="openAddModal()">+ Add Manual Payer</button>
+      <button class="btn btn-glass" onclick="exportCsv()">&#11015; Export CSV</button>
+      <button class="btn btn-glass" onclick="loadData()">&#8635; Refresh</button>
+      <a class="btn btn-glass" href="./register.html">Open Landing Page</a>
+      <a class="btn btn-glass" href="./index.html">&larr; Review Portal</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="status-bar">
+    <div><span class="live-dot"></span><span id="syncText">Connecting to live database...</span></div>
+    <div><strong>Event:</strong> Sat, Jan 30, 2027 · From 9:00 AM · Divine Studios, Dar es Salaam</div>
+  </div>
+
+  <section class="kpis">
+    <div class="kpi"><span>Total Sign-Ups</span><strong id="kTotal">0</strong><small>All entries</small></div>
+    <div class="kpi green"><span>Verified Paid</span><strong id="kVerified">0</strong><small>Confirmed seats</small></div>
+    <div class="kpi gold"><span>Pending Verify</span><strong id="kPending">0</strong><small>Check M-Pesa/SMS</small></div>
+    <div class="kpi blue"><span>Priority Waitlist</span><strong id="kWaitlist">0</strong><small>48h Early Bird hold</small></div>
+    <div class="kpi"><span>Online / Diaspora</span><strong id="kOnline">0</strong><small>Live stream interest</small></div>
+    <div class="kpi green"><span>Verified Revenue</span><strong id="kRev">TSh 0</strong><small id="kSeatsLeft">100 seats remaining</small></div>
+  </section>
+
+  <section class="prog-card">
+    <div class="prog-head">
+      <span>Hall Capacity &amp; Early Bird Seat Progress</span>
+      <span id="progLbl">0 / 100 Verified Seats</span>
+    </div>
+    <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+  </section>
+
+  <section class="charts">
+    <div class="chart-card">
+      <h3>Top Voted Masterclass Topics</h3>
+      <div id="topicChart"><div class="empty" style="padding:14px;">No topic votes yet.</div></div>
+    </div>
+    <div class="chart-card">
+      <h3>Registrations by Sector / Profession</h3>
+      <div id="sectorChart"><div class="empty" style="padding:14px;">No sector data yet.</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="toolbar">
+      <div class="tabs">
+        <button class="tab active" onclick="setFilter('all', this)">All</button>
+        <button class="tab" onclick="setFilter('pending', this)">Pending</button>
+        <button class="tab" onclick="setFilter('verified', this)">Verified</button>
+        <button class="tab" onclick="setFilter('waitlist', this)">Waitlist</button>
+        <button class="tab" onclick="setFilter('online_interest', this)">Online / Diaspora</button>
+      </div>
+      <input type="search" class="search" id="searchBox" placeholder="Search name, phone, ticket, tx..." oninput="renderTable()">
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Ticket &amp; Date</th>
+            <th>Participant</th>
+            <th>Sector &amp; Mode</th>
+            <th>Topics &amp; Goal</th>
+            <th>Payment</th>
+            <th>Status &amp; WA Group</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="rowsBody">
+          <tr><td colspan="7" class="empty">Loading live registrations...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- Manual Add Modal -->
+<div class="modal-bg" id="addModal">
+  <div class="modal">
+    <h3>Add Direct / WhatsApp Registrant</h3>
+    <form id="manualForm">
+      <div class="m-grid">
+        <div class="mf"><label>Full Name *</label><input id="m_name" required></div>
+        <div class="mf"><label>WhatsApp Phone *</label><input id="m_phone" required placeholder="07XX XXX XXX"></div>
+        <div class="mf"><label>Email</label><input id="m_email" type="email"></div>
+        <div class="mf"><label>Sector *</label><input id="m_sector" required placeholder="e.g. Benki / Fedha"></div>
+        <div class="mf"><label>Attendance Mode</label><select id="m_mode"><option value="in_person">In-Person (Divine Studios)</option><option value="online_interest">Online Live Stream</option></select></div>
+        <div class="mf"><label>Payment Status</label><select id="m_status"><option value="verified">Verified Paid</option><option value="pending">Pending Verification</option><option value="waitlist">Priority Waitlist</option></select></div>
+        <div class="mf"><label>Method</label><select id="m_method"><option value="mpesa">M-Pesa</option><option value="mixx">Mixx by Yas</option><option value="airtel">Airtel Money</option><option value="bank">Bank Transfer</option><option value="cash">Cash</option><option value="waitlist">Waitlist</option></select></div>
+        <div class="mf"><label>Amount (TSh)</label><input id="m_amt" type="number" value="50000"></div>
+        <div class="mf full"><label>Transaction ID / Receipt Ref</label><input id="m_tx"></div>
+        <div class="mf full"><label>Stage / Notes</label><textarea id="m_note" rows="2" placeholder="Optional note..."></textarea></div>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+        <button type="button" class="btn btn-outline" onclick="closeAddModal()">Cancel</button>
+        <button type="submit" class="btn btn-gold">Save Registrant</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+const API = 'https://kba-whatsapp-ai.onrender.com/api/shamba-ceo';
+let ALL_ROWS = [];
+let CUR_FILTER = 'all';
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function fmtTsh(n) { return 'TSh ' + Number(n || 0).toLocaleString('en-US'); }
+function waClean(p) {
+  let d = String(p || '').replace(/\D+/g, '');
+  if (d.startsWith('0')) d = '255' + d.slice(1);
+  if (d.length === 9) d = '255' + d;
+  return d;
+}
+
+async function loadData() {
+  const sync = document.getElementById('syncText');
+  sync.textContent = 'Refreshing live data...';
+  try {
+    const r = await fetch(`${API}/registrations?cb=${Date.now()}`);
+    const data = await r.json();
+    if (!data.ok) throw new Error(data.error || 'Failed');
+    ALL_ROWS = data.registrations || [];
+    const s = data.summary || {};
+    document.getElementById('kTotal').textContent = s.total || 0;
+    document.getElementById('kVerified').textContent = s.verified || 0;
+    document.getElementById('kPending').textContent = s.pending || 0;
+    document.getElementById('kWaitlist').textContent = s.waitlist || 0;
+    document.getElementById('kOnline').textContent = s.online_interest || 0;
+    document.getElementById('kRev').textContent = fmtTsh(s.verified_revenue_tsh || 0);
+    document.getElementById('kSeatsLeft').textContent = `${s.seats_remaining ?? 100} seats remaining`;
+    const pct = Math.min(100, Math.round(((s.verified || 0) / (s.early_bird_seats_cap || 100)) * 100));
+    document.getElementById('progFill').style.width = pct + '%';
+    document.getElementById('progLbl').textContent = `${s.verified || 0} / ${s.early_bird_seats_cap || 100} Verified Seats (${pct}%)`;
+    renderBars('topicChart', s.topic_votes || {}, false);
+    renderBars('sectorChart', s.sector_counts || {}, true);
+    renderTable();
+    sync.textContent = `Live synced · ${new Date().toLocaleTimeString()}`;
+  } catch (err) {
+    sync.textContent = 'Sync error — retry in a moment: ' + err.message;
+  }
+}
+
+function renderBars(elId, obj, isGold) {
+  const el = document.getElementById(elId);
+  const entries = Object.entries(obj).sort((a, b) => b[1] - a[1]);
+  if (!entries.length) {
+    el.innerHTML = '<div class="empty" style="padding:12px;">No data yet.</div>';
+    return;
+  }
+  const max = entries[0][1] || 1;
+  el.innerHTML = entries.map(([k, v]) => `
+    <div class="bar-row">
+      <div class="bar-lbl"><span>${esc(k)}</span><strong>${v}</strong></div>
+      <div class="bar-track"><div class="bar-fill ${isGold ? 'gold' : ''}" style="width:${Math.round((v / max) * 100)}%"></div></div>
+    </div>
+  `).join('');
+}
+
+function setFilter(f, btn) {
+  CUR_FILTER = f;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  renderTable();
+}
+
+function renderTable() {
+  const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
+  const rows = ALL_ROWS.filter(r => {
+    if (CUR_FILTER === 'online_interest' && r.attendance_mode !== 'online_interest') return false;
+    if (['pending', 'verified', 'waitlist', 'cancelled'].includes(CUR_FILTER) && r.payment_status !== CUR_FILTER) return false;
+    if (q) {
+      const h = `${r.ticket_code} ${r.full_name} ${r.phone} ${r.email} ${r.sector} ${r.transaction_id} ${r.admin_note} ${r.custom_note}`.toLowerCase();
+      if (!h.includes(q)) return false;
+    }
+    return true;
+  });
+  const tbody = document.getElementById('rowsBody');
+  if (!rows.length) {
+    tbody.innerHTML = '<tr><td colspan="7" class="empty">No matching registrations yet. Share register.html to start collecting live sign-ups!</td></tr>';
+    return;
+  }
+  tbody.innerHTML = rows.map(r => {
+    const dt = String(r.created_at || '').slice(0, 16).replace('T', ' ');
+    const badgeCls = r.payment_status === 'verified' ? 'b-verified' : r.payment_status === 'waitlist' ? 'b-waitlist' : r.payment_status === 'cancelled' ? 'b-cancelled' : 'b-pending';
+    const modeTag = r.attendance_mode === 'online_interest' ? '<span class="badge b-online" style="margin-top:4px;">Online Stream</span>' : '<span style="font-size:11.5px;color:var(--muted);">In-Person (Dar)</span>';
+    const waText = encodeURIComponent(`Habari ${r.full_name}, hongera! Malipo yako ya Shamba CEO Masterclass (Kumbukumbu: ${r.ticket_code}) yamethibitishwa rasmi.\n\nTarehe: Jumamosi, Januari 30, 2027 · Kuanzia Saa 3:00 Asubuhi\nMahali: Divine Studios, Dar es Salaam\n\nKaribu kwenye Kundi Rasmi la WhatsApp la Washiriki (linalodhibitiwa na waandaaji pekee) kwa maelekezo ya kufika na maandalizi ya darasa. Timu ya Kilimo Biashara Africa × Jenga Wealth.`);
+    return `<tr>
+      <td><strong style="font-family:var(--mono);font-size:12px;">${esc(r.ticket_code)}</strong><br><small style="color:var(--muted);">${esc(dt)}</small></td>
+      <td><strong>${esc(r.full_name)}</strong><br><a href="https://wa.me/${waClean(r.phone)}" target="_blank" style="color:var(--green);font-weight:600;text-decoration:none;">${esc(r.phone)}</a>${r.email ? `<br><small style="color:var(--muted);">${esc(r.email)}</small>` : ''}</td>
+      <td>${esc(r.sector)}<br>${modeTag}</td>
+      <td style="max-width:220px;"><small>${esc((r.topics || []).join(', ') || '—')}</small>${r.custom_note ? `<br><em style="font-size:11.5px;color:var(--forest);">"${esc(r.custom_note)}"</em>` : ''}</td>
+      <td><strong>${fmtTsh(r.amount_tsh)}</strong><br><small>${esc(r.payment_method.toUpperCase())}${r.transaction_id ? ` · ${esc(r.transaction_id)}` : ''}</small></td>
+      <td>
+        <span class="badge ${badgeCls}">${esc(r.payment_status)}</span><br>
+        <small style="display:inline-block;margin-top:4px;font-weight:700;color:${r.wa_group_added ? 'var(--green)' : 'var(--muted)'};">${r.wa_group_added ? '✓ In Paid WA Group' : '○ Not in WA Group'}</small>
+        ${r.admin_note ? `<div style="font-size:11px;color:var(--muted);margin-top:3px;">Note: ${esc(r.admin_note)}</div>` : ''}
+      </td>
+      <td>
+        <div class="row-actions">
+          ${r.payment_status !== 'verified' ? `<button class="btn btn-green btn-sm" onclick="updateRow(${r.id}, {payment_status:'verified'})">✓ Verify Paid</button>` : ''}
+          <button class="btn btn-outline btn-sm" onclick="updateRow(${r.id}, {wa_group_added:${!r.wa_group_added}})">${r.wa_group_added ? 'Unmark WA Group' : '+ Mark WA Group'}</button>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/${waClean(r.phone)}?text=${waText}" target="_blank" rel="noopener">WhatsApp Welcome</a>
+          <button class="btn btn-outline btn-sm" onclick="editNote(${r.id}, '${esc(r.admin_note).replace(/'/g, "\\'")}')">Edit Note</button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+}
+
+async function updateRow(id, patch) {
+  const r = await fetch(`${API}/registrations/${id}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(patch),
+  });
+  const data = await r.json();
+  if (data.ok) loadData();
+  else alert('Update failed: ' + (data.error || 'unknown'));
+}
+
+function editNote(id, old) {
+  const next = prompt('Admin note for this attendee:', old || '');
+  if (next === null) return;
+  updateRow(id, { admin_note: next });
+}
+
+function openAddModal() { document.getElementById('addModal').classList.add('open'); }
+function closeAddModal() { document.getElementById('addModal').classList.remove('open'); }
+document.getElementById('manualForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const payload = {
+    full_name: m_name.value.trim(),
+    phone: m_phone.value.trim(),
+    email: m_email.value.trim(),
+    sector: m_sector.value.trim(),
+    stage: 'Manual dashboard entry',
+    attendance_mode: m_mode.value,
+    payment_status: m_status.value,
+    payment_method: m_method.value,
+    amount_tsh: Number(m_amt.value) || 50000,
+    transaction_id: m_tx.value.trim(),
+    admin_note: m_note.value.trim(),
+    source: 'dashboard_manual'
+  };
+  const r = await fetch(`${API}/register`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+  const data = await r.json();
+  if (data.ok) {
+    closeAddModal();
+    ev.target.reset();
+    loadData();
+  } else {
+    alert('Save failed: ' + (data.error || 'unknown'));
+  }
+});
+
+function exportCsv() {
+  const cols = ['ticket_code','created_at','full_name','phone','email','sector','attendance_mode','stage','topics','custom_note','payment_method','transaction_id','amount_tsh','payment_status','wa_group_added','admin_note'];
+  const lines = [cols.join(',')];
+  for (const r of ALL_ROWS) {
+    lines.push(cols.map(c => {
+      const v = c === 'topics' ? (r.topics || []).join('; ') : (r[c] ?? '');
+      return `"${String(v).replace(/"/g, '""')}"`;
+    }).join(','));
+  }
+  const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `shamba_ceo_registrations_${new Date().toISOString().slice(0,10)}.csv`;
+  a.click();
+}
+
+loadData();
+</script>
+</body>
+</html>

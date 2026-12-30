@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Deliverable 10 — Co-Founders' Physical Alignment Meeting Minutes (29 Dec 2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest-dk:#04120E; --forest:#0A221B; --forest-md:#13392E;
+    --gold:#CCA045; --gold-lt:#F0D28A; --gold-bg:#FBF5E6;
+    --ivory:#FAF8F3; --ink:#131D19; --muted:#50625B; --line:#E2DACB;
+    --green:#167649; --green-bg:#E9F7EF;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    --mono:'JetBrains Mono', Consolas, monospace;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--sans); background:var(--ivory); color:var(--ink); line-height:1.62; }
+  .wrap { width:min(980px, 92%); margin:0 auto; }
+  .hero {
+    background:linear-gradient(135deg, var(--forest-dk), var(--forest) 65%, var(--forest-md));
+    color:#fff; padding:42px 0 34px; border-bottom:5px solid var(--gold);
+  }
+  .eyebrow { font-family:var(--mono); font-size:10.5px; color:var(--gold-lt); letter-spacing:0.1em; text-transform:uppercase; }
+  .hero h1 { font-family:var(--serif); font-size:clamp(2rem, 4.4vw, 3rem); margin:6px 0 8px; line-height:1.08; }
+  .hero p { margin:0; color:rgba(255,255,255,0.84); font-size:14.6px; max-width:780px; }
+  .nav-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .btn {
+    display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:999px;
+    font-size:12.6px; font-weight:700; text-decoration:none; border:1.5px solid transparent; cursor:pointer;
+  }
+  .btn-gold { background:linear-gradient(135deg, var(--gold-lt), var(--gold)); color:var(--forest-dk); }
+  .btn-glass { background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.3); }
+
+  main { padding:30px 0 68px; }
+  .meta-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-bottom:24px; }
+  .meta-card { background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:14px 16px; }
+  .meta-card span { font-family:var(--mono); font-size:9.8px; text-transform:uppercase; color:#966A15; font-weight:700; display:block; }
+  .meta-card strong { font-size:13.8px; color:var(--forest); display:block; margin-top:3px; }
+
+  .sec { background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px 26px; margin-bottom:18px; box-shadow:0 8px 22px rgba(4,18,14,0.04); }
+  .sec-num { font-family:var(--mono); font-size:10.5px; font-weight:700; color:var(--gold); background:var(--forest); padding:2px 9px; border-radius:5px; display:inline-block; margin-bottom:8px; }
+  .sec h2 { font-family:var(--serif); font-size:25px; color:var(--forest); margin:0 0 8px; line-height:1.15; }
+  .sec p, .sec li { font-size:14px; color:#23312C; }
+  .sec ul { margin:6px 0 0; padding-left:20px; display:grid; gap:5px; }
+  .callout { background:var(--green-bg); border-left:4px solid var(--green); border-radius:0 10px 10px 0; padding:12px 15px; margin-top:10px; font-size:13.5px; color:#0E3C26; }
+  .warn { background:var(--gold-bg); border-left:4px solid var(--gold); border-radius:0 10px 10px 0; padding:12px 15px; margin-top:10px; font-size:13.5px; color:#5A4110; }
+
+  table { width:100%; border-collapse:collapse; margin-top:12px; font-size:13px; }
+  th { text-align:left; background:var(--forest); color:var(--gold-lt); padding:10px 12px; font-family:var(--mono); font-size:10.5px; text-transform:uppercase; }
+  td { padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#FCFBF7; }
+  .tag-done { display:inline-block; background:var(--green-bg); color:var(--green); font-family:var(--mono); font-size:10px; font-weight:700; padding:2px 8px; border-radius:999px; }
+  .tag-next { display:inline-block; background:var(--gold-bg); color:#7C5100; font-family:var(--mono); font-size:10px; font-weight:700; padding:2px 8px; border-radius:999px; }
+
+  footer { background:var(--forest-dk); color:rgba(255,255,255,0.72); padding:26px; text-align:center; font-size:12.5px; border-top:3px solid var(--gold); }
+  @media print {
+    .nav-row, .btn { display:none !important; }
+    body { background:#fff; }
+    .sec { break-inside:avoid; box-shadow:none; }
+  }
+  @media (max-width:760px) { .meta-grid { grid-template-columns:1fr 1fr; } }
+  @media (max-width:500px) { .meta-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">DELIVERABLE 10 &middot; OFFICIAL GOVERNANCE RECORD &middot; FULL 73:48 SESSION</div>
+    <h1>Co-Founders&rsquo; Physical Alignment Meeting Minutes</h1>
+    <p>Comprehensive record of strategic, creative, brand-safety, technical, and launch-readiness resolutions reached between <strong>Daudi Clemence Mwakalinga</strong> (Kilimo Biashara Africa) and <strong>Mr. Lukamaja Masunga</strong> (Jenga Wealth) ahead of the <strong>January 2, 2027 Ad Launch</strong> and <strong>January 30, 2027 Shamba CEO Masterclass</strong>.</p>
+    <div class="nav-row">
+      <a class="btn btn-gold" href="../files/10_CoFounders_Minutes_29Dec2026.pdf" download>&#11015; Download Printable PDF</a>
+      <a class="btn btn-glass" href="./11_launch_ad_budget_options.html">Open Doc 11: Ad Budget &amp; SOP &rarr;</a>
+      <a class="btn btn-glass" href="../dashboard.html">Open Live Dashboard</a>
+      <a class="btn btn-glass" href="../index.html">&larr; Review Portal</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="meta-grid">
+    <div class="meta-card"><span>Date &amp; Format</span><strong>29 December 2026 · In-Person (73 min 48 sec)</strong></div>
+    <div class="meta-card"><span>Attendees</span><strong>Daudi Mwakalinga &amp; Lukamaja Masunga</strong></div>
+    <div class="meta-card"><span>Event Target</span><strong>Sat, 30 Jan 2027 · From 9:00 AM · Divine Studios</strong></div>
+    <div class="meta-card"><span>Ad Launch Window</span><strong>2 January 2027 (3 Full Weeks Out)</strong></div>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">PURPOSE &amp; OPENING ALIGNMENT (00:00&ndash;01:10)</span>
+    <h2>Meeting Focus: Customer-Facing Readiness First</h2>
+    <p>Both co-founders agreed to prioritize everything that goes outward to prospective clients (the documentary video ads and the executive landing page) so that all launch assets are 100% locked and ready to go live immediately, while internal administrative items continue maturing alongside active registration.</p>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 01 (01:11&ndash;05:35)</span>
+    <h2>Strategic Organic &amp; Partner Distribution (Amon / Naimon Kibondo Farm)</h2>
+    <ul>
+      <li><strong>High-Trust Agribusiness Partner:</strong> Lukamaja briefed on his meeting with <strong>Amon (Naimon / Kibondo Farm)</strong>, who has built roughly <strong>120,000+ organic followers</strong> in commercial farming and recently secured supply to Shoprite supermarkets (including value-added products).</li>
+      <li><strong>Full Alignment &amp; Permission Granted:</strong> Amon enthusiastically endorsed the Shamba CEO Masterclass concept (having considered a similar model specifically for avocado investors) and agreed to share the Masterclass announcement on his social page once final creatives are ready — bringing immediate audience trust and zero ad-spend exposure.</li>
+      <li><strong>Personal Channels:</strong> Both co-founders will also distribute creatives organically via personal and business pages to spark warm peer-to-peer referrals.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 02 (05:36&ndash;13:29 &amp; 14:49&ndash;24:45)</span>
+    <h2>Self-Funding Staged Meta Ads &amp; KBA Organic Video Leverage</h2>
+    <ul>
+      <li><strong>Test Small Before Scaling:</strong> Rather than committing TSh 900,000+ upfront from personal pockets, both agreed to start with a lean <strong>7-day paid Meta validation test</strong> (e.g. TSh 100,000&ndash;200,000) targeted to Dar es Salaam working professionals, evaluate conversion metrics on the dashboard, and <strong>reinvest early ticket revenue</strong> to fund Weeks 2&ndash;3 scaling.</li>
+      <li><strong>Leveraging KBA&rsquo;s Existing Organic Reach:</strong> Daudi shared live KBA traction (<strong>~300,000 TikTok views, ~100,000 Instagram views, and YouTube monetization eligibility</strong> across 15&ndash;20 educational videos/week). Action agreed: prepare a mock-up showing KBA&rsquo;s 2-host videos closing with a short Shamba CEO Masterclass CTA, clearly distinguishing paid discovery ads (cold audiences) from organic warm audiences.</li>
+    </ul>
+    <div class="callout"><strong>Expanded Deliverable:</strong> Full Week-1, 3-Week Self-Funding, and Full Acceleration budget tables plus Meta 24/7 vs. peak-hour scheduling advice are detailed in <strong>Deliverable 11</strong>.</div>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 03 (13:30&ndash;14:48)</span>
+    <h2>Online Live-Streaming Interest Track (Upcountry &amp; Diaspora)</h2>
+    <ul>
+      <li>Both endorsed adding an <strong>optional private Live-Stream access track</strong> for interested professionals outside Dar es Salaam and in the diaspora (tentative ~TSh 30,000 concept), zero heavy production cost.</li>
+      <li><strong>Implemented in V5.0:</strong> <code>register.html</code> now captures <code>Attendance Mode</code> (<em>In-Person Divine Studios</em> vs. <em>Online Live Stream Interest</em>) directly into the live database and dashboard!</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 04 (25:00&ndash;26:05)</span>
+    <h2>Ad Rotation Strategy (Anti-Fatigue Rollout)</h2>
+    <ul>
+      <li><strong>Primary Hero Creative:</strong> <strong>Film 01 (<em>&ldquo;Ofisini Boss, Shambani Stress&rdquo;</em>)</strong> launches first as the primary flagship ad.</li>
+      <li><strong>Supplementary Creatives:</strong> <strong>Films 02 &amp; 03</strong> enter rotation after several days so repeat viewers receive fresh emotional hooks without ad fatigue. All three share unified V5.0 wardrobe and closing branding.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 05 (26:54&ndash;29:14 &amp; PORTAL #50)</span>
+    <h2>PR &amp; Brand Safety Wardrobe Update (Zero Emerald/Green Blazer)</h2>
+    <ul>
+      <li>Mr. Lukamaja flagged an important visual association risk: the dark emerald/forest green blazer with light top closely resembled a bank foundation executive who recently went viral online in a negative PR incident.</li>
+      <li><strong>Mandatory Lock Applied in V5.0 (Portal Entry #50):</strong> Preserve the exact approved Tanzanian executive woman (face, short natural curls, earrings, seated-at-desk turning pose in Film 01 Shot 2, sunlit glass-boardroom close-ups in Close A/B/C), changing <strong>ONLY</strong> her outfit colors to:
+        <ul>
+          <li><strong>Blouse:</strong> Soft feminine pastel <strong>light-blue</strong> corporate button-up blouse (<em>light blue nzuri ya kike</em>).</li>
+          <li><strong>Blazer:</strong> Classic tailored <strong>deep navy-blue</strong> blazer (zero green/emerald anywhere).</li>
+        </ul>
+      </li>
+    </ul>
+    <div class="warn"><strong>Portal Note #49:</strong> Verified by ear as an accidental 14s test audio clip captured while testing the portal recorder during the meeting; marked applied/closed cleanly.</div>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 06 (35:30&ndash;48:54)</span>
+    <h2>Narrative Bridge, Institutional Authority &amp; Third-Party Spokesperson Lock</h2>
+    <ul>
+      <li><strong>Organizer Introduction &amp; Definition:</strong> Close A must clearly introduce <strong>Kilimo Biashara Africa na Jenga Wealth</strong> and define <strong>Shamba CEO Masterclass</strong> before listing the target audience.</li>
+      <li><strong>Third-Party Spokesperson Framing:</strong> On-camera actors must speak strictly as third-party commercial presenters (<strong><em>&ldquo;wamekuandalia&rdquo;</em></strong>, never <em>&ldquo;tunakuandalia&rdquo;</em>) so attendees understand institutional trust comes from the two organizations, not the actor portraying the trainer.</li>
+      <li><strong>V5.0 Close A Script Locked:</strong> <em>&ldquo;Kilimo Biashara Africa na Jenga Wealth wamekuandalia Shamba CEO Masterclass &mdash; darasa maalum kwa watumishi, mameneja, madaktari na wataalamu wengine wanaojenga kipato cha uhakika shambani.&rdquo;</em></li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 07 (41:15&ndash;44:34)</span>
+    <h2>Brand Name &amp; Modular Growth Architecture</h2>
+    <ul>
+      <li>Both reaffirmed the name <strong>Shamba CEO Masterclass</strong> and <strong>Module 1: Foundation</strong>.</li>
+      <li><strong>Strategic Flexibility for Modules 2 &amp; 3:</strong> Keep Module 1 sharp, concrete, and dated (30 Jan 2027), while phrasing Modules 2 &amp; 3 flexibly as upcoming stages shaped by Module 1 participants&rsquo; real needs and business priorities — preserving future repeat-revenue headroom without rigid upfront promises.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 08 (45:00&ndash;69:05)</span>
+    <h2>Landing Page Humanization &amp; Dignified Peer-to-Peer Tone</h2>
+    <ul>
+      <li><strong>Keep Screen-1 Hero Structure:</strong> Both strongly approved the Hero headline (<em>&ldquo;Ofisini Unasimamia Mamilioni. Kwa Nini Shamba Lako Likupe Stress?&rdquo;</em>) and immediate above-the-fold price/venue/CTA visibility for decisive buyers while analytical readers scroll below.</li>
+      <li><strong>&ldquo;Mfumo&rdquo; Clarity Confirmed:</strong> Retain clear phrasing explaining <em>mifumo imara ya usimamizi</em> (management systems, not IT software).</li>
+      <li><strong>V5.0 Full-Page Copy Elevation Completed:</strong>
+        <ul>
+          <li>Replaced <em>&ldquo;Hukushindwa Kwa Sababu Huna Akili...&rdquo;</em> &rarr; <strong><em>&ldquo;Changamoto Si Uwezo Wako, Bali Ni Kukosa Mfumo Imara wa Usimamizi.&rdquo;</em></strong></li>
+          <li>Eliminated repetitive AI-patterned <em>&ldquo;Hatuko hapa X. Tuko hapa Y.&rdquo;</em> structures across both relief boxes.</li>
+          <li>Replaced <em>&ldquo;bila porojo&rdquo;</em> and <em>&ldquo;mihemko&rdquo;</em> &rarr; respectful peer framing (<strong><em>&ldquo;Majibu ya Wazi kwa Maswali Muhimu ya Mwekezaji&rdquo;</em></strong>).</li>
+          <li>Significantly reduced em-dash (<code>&mdash;</code>) clutter throughout for warm, natural human Swahili.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 09 (71:08&ndash;72:25)</span>
+    <h2>Live Registration Backend, Co-Founders&rsquo; Dashboard &amp; Paid WhatsApp Group</h2>
+    <ul>
+      <li><strong>Live SQLite Database + API Deployed:</strong> <code>register.html</code> now submits directly to <code>POST https://kba-whatsapp-ai.onrender.com/api/shamba-ceo/register</code> with full persistence, graceful WhatsApp fallback, and live sector/topic analytics.</li>
+      <li><strong>Co-Founders&rsquo; Live Dashboard (<code>dashboard.html</code>):</strong> Tracks total sign-ups, verified paid seats (out of 100), pending verifications, waitlist, online/diaspora interest, revenue, topic votes, 1-click payment verification, CSV export, and WhatsApp group onboarding status.</li>
+      <li><strong>Admin-Only Paid Participants WhatsApp Group:</strong> Once payment is verified, each attendee is added to an announcement-only WhatsApp group (admins post only — zero spam) for unified venue directions, reminders, and post-class follow-ups.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 10 (54:52&ndash;55:50)</span>
+    <h2>Interactive Pre-/Post-Class Farm Economics Tool (Roadmap)</h2>
+    <p>Both endorsed expanding the existing <code>participant-workbook.html</code> into a practical online crop-by-location Cost-Benefit Calculator as an added value-multiplier for Module 1 attendees and follow-on advisory conversion.</p>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">ACTION PLAN &amp; RESPONSIBILITY MATRIX (JAN 2 &rarr; JAN 30, 2027)</span>
+    <h2>Immediate Execution Tracker</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Action Item</th>
+          <th>Owner</th>
+          <th>Target Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Re-shoot Film 01 Shot 2 &amp; Close A/B/C in light-blue blouse + deep navy blazer + updated Close A organizer intro (<em>&ldquo;wamekuandalia&rdquo;</em>)</td><td>Production / Daudi</td><td>30 Dec 2026</td><td><span class="tag-done">DONE V5.0</span></td></tr>
+        <tr><td>2</td><td>Humanize <code>register.html</code> copy (zero condescending phrases, minimal em-dashes, flexible Mod 2&ndash;3, online-stream selector)</td><td>Production / Daudi</td><td>30 Dec 2026</td><td><span class="tag-done">DONE V5.0</span></td></tr>
+        <tr><td>3</td><td>Deploy live SQLite Registration API (<code>kba-whatsapp-ai</code>) &amp; Co-Founders&rsquo; Dashboard (<code>dashboard.html</code>)</td><td>Production / Daudi</td><td>30 Dec 2026</td><td><span class="tag-done">DONE V5.0</span></td></tr>
+        <tr><td>4</td><td>Prepare Doc 10 (Minutes PDF) &amp; Doc 11 (Week-1/3-Week Ad Budget Options, 24/7 Scheduling Guide &amp; Paid WA Group SOP)</td><td>Production / Daudi</td><td>30 Dec 2026</td><td><span class="tag-done">DONE V5.0</span></td></tr>
+        <tr><td>5</td><td>Co-founders final sign-off on V5.0 Film 01 + Week-1 test ad budget (Option A TSh 150K or Option B TSh 500K)</td><td>Daudi &amp; Lukamaja</td><td>31 Dec 2026</td><td><span class="tag-next">PENDING</span></td></tr>
+        <tr><td>6</td><td>Create Admin-Only &ldquo;Shamba CEO Masterclass &mdash; Mod 1&rdquo; WhatsApp Group &amp; assign both co-founders as admins</td><td>Daudi &amp; Lukamaja</td><td>1 Jan 2027</td><td><span class="tag-next">PENDING</span></td></tr>
+        <tr><td>7</td><td>Share final creative kit with <strong>Amon (Naimon / Kibondo Farm)</strong> + KBA 2-host video CTA mock-up</td><td>Lukamaja &amp; Daudi</td><td>2 Jan 2027</td><td><span class="tag-next">PENDING</span></td></tr>
+        <tr><td>8</td><td><strong>Launch Film 01 Paid Meta Ad</strong> (Early Bird TSh 50,000 live) &rarr; monitor dashboard daily; add Films 02 &amp; 03 in Week 2</td><td>Daudi &amp; Lukamaja</td><td>2 Jan 2027</td><td><span class="tag-next">LAUNCH</span></td></tr>
+        <tr><td>9</td><td>Reinvest initial Early Bird revenue into Week 2&ndash;3 scaling; confirm final Divine Studios attendee headcount</td><td>Daudi &amp; Lukamaja</td><td>16&ndash;29 Jan 2027</td><td><span class="tag-next">SCHEDULED</span></td></tr>
+        <tr><td>10</td><td><strong>Deliver Shamba CEO Masterclass (Module 1: Foundation)</strong> at Divine Studios, Dar es Salaam</td><td>Both Co-Founders</td><td>30 Jan 2027 · 9:00 AM</td><td><span class="tag-next">EVENT DAY</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <strong>SHAMBA CEO MASTERCLASS</strong> &middot; Kilimo Biashara Africa &times; Jenga Wealth &middot; Official Co-Founders&rsquo; Alignment Record (29 Dec 2026)
+</footer>
+<script src="../review-widget.js?v=30dec_v50" data-page="doc10_minutes" data-page-label="Doc 10: Co-Founders Minutes (29 Dec 2026)" data-require-reviewer="1"></script>
+</body>
+</html>
