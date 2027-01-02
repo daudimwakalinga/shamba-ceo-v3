@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Deliverable 13 — Co-Founders' Phone Alignment Meeting Minutes (2 Jan 2027)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest-dk:#04120E; --forest:#0A221B; --forest-md:#13392E;
+    --gold:#CCA045; --gold-lt:#F0D28A; --gold-bg:#FBF5E6;
+    --ivory:#FAF8F3; --ink:#131D19; --muted:#50625B; --line:#E2DACB;
+    --green:#167649; --green-bg:#E9F7EF;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    --mono:'JetBrains Mono', Consolas, monospace;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--sans); background:var(--ivory); color:var(--ink); line-height:1.6; }
+  .wrap { width:min(980px, 92%); margin:0 auto; }
+  .hero {
+    background:linear-gradient(135deg, var(--forest-dk), var(--forest) 65%, var(--forest-md));
+    color:#fff; padding:38px 0 32px; border-bottom:5px solid var(--gold);
+  }
+  .eyebrow { font-family:var(--mono); font-size:10.5px; color:var(--gold-lt); letter-spacing:0.1em; text-transform:uppercase; }
+  .hero h1 { font-family:var(--serif); font-size:clamp(2rem, 4.4vw, 2.95rem); margin:6px 0 8px; line-height:1.08; }
+  .hero p { margin:0; color:rgba(255,255,255,0.86); font-size:14.4px; max-width:780px; }
+  .nav-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .btn {
+    display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:999px;
+    font-size:12.5px; font-weight:700; text-decoration:none; border:1.5px solid transparent; cursor:pointer;
+  }
+  .btn-gold { background:linear-gradient(135deg, var(--gold-lt), var(--gold)); color:var(--forest-dk); }
+  .btn-glass { background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.3); }
+
+  main { padding:28px 0 60px; }
+  .meta-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-bottom:22px; }
+  .meta-card { background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:13px 15px; }
+  .meta-card span { font-family:var(--mono); font-size:9.6px; text-transform:uppercase; color:#966A15; font-weight:700; display:block; }
+  .meta-card strong { font-size:13.4px; color:var(--forest); display:block; margin-top:3px; }
+
+  .sec { background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 24px; margin-bottom:16px; box-shadow:0 8px 22px rgba(4,18,14,0.04); }
+  .sec-num { font-family:var(--mono); font-size:10.2px; font-weight:700; color:var(--gold); background:var(--forest); padding:2px 9px; border-radius:5px; display:inline-block; margin-bottom:8px; }
+  .sec h2 { font-family:var(--serif); font-size:25px; color:var(--forest); margin:0 0 8px; line-height:1.15; }
+  .sec p, .sec li { font-size:13.8px; color:#23312C; }
+  .sec ul { margin:6px 0 0; padding-left:20px; display:grid; gap:5px; }
+  .callout { background:var(--green-bg); border-left:4px solid var(--green); border-radius:0 10px 10px 0; padding:12px 15px; margin-top:10px; font-size:13.4px; color:#0E3C26; }
+  .warn { background:var(--gold-bg); border-left:4px solid var(--gold); border-radius:0 10px 10px 0; padding:12px 15px; margin-top:10px; font-size:13.4px; color:#5A4110; }
+
+  table { width:100%; border-collapse:collapse; margin-top:12px; font-size:12.8px; }
+  th { text-align:left; background:var(--forest); color:var(--gold-lt); padding:9px 11px; font-family:var(--mono); font-size:10.2px; text-transform:uppercase; }
+  td { padding:9px 11px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#FCFBF7; }
+  .tag-done { display:inline-block; background:var(--green-bg); color:var(--green); font-family:var(--mono); font-size:9.8px; font-weight:700; padding:2px 8px; border-radius:999px; }
+  .tag-next { display:inline-block; background:var(--gold-bg); color:#7C5100; font-family:var(--mono); font-size:9.8px; font-weight:700; padding:2px 8px; border-radius:999px; }
+
+  footer { background:var(--forest-dk); color:rgba(255,255,255,0.72); padding:24px; text-align:center; font-size:12.2px; border-top:3px solid var(--gold); }
+  @media print {
+    .nav-row, .btn { display:none !important; }
+    body { background:#fff; }
+    .sec { break-inside:avoid; box-shadow:none; }
+  }
+  @media (max-width:760px) { .meta-grid { grid-template-columns:repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">MEETING #3 &middot; DELIVERABLE 13 &middot; OFFICIAL CO-FOUNDERS&rsquo; RECORD</div>
+    <h1>Co-Founders&rsquo; Pre-Launch Alignment Call Minutes (2 Jan 2027)</h1>
+    <p>Complete verified record of the 18-minute phone alignment meeting between <strong>Daudi C. Mwakalinga</strong> and <strong>Mr. Lukamaja Masunga</strong> &mdash; locking the Landing Page &amp; Film 01, defining the Neutral Multi-Sector Brand Name Criteria, and commissioning the 40-Name Brand Lab + 1-Week Ad Push Cost Sheet for same-day launch clearance.</p>
+    <div class="nav-row">
+      <a class="btn btn-gold" href="../files/13_CoFounders_Minutes_02Jan2027.pdf" download>&#11015; Download Printable PDF</a>
+      <a class="btn btn-glass" href="./14_40_neutral_brand_names.html">Doc 14: 40 Neutral Brand Names &amp; Week-1 Ad Cost &rarr;</a>
+      <a class="btn btn-glass" href="../index.html#minutes-hub">&larr; Minutes &amp; Endorsement Hub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="meta-grid">
+    <div class="meta-card"><span>Date &amp; Time</span><strong>Saturday, 2 Jan 2027 &middot; ~12:53 EAT</strong></div>
+    <div class="meta-card"><span>Format &amp; Duration</span><strong>Co-Founders&rsquo; Call &middot; 18m 07s</strong></div>
+    <div class="meta-card"><span>Attendees</span><strong>Daudi Mwakalinga &amp; Lukamaja Masunga</strong></div>
+    <div class="meta-card"><span>Target Event</span><strong>Sat, 30 Jan 2027 &middot; Divine Studios, Dar</strong></div>
+  </div>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 01 &middot; LAUNCH URGENCY &amp; SAME-DAY LOCK</span>
+    <h2>Move Out of Drafting Mode &mdash; Finalize Brand Name &amp; Week-1 Ad Budget Today</h2>
+    <ul>
+      <li>Both co-founders noted that today is <strong>2 January 2027</strong> &mdash; our target launch date for the <strong>30 January 2027</strong> Masterclass. Marketing must leave internal drafting and go live immediately.</li>
+      <li><strong>Same-Day Target:</strong> Finalize the winning brand name <strong>by this evening (2 Jan 2027)</strong> alongside the <strong>1-Week Ad Push Cost Implication</strong>, instruct final Film 01 &amp; Landing Page name insertion, do one final joint check, and publish the paid launch campaign without further delay.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 02 &middot; LANDING PAGE &amp; FILM 01 FORMALLY SIGNED OFF</span>
+    <h2>V5.3 Landing Page Approved; Film 01 Confirmed as Primary Launch Ad</h2>
+    <ul>
+      <li><strong>Landing Page (`register.html` V5.3):</strong> Mr. Lukamaja confirmed complete satisfaction after reviewing all V5.3 refinements (<em>&ldquo;Mimi nimemaliza kabisa kwenye landing page&rdquo;</em>), praising the humanized peer tone, clean `TSh 100K &rarr; 50K` pricing, and authentic executive voice.</li>
+      <li><strong>Launch Commercial:</strong> Confirmed launching first with <strong>Film 01</strong> (primary hero ad). Films 02 &amp; 03 will be deployed later if/when rotation is needed.</li>
+      <li><strong>Single Remaining Blocker:</strong> Only the <strong>new brand name</strong> (plus pending Film 01 visual refinements <code>#64&ndash;#65</code>: starting focused at desk before turning to camera + crisp modern feminine white blouse) remains before final render &amp; public launch.</li>
+      <li><strong>Unified Communication Channel:</strong> Both co-founders agreed to route brand-name iterations in a unified, aligned flow so execution stays fast and conflict-free.</li>
+    </ul>
+    <div class="callout"><strong>Status:</strong> Zero further Landing Page copy changes pending from Mr. Lukamaja. Ready to swap the winning brand name and publish immediately upon sign-off.</div>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 03 &middot; LAUNCH NICHE vs. BRAND NAME ARCHITECTURE</span>
+    <h2>Stay Laser-Focused on Commercial-Farming Professionals Now; Keep Brand Name 100% Neutral</h2>
+    <ul>
+      <li><strong>Commercial Launch Niche (LOCKED):</strong> Do <strong>NOT</strong> dilute focus or split across unrelated niches right now. Execute 100% behind <strong>Shamba CEO Masterclass</strong> (serving busy working professionals entering structured commercial farming &mdash; our highest-paying, validated niche). Re-evaluate diversification only after <strong>2&ndash;4 cohorts / 1&ndash;3 months</strong> of real market feedback.</li>
+      <li><strong>Brand Name Rule (LOCKED &mdash; 4 Non-Negotiables):</strong>
+        <ol style="margin:6px 0 0; padding-left:18px; display:grid; gap:4px;">
+          <li><strong>100% Neutral &amp; Multi-Sector:</strong> Zero farming/agribusiness lock words (NO <em>Shamba</em>, <em>Farm</em>, <em>Agro</em>, <em>Harvest</em>, <em>Crop</em>, <em>Field</em>) so future expansion into stocks, bonds, real estate, career coaching, or executive development NEVER requires renaming.</li>
+          <li><strong>Drop &ldquo;Jenga&rdquo; Permanently:</strong> Confirmed <code>jengawealth.com</code> is live (and <em>Jenga Capital</em> also exists). Both co-founders celebrated catching this <em>before</em> paid ads launched, avoiding public confusion and BRELA rejection (just as overused words like <em>Farmland</em> face BRELA refusal).</li>
+          <li><strong>Drop &ldquo;Wealth&rdquo; Too:</strong> Both agreed that <em>&ldquo;Something + Wealth&rdquo;</em> is heavily saturated across Tanzania and globally &mdash; creating a truly distinctive, fresh name ensures clients hear it <strong>only from us</strong>.</li>
+          <li><strong>Domain &amp; Web Pre-Screened First:</strong> Every candidate must be verified open on <code>.com</code> and <code>.co.tz</code> with zero active competitor conflict before selection.</li>
+        </ol>
+      </li>
+      <li><strong>Commissioned Deliverable:</strong> Generate <strong>35&ndash;40 completely fresh, neutral, domain-verified names</strong> immediately so seeing wide options sparks the exact final winning name today (delivered in <strong><a href="./14_40_neutral_brand_names.html">Doc 14</a></strong>).</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">RESOLUTION 04 &middot; 1-WEEK LAUNCH AD PUSH COST IMPLICATION (COMPLETED TODAY)</span>
+    <h2>Concrete 7-Day Push Budget Options for Film 01 (Dar es Salaam Professionals, Ages 28&ndash;58)</h2>
+    <p>As requested by Mr. Lukamaja and committed by Daudi for completion today, here is the exact <strong>1-Week Paid Push Cost Matrix</strong> (Instagram Reels/Feed + Facebook Feed/Reels, 24/7 Meta optimization, layered over organic KBA + Amon + personal LinkedIn/WhatsApp reach):</p>
+    <table>
+      <thead>
+        <tr>
+          <th>1-Week Tier</th>
+          <th>Total 7-Day Spend</th>
+          <th>Daily Budget</th>
+          <th>Est. Dar Reach (28&ndash;58)</th>
+          <th>Est. Landing Page Clicks</th>
+          <th>Break-Even Seats (at TSh 50K)</th>
+          <th>Target Week-1 Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tier 1 &middot; Lean Test</strong></td>
+          <td><strong>TSh 150,000</strong><br><small>(TSh 75K each if split 50/50)</small></td>
+          <td>~TSh 21,500/day</td>
+          <td>25,000&ndash;45,000</td>
+          <td>450&ndash;900 visits</td>
+          <td><strong>3 paid seats</strong></td>
+          <td>8&ndash;15 paid seats (TSh 400K&ndash;750K gross &rarr; self-funds Week 2!)</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 2 &middot; Recommended Balanced Push</strong></td>
+          <td><strong>TSh 250,000</strong><br><small>(TSh 125K each if split 50/50)</small></td>
+          <td>~TSh 35,700/day</td>
+          <td>45,000&ndash;75,000</td>
+          <td>800&ndash;1,500 visits</td>
+          <td><strong>5 paid seats</strong></td>
+          <td>15&ndash;28 paid seats (TSh 750K&ndash;1.4M gross &rarr; rapid Early Bird momentum!)</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 3 &middot; High-Velocity Push</strong></td>
+          <td><strong>TSh 400,000</strong><br><small>(TSh 200K each if split 50/50)</small></td>
+          <td>~TSh 57,100/day</td>
+          <td>75,000&ndash;125,000</td>
+          <td>1,400&ndash;2,400 visits</td>
+          <td><strong>8 paid seats</strong></td>
+          <td>25&ndash;45 paid seats (TSh 1.25M&ndash;2.25M gross &rarr; nears 50% capacity in Week 1!)</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn"><strong>Co-Founders&rsquo; Decision Needed Tonight:</strong> Confirm <strong>Tier 1 (TSh 150K)</strong>, <strong>Tier 2 (TSh 250K &mdash; Recommended)</strong>, or <strong>Tier 3 (TSh 400K)</strong> so Meta Ad Manager can be funded and scheduled the moment our winning brand name is inserted into Film 01! <em>(Plus ~TSh 65,000–70,000 one-time for registering the winning <code>.com</code> + <code>.co.tz</code> domains.)</em></div>
+  </section>
+
+  <section class="sec">
+    <span class="sec-num">ACTION TRACKER &middot; 2 JANUARY 2027 EXECUTION SEQUENCE</span>
+    <h2>Immediate Next Steps to Go Live</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Action Item</th><th>Owner</th><th>Deadline</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Publish Official Meeting #3 Minutes (HTML + PDF) &amp; add to Consolidated Minutes Hub</td>
+          <td>Daudi / Studio</td>
+          <td>2 Jan 2027 (Done)</td>
+          <td><span class="tag-done">COMPLETED</span></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Deliver 40 Neutral, Non-<em>Jenga</em>, Non-<em>Wealth</em>, Domain-Verified Brand Names + Week-1 Ad Cost Sheet (<strong>Doc 14</strong>)</td>
+          <td>Daudi / Studio</td>
+          <td>2 Jan 2027 (Done)</td>
+          <td><span class="tag-done">COMPLETED</span></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Review Doc 14 together, pick #1 winning brand name &amp; approve Week-1 Ad Tier (TSh 150K / 250K / 400K)</td>
+          <td>Daudi &amp; Lukamaja</td>
+          <td>2 Jan 2027 Evening</td>
+          <td><span class="tag-next">ACTION TODAY</span></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Verify winning name on BRELA ORS (<code>ors.brela.go.tz</code>) &amp; register <code>.com</code> + <code>.co.tz</code></td>
+          <td>Daudi / Lukamaja</td>
+          <td>2&ndash;3 Jan 2027</td>
+          <td><span class="tag-next">NEXT</span></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Complete single final Film 01 render (<code>#64</code> desk-turn + <code>#65</code> white blouse + winning name) &amp; swap name on <code>register.html</code></td>
+          <td>Daudi / Studio</td>
+          <td>Within hrs of Name Lock</td>
+          <td><span class="tag-next">READY</span></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>One final joint preview &rarr; Launch Paid Meta Ad + KBA Organic + Amon Partner Push</td>
+          <td>Daudi &amp; Lukamaja</td>
+          <td>Immediately Post-Preview</td>
+          <td><span class="tag-next">LAUNCH</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <strong>CO-FOUNDERS&rsquo; OFFICIAL RECORD &middot; MEETING #3 (2 JAN 2027)</strong> &middot; Shamba CEO Masterclass &middot; Endorse live on the Consolidated Minutes Hub
+</footer>
+<script src="../review-widget.js?v=02jan_v55" data-page="doc_13_minutes" data-page-label="Doc 13: Co-Founders Call Minutes (2 Jan 2027)" data-require-reviewer="1"></script>
+</body>
+</html>
